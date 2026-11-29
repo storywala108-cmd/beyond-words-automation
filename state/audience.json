@@ -1,46 +1,53 @@
 {
-  "at": "2026-11-27T01:47:03.076Z",
+  "at": "2026-11-28T23:44:21.660Z",
   "channels": [
-    "Story By Ansar Hindi ",
-    "U P Story",
-    "AI Story Tool",
-    "Toons Online",
-    "TOON VANI"
+    "Ghar Tak Toons",
+    "SIVIJ STUDIOS",
+    "Kahaniyon Ka Safar",
+    "M4 CREATIONS ",
+    "Deepfilm"
   ],
   "wants": [
     {
-      "topic": "Beggar/Poor Husband revealed as secret billionaire heir after forced marriage",
-      "evidence": "U P Story's 'सौतेली माँ ने भिखारी से करा दी शादी, पर वो निकला अरबपति का बेटा!' (15.12x vs normal) and Part 1 (5.92x vs normal).",
-      "strength": 9
-    },
-    {
-      "topic": "Husband/Partner sacrifice repaid with brutal post-success betrayal",
-      "evidence": "Story By Ansar's 'मजदूरी करके पति ने पत्नी को बनाया DM, फिर उसी ने दे दिया तलाक' (4.63x vs normal) and AI Story Tool's 'जिसने बुरे वक्त में साथ दिया, उसे ही अमीर बनकर ठुकरा दिया' (3.51x vs normal).",
-      "strength": 8
-    },
-    {
-      "topic": "Son returning from city discovering neglected/suffering elderly parents",
-      "evidence": "AI Story Tool's top video 'शहर से लौटते ही बेटे ने माँ बाप को इस हालत मे देखकर लिया बड़ा फैशला' achieved 17.63x channel median view rate.",
+      "topic": "Hidden Identity / Secret Billionaire forced into low-status roles (Beggar/Delivery Boy/Servant)",
+      "evidence": "SIVIJ STUDIOS 'Arabpati Bana Naukar' (13.63x vsNormal) & 'Crorepati Delivery Boy' (9.37x); Deepfilm 'सौतेली माँ ने पागल भिखारी से कर दी शादी... निकला अरबपति' (1.22x relative to high baseline).",
       "strength": 10
     },
     {
-      "topic": "Arrogant wealthy partner humbled by poor protagonist's self-respect",
-      "evidence": "Story By Ansar's 'घमंडी राजकुमार और गरीब बंजारन की कहानी' generated 12.44x normal views.",
+      "topic": "Extreme weather / Vulnerable guest hospitality stories",
+      "evidence": "Ghar Tak Toons 'बारिश में गरीब के घर आए मेहमान' (42.94x vsNormal) and its variant (12.3x vsNormal).",
+      "strength": 9
+    },
+    {
+      "topic": "High-status spouse betrayal & dramatic rank reversal (e.g., DSP/Daroga wife divorces poor husband who returns as SP/Sweeper vindication)",
+      "evidence": "Kahaniyon Ka Safar top performers focusing on DSP wife bowing to sweeper husband and Daroga wife divorcing unemployed husband.",
       "strength": 8
+    },
+    {
+      "topic": "Post-marriage romance and arranged marriage relationship progression",
+      "evidence": "M4 CREATIONS 'Marriage Melodies | Love After Marriage' series (Episode 4 reached 10.93x vsNormal).",
+      "strength": 8
+    },
+    {
+      "topic": "Cruel Stepmother / Relative forcing unfair marriage that turns out to be a blessing in disguise",
+      "evidence": "Deepfilm 'सौतेली माँ ने घर से निकाल कर बेटी की शादी पागल भिखारी से कर दी' (9.8M views, 1.0x baseline top performer).",
+      "strength": 9
     }
   ],
   "gaps": [
-    "Nuanced emotional resolution showing long-term consequences of spousal betrayal rather than abrupt shock cliffhangers.",
-    "Realistic, grounded rural family drama in classic Premchand style without overused 'SDM officer' or 'airport humiliation' tropes."
+    "Realistic, literary Premchand-style moral drama that avoids hyperbolic 'secret billionaire' tropes but maintains high emotional tension.",
+    "Satisfying, high-quality finale episodes for episodic story series (data shows huge view drops on finale episodes like Delivery Boy Ep 5 at 0.46x).",
+    "Empathetic father-child bonding drama that stays engaging (standard 'father's unfulfilled dream' videos currently underperform at 0.11x due to dry presentation)."
   ],
   "saturated": [
-    "Revenge tropes where a slapped waiter or dumped bride returns years later as an SDM/DM (performing down to 0.04x - 0.11x vs normal).",
-    "Public humiliation at airports/malls due to poor clothing (performing at 0.02x vs normal).",
-    "Dark skin tone discrimination by stepmothers resulting in immediate beggar marriage without emotional depth."
+    "Generic theft false allegations on domestic help ('नौकर पर लगा चोरी का झूठा इल्जाम' dropped to 0.19x vsNormal).",
+    "Formulaic 'Greedy Chachi/Mami throwing out niece' without a unique plot hook or identity twist.",
+    "Low-effort episodic clones of mechanics or delivery boys without a strong romantic or revenge sub-plot."
   ],
   "title_patterns": [
-    "[Extreme Sacrificial Act] + [Shocking Betrayal/Divorce Outcome]",
-    "[Forced Marriage to Supposed Beggar] + [Hidden Billionaire Identity Reveal]",
-    "[Return to Native Place] + [Discovering Miserable Parental Condition] + [Drastic Decision Trigger]"
+    "[Cruel Relatives Action] + [Absurd Punishment/Marriage] + लेकिन निकला [Billionaire/High Status Twist]",
+    "[Atmospheric Hardship] में [Poor Person] के घर आए [Unexpected Guest]",
+    "[High Status Wife Title] ने [Low Status Husband] को तलाक दिया + [Dramatic Return/Reversal Years Later]",
+    "[Series Title] ❤️ | Episode [X] | [Core Emotional Hook e.g., Love After Marriage]"
   ]
 }
