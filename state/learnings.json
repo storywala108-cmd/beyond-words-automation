@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-22T06:56:03.124Z",
+  "at": "2026-11-29T07:34:18.994Z",
   "medViewsPerDay": 0,
   "summary": [
-    "Stop using episodic tags like 'भाग 1' or 'एपिसोड 1' on a brand-new channel with no established audience.",
-    "Avoid using specific obscure character names in titles (e.g., 'सावली देवी', 'राघव', 'माया') that cold viewers do not care about.",
-    "Focus titles on high-stakes emotional triggers: betrayal, financial deception, and family secrets.",
-    "Use first-person curiosity hooks ('मैंने सबको कहा...') which delivered the only organic view and full retention.",
-    "Keep standalone stories self-contained so new viewers don't feel like they missed prior context.",
-    "Aim for story lengths around 10 minutes (600+ seconds), as long-form dramatic pacing holds strong completion.",
-    "Align channel targeting and metadata strictly with Hindi family/emotional drama audiences."
+    "Abandon episodic numbering ('एपिसोड 1', 'भाग 1') as all multi-part titles generated 0 views.",
+    "Focus heavily on high-stakes family wedding and betrayal dramas, which drove 997 views.",
+    "Avoid corporate/IT tech startup topics; audience strongly prefers traditional/rural family conflicts.",
+    "Craft punchy titles featuring sudden cliffhangers or unexpected twists at major life events.",
+    "Improve script pacing in the first 3 minutes to raise average view retention above 24%.",
+    "Highlight emotional archetypes like self-sacrificing fathers, mistreated mothers, or greedy relatives.",
+    "Keep video length tailored to narrative punchiness rather than dragging story arcs into multi-part episodes."
   ]
 }
