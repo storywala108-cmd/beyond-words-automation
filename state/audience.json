@@ -1,53 +1,46 @@
 {
-  "at": "2026-11-28T23:44:21.660Z",
+  "at": "2026-11-30T00:23:46.249Z",
   "channels": [
-    "Ghar Tak Toons",
-    "SIVIJ STUDIOS",
-    "Kahaniyon Ka Safar",
-    "M4 CREATIONS ",
-    "Deepfilm"
+    "sez style ",
+    "AI Kanchan ",
+    "Arooj Narrate",
+    "Fictional Studio TV",
+    "GK Hindi Stories 1m"
   ],
   "wants": [
     {
-      "topic": "Hidden Identity / Secret Billionaire forced into low-status roles (Beggar/Delivery Boy/Servant)",
-      "evidence": "SIVIJ STUDIOS 'Arabpati Bana Naukar' (13.63x vsNormal) & 'Crorepati Delivery Boy' (9.37x); Deepfilm 'सौतेली माँ ने पागल भिखारी से कर दी शादी... निकला अरबपति' (1.22x relative to high baseline).",
+      "topic": "Humiliation of vulnerable family (Mother/Bahu) followed by dramatic authority & justice payback (SDM/DM/Court)",
+      "evidence": "AI Kanchan 'ईंट-भट्टे पर माँ का अपमान, बेटी बनी SDM' (vsNormal 67.16) and 'भूखी बहू को घर से निकाला, फिर DM पति ने लौटकर ऐसा किया' (vsNormal 14.99)",
       "strength": 10
     },
     {
-      "topic": "Extreme weather / Vulnerable guest hospitality stories",
-      "evidence": "Ghar Tak Toons 'बारिश में गरीब के घर आए मेहमान' (42.94x vsNormal) and its variant (12.3x vsNormal).",
+      "topic": "Disguised benefactor / Secret rich identity intervening after severe stepmother or in-law betrayal",
+      "evidence": "Arooj Narrate 'सौतेली माँ ने बेटी को भिखारी के हवाले किया...' (vsNormal 124.57) and 'गर्भवती औरत की मांग भरने वाले भिखारी...' (vsNormal 81.41)",
       "strength": 9
     },
     {
-      "topic": "High-status spouse betrayal & dramatic rank reversal (e.g., DSP/Daroga wife divorces poor husband who returns as SP/Sweeper vindication)",
-      "evidence": "Kahaniyon Ka Safar top performers focusing on DSP wife bowing to sweeper husband and Daroga wife divorcing unemployed husband.",
-      "strength": 8
-    },
-    {
-      "topic": "Post-marriage romance and arranged marriage relationship progression",
-      "evidence": "M4 CREATIONS 'Marriage Melodies | Love After Marriage' series (Episode 4 reached 10.93x vsNormal).",
-      "strength": 8
-    },
-    {
-      "topic": "Cruel Stepmother / Relative forcing unfair marriage that turns out to be a blessing in disguise",
-      "evidence": "Deepfilm 'सौतेली माँ ने घर से निकाल कर बेटी की शादी पागल भिखारी से कर दी' (9.8M views, 1.0x baseline top performer).",
+      "topic": "Pure act of hospitality/kindness by an impoverished protagonist repaid by dramatic twist of fate",
+      "evidence": "GK Hindi Stories 1m 'प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया...' (vsNormal 890.33) and 'करोड़पति विधवा ने तूफानी रात में गरीब चरवाहे को...' (vsNormal 91.62)",
       "strength": 9
+    },
+    {
+      "topic": "Daughter-in-law eviction vs. Husband standing up against abusive mother-in-law (Saas-Bahu conflict resolved with moral authority)",
+      "evidence": "AI Kanchan 'अमीर घर की बहू को सास ने आधी रात घर से निकाला, फिर बेटे ने जो किया…' (vsNormal 12.4)",
+      "strength": 8
     }
   ],
   "gaps": [
-    "Realistic, literary Premchand-style moral drama that avoids hyperbolic 'secret billionaire' tropes but maintains high emotional tension.",
-    "Satisfying, high-quality finale episodes for episodic story series (data shows huge view drops on finale episodes like Delivery Boy Ep 5 at 0.46x).",
-    "Empathetic father-child bonding drama that stays engaging (standard 'father's unfulfilled dream' videos currently underperform at 0.11x due to dry presentation)."
+    "Realistic, Premchand-style grounded moral stories that show true human emotion instead of instant unrealistic 'became CEO of 100-crore company' tropes",
+    "Proper Devanagari Hindi storytelling without resorting to crude Hinglish scripts or sensationalized horror-fantasy elements"
   ],
   "saturated": [
-    "Generic theft false allegations on domestic help ('नौकर पर लगा चोरी का झूठा इल्जाम' dropped to 0.19x vsNormal).",
-    "Formulaic 'Greedy Chachi/Mami throwing out niece' without a unique plot hook or identity twist.",
-    "Low-effort episodic clones of mechanics or delivery boys without a strong romantic or revenge sub-plot."
+    "Generic 'Bahu got evicted for theft and built a multi-crore business overnight'",
+    "Aghori / Ghost / Hostel Horror mixes on family drama channels",
+    "Absurd physical stunts and surreal comedy hooks (e.g., making a 30-foot samosa or cable car adventures)"
   ],
   "title_patterns": [
-    "[Cruel Relatives Action] + [Absurd Punishment/Marriage] + लेकिन निकला [Billionaire/High Status Twist]",
-    "[Atmospheric Hardship] में [Poor Person] के घर आए [Unexpected Guest]",
-    "[High Status Wife Title] ने [Low Status Husband] को तलाक दिया + [Dramatic Return/Reversal Years Later]",
-    "[Series Title] ❤️ | Episode [X] | [Core Emotional Hook e.g., Love After Marriage]"
+    "[Extreme Insult/Eviction of Mother or Bahu] + [Son/Daughter becomes SDM/DM/Ruler] + [Demands 5-Year Account / Village Cried]",
+    "[Cruel Stepmother/Saas Action] + [Forced Marriage to Beggar/Disabled Person] + [Shocking Wedding Night Secret Revealed 😱💔]",
+    "[Simple Good Deed by Poor Girl/Shepherd] + [Stormy Night/Thirsty Traveler] + [What Happened Next Nobody Expected]"
   ]
 }
