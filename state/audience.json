@@ -1,46 +1,52 @@
 {
-  "at": "2026-11-30T00:23:46.249Z",
+  "at": "2026-12-01T08:35:40.673Z",
   "channels": [
-    "sez style ",
-    "AI Kanchan ",
-    "Arooj Narrate",
-    "Fictional Studio TV",
-    "GK Hindi Stories 1m"
+    "Drama Basti",
+    "Story By Ansar Hindi ",
+    "U P Story",
+    "AI Story Tool",
+    "Toons Online"
   ],
   "wants": [
     {
-      "topic": "Humiliation of vulnerable family (Mother/Bahu) followed by dramatic authority & justice payback (SDM/DM/Court)",
-      "evidence": "AI Kanchan 'ईंट-भट्टे पर माँ का अपमान, बेटी बनी SDM' (vsNormal 67.16) and 'भूखी बहू को घर से निकाला, फिर DM पति ने लौटकर ऐसा किया' (vsNormal 14.99)",
-      "strength": 10
-    },
-    {
-      "topic": "Disguised benefactor / Secret rich identity intervening after severe stepmother or in-law betrayal",
-      "evidence": "Arooj Narrate 'सौतेली माँ ने बेटी को भिखारी के हवाले किया...' (vsNormal 124.57) and 'गर्भवती औरत की मांग भरने वाले भिखारी...' (vsNormal 81.41)",
+      "topic": "Protective Son Returning Home to Save Abused Parents/Wife",
+      "evidence": "AI Story Tool's video about son returning to see parents' state hit 19.82x normal (6.6M views); pregnant wife thrown out in rain hitting 3.72x normal.",
       "strength": 9
     },
     {
-      "topic": "Pure act of hospitality/kindness by an impoverished protagonist repaid by dramatic twist of fate",
-      "evidence": "GK Hindi Stories 1m 'प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया...' (vsNormal 890.33) and 'करोड़पति विधवा ने तूफानी रात में गरीब चरवाहे को...' (vsNormal 91.62)",
+      "topic": "Extramarital Betrayal & Abandoned Devoted Wife",
+      "evidence": "Story By Ansar Hindi's video ' दूसरी लड़की के प्यार में अंधा हुआ करोड़पति...' achieved 21.16x normal (4.7M views).",
       "strength": 9
     },
     {
-      "topic": "Daughter-in-law eviction vs. Husband standing up against abusive mother-in-law (Saas-Bahu conflict resolved with moral authority)",
-      "evidence": "AI Kanchan 'अमीर घर की बहू को सास ने आधी रात घर से निकाला, फिर बेटे ने जो किया…' (vsNormal 12.4)",
+      "topic": "Underestimated/Hidden Identity Husband (Beggar to Heir)",
+      "evidence": "U P Story's 'सौतेली माँ ने भिखारी से करा दी शादी, पर वो निकला अरबपति का बेटा!' performed at 15.88x normal (3.2M views).",
+      "strength": 8
+    },
+    {
+      "topic": "Sacrifice-Driven Role Reversals & Ingratitude",
+      "evidence": "Story By Ansar Hindi's video on husband making wife DM through manual labor, only to get divorced hit 4.54x normal.",
+      "strength": 7
+    },
+    {
+      "topic": "High-Emotion Festival/Poverty Struggles",
+      "evidence": "Toons Online's 'गरीब की दिवाली' skyrocketed to 24,851x normal views (1.5M views).",
       "strength": 8
     }
   ],
   "gaps": [
-    "Realistic, Premchand-style grounded moral stories that show true human emotion instead of instant unrealistic 'became CEO of 100-crore company' tropes",
-    "Proper Devanagari Hindi storytelling without resorting to crude Hinglish scripts or sensationalized horror-fantasy elements"
+    "Satisfying, self-contained single-episode climaxes (multi-part series like Gauri Rudra Part 3 drop heavily in interest from 7.07x down to 0.22x).",
+    "Grounded literary realism (Premchand-style character motivations) without resorting to absurd supernatural/magical twists.",
+    "Nuanced betrayal resolution where the victim gets self-reliant justice rather than relying on a secret billionaire savior."
   ],
   "saturated": [
-    "Generic 'Bahu got evicted for theft and built a multi-crore business overnight'",
-    "Aghori / Ghost / Hostel Horror mixes on family drama channels",
-    "Absurd physical stunts and surreal comedy hooks (e.g., making a 30-foot samosa or cable car adventures)"
+    "Generic 'IAS/DM/SDM motivation' revenge stories (e.g., handicapped girl becoming IAS scored 0.05x; waiter becoming SDM scored 0.11x).",
+    "Formulaic 'dark-skinned girl married off to beggar' tropes without a unique emotional hook (scored as low as 0.02x normal).",
+    "Supernatural/Treasure hunt tales in family story channels (e.g., magical castle story scored 0.59x)."
   ],
   "title_patterns": [
-    "[Extreme Insult/Eviction of Mother or Bahu] + [Son/Daughter becomes SDM/DM/Ruler] + [Demands 5-Year Account / Village Cried]",
-    "[Cruel Stepmother/Saas Action] + [Forced Marriage to Beggar/Disabled Person] + [Shocking Wedding Night Secret Revealed 😱💔]",
-    "[Simple Good Deed by Poor Girl/Shepherd] + [Stormy Night/Thirsty Traveler] + [What Happened Next Nobody Expected]"
+    "[Extreme Oppression/Exile Action] + [Sudden Return of Protector/Husband] + 😱💔 (e.g., 'बारिश में गर्भवती बहु को घर से निकाला, तभी अचानक लौट आया बेटा...')",
+    "[Sacrifice Made by Protagonist] + [Vicious Betrayal by Partner] + Emotional Hook (e.g., 'दूसरी लड़की के प्यार में अंधा हुआ करोड़पति, गरीब पत्नी की जिंदगी बर्बाद कर दी!')",
+    "[Forced Mismatched Marriage] + [Hidden Billionaire Identity Reveal] (e.g., 'सौतेली माँ ने भिखारी से करा दी शादी, पर वो निकला अरबपति का बेटा!')"
   ]
 }
