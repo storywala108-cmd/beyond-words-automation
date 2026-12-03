@@ -1,52 +1,48 @@
 {
-  "at": "2026-12-01T08:35:40.673Z",
+  "at": "2026-12-03T19:35:10.561Z",
   "channels": [
-    "Drama Basti",
-    "Story By Ansar Hindi ",
-    "U P Story",
-    "AI Story Tool",
-    "Toons Online"
+    "Gudiya Tales",
+    "TOON VANI",
+    "Ghar Tak Toons",
+    "Kahaniyon Ka Safar",
+    "M4 CREATIONS "
   ],
   "wants": [
     {
-      "topic": "Protective Son Returning Home to Save Abused Parents/Wife",
-      "evidence": "AI Story Tool's video about son returning to see parents' state hit 19.82x normal (6.6M views); pregnant wife thrown out in rain hitting 3.72x normal.",
+      "topic": "Greedy Relatives & Property Betrayal against Vulnerable Family Members",
+      "evidence": "Gudiya Tales video 'लालची भाइयों ने जायदाद के लिए अनाथ बहन की शादी भिखारी से की...' hit 25.44x vsNormal with over 16 million views.",
+      "strength": 10
+    },
+    {
+      "topic": "Extreme Hospitality & Virtue of Poor Families During Hardship",
+      "evidence": "Ghar Tak Toons video 'बारिश में गरीब के घर आए मेहमान' performed at 41.67x vsNormal, outperforming generic moral tales.",
       "strength": 9
     },
     {
-      "topic": "Extramarital Betrayal & Abandoned Devoted Wife",
-      "evidence": "Story By Ansar Hindi's video ' दूसरी लड़की के प्यार में अंधा हुआ करोड़पति...' achieved 21.16x normal (4.7M views).",
+      "topic": "Class Reversal & Betrayal in Marriage (Arrogant Spouse vs. Humble Partner Return)",
+      "evidence": "Kahaniyon Ka Safar stories featuring high-status spouses (DSP/Daroga) divorcing low-income husbands who later achieve high status or reveal moral superiority.",
+      "strength": 8
+    },
+    {
+      "topic": "Multi-Episode Romantic & Family Sagas with Emotional Continuity",
+      "evidence": "M4 Creations' 'Marriage Melodies' multi-episode series scaled up to 24.04x vsNormal by Episode 5 / Season Finale, showing strong viewer retention for serialized drama.",
       "strength": 9
-    },
-    {
-      "topic": "Underestimated/Hidden Identity Husband (Beggar to Heir)",
-      "evidence": "U P Story's 'सौतेली माँ ने भिखारी से करा दी शादी, पर वो निकला अरबपति का बेटा!' performed at 15.88x normal (3.2M views).",
-      "strength": 8
-    },
-    {
-      "topic": "Sacrifice-Driven Role Reversals & Ingratitude",
-      "evidence": "Story By Ansar Hindi's video on husband making wife DM through manual labor, only to get divorced hit 4.54x normal.",
-      "strength": 7
-    },
-    {
-      "topic": "High-Emotion Festival/Poverty Struggles",
-      "evidence": "Toons Online's 'गरीब की दिवाली' skyrocketed to 24,851x normal views (1.5M views).",
-      "strength": 8
     }
   ],
   "gaps": [
-    "Satisfying, self-contained single-episode climaxes (multi-part series like Gauri Rudra Part 3 drop heavily in interest from 7.07x down to 0.22x).",
-    "Grounded literary realism (Premchand-style character motivations) without resorting to absurd supernatural/magical twists.",
-    "Nuanced betrayal resolution where the victim gets self-reliant justice rather than relying on a secret billionaire savior."
+    "Realistic, Premchand-style moral dramas dealing with dignity of labor without falling into magical cartoon tropes",
+    "Deeply written emotional family resolutions focusing on moral strength over quick wealth gain",
+    "Continuous episodic audio-visual series focusing on post-marriage emotional conflicts tailored for Hindi literary drama audiences"
   ],
   "saturated": [
-    "Generic 'IAS/DM/SDM motivation' revenge stories (e.g., handicapped girl becoming IAS scored 0.05x; waiter becoming SDM scored 0.11x).",
-    "Formulaic 'dark-skinned girl married off to beggar' tropes without a unique emotional hook (scored as low as 0.02x normal).",
-    "Supernatural/Treasure hunt tales in family story channels (e.g., magical castle story scored 0.59x)."
+    "Generic jungle animal cartoons (e.g., bird house, rain in jungle stories performing at 0.01x-0.02x vsNormal)",
+    "Fairy-tale princess challenge stories (e.g., 4 conditions of princess performing at 0.18x-1x vsNormal)",
+    "Standard servant theft accusation tropes without family relationship stakes"
   ],
   "title_patterns": [
-    "[Extreme Oppression/Exile Action] + [Sudden Return of Protector/Husband] + 😱💔 (e.g., 'बारिश में गर्भवती बहु को घर से निकाला, तभी अचानक लौट आया बेटा...')",
-    "[Sacrifice Made by Protagonist] + [Vicious Betrayal by Partner] + Emotional Hook (e.g., 'दूसरी लड़की के प्यार में अंधा हुआ करोड़पति, गरीब पत्नी की जिंदगी बर्बाद कर दी!')",
-    "[Forced Mismatched Marriage] + [Hidden Billionaire Identity Reveal] (e.g., 'सौतेली माँ ने भिखारी से करा दी शादी, पर वो निकला अरबपति का बेटा!')"
+    "[Greedy relative] ने [Property/Vulnerable relative] के लिए [Humiliating act]... फिर जो हुआ",
+    "[High status wife] ने [Low status husband] को तलाक दिया... [X] साल बाद [Status reversal] बनकर लौटा",
+    "बारिश में गरीब [Character] के घर आए मेहमान (Hardship + Hospitality hook)",
+    "[Series Name] ❤️ | Episode [X] | [Emotional Hook / Season Finale]"
   ]
 }
