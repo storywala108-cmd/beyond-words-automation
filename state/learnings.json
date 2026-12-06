@@ -1,13 +1,12 @@
 {
-  "at": "2026-11-29T07:34:18.994Z",
+  "at": "2026-12-06T07:40:55.759Z",
   "medViewsPerDay": 0,
   "summary": [
-    "Abandon episodic numbering ('एपिसोड 1', 'भाग 1') as all multi-part titles generated 0 views.",
-    "Focus heavily on high-stakes family wedding and betrayal dramas, which drove 997 views.",
-    "Avoid corporate/IT tech startup topics; audience strongly prefers traditional/rural family conflicts.",
-    "Craft punchy titles featuring sudden cliffhangers or unexpected twists at major life events.",
-    "Improve script pacing in the first 3 minutes to raise average view retention above 24%.",
-    "Highlight emotional archetypes like self-sacrificing fathers, mistreated mothers, or greedy relatives.",
-    "Keep video length tailored to narrative punchiness rather than dragging story arcs into multi-part episodes."
+    "Drop multi-part episodic labeling like 'भाग 1' or 'एपिसोड 1' because viewers avoid clicking serialized content from unknown channels.",
+    "Double down on high-stakes family and wedding sacrifice themes, which accounted for over 98% of all channel views.",
+    "Craft curiosity-driven titles with specific, dramatic objects or actions (e.g., 'जेब से लिफाफा निकाला', 'पुराणी डायरी').",
+    "Avoid corporate/tech workspace revenge plots; rural, emotional, and social justice narratives perform drastically better.",
+    "Optimize the first 60 seconds of scripts to improve retention beyond the current ~24-25% baseline.",
+    "Keep title length concise (under 60 characters) and front-load emotional triggers like 'धोखा', 'दहेज़', and 'वसीयत'."
   ]
 }
