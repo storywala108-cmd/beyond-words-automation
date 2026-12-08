@@ -1,45 +1,52 @@
 {
-  "at": "2026-12-07T00:19:35.843Z",
+  "at": "2026-12-08T06:08:55.896Z",
   "channels": [
-    "Ghibli King",
-    "Deepfilm",
-    "sez style ",
-    "AI Kanchan ",
-    "Arooj Narrate"
+    "Aarohi Myths 1.5M",
+    "Fictional Studio TV",
+    "GK Hindi Stories 1m",
+    "Drama Basti",
+    "U P Story"
   ],
   "wants": [
     {
-      "topic": "The Hidden Identity / Beggar-Is-Secret-Billionaire Trope",
-      "evidence": "Arooj Narrate's video on stepmother marrying daughter to a secret beggar (vsNormal 109.01) and Deepfilm's Part 1 & 2 insane beggar billionaire stories (over 19M views total).",
+      "topic": "Secret Billionaire/Heir Disguised as Beggar or Poor Servant",
+      "evidence": "U P Story's 'सौतेली माँ ने भिखारी से करा दी शादी...' (vsNormal 26.42) and 'भिखारी बना पति निकला अरबों का वारis' (vsNormal 9.63); Aarohi Myths' 'गरीब रसोइया बनकर आया करोड़पति मालिक का बेटा' (vsNormal 23.5)",
       "strength": 10
     },
     {
-      "topic": "Bureaucratic Triumph & Public Revenge (SDM/DM Return)",
-      "evidence": "AI Kanchan's 'Mother insulted at brick kiln -> daughter becomes SDM' (vsNormal 37.07) and Arooj Narrate's '5 years later DM returns to village' (vsNormal 62.05).",
-      "strength": 10
-    },
-    {
-      "topic": "Extreme Sibling Sacrifice & Child Orphan Hardship",
-      "evidence": "Ghibli King's 'Orphan begging for milk for baby sister' achieved 38.37 vsNormal (549k views in 6 days).",
+      "topic": "Simple Act of Kindness by Poor Girl Changing Fate Completely",
+      "evidence": "GK Hindi Stories' 'प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया...' hit vsNormal 900.16 with over 14.5M views",
       "strength": 9
     },
     {
-      "topic": "Horror/Supernatural Mystery Blended with Family Bond",
-      "evidence": "sez style's highest performing videos feature 5 sisters encountering ghosts or midnight processions (vsNormal 4.91 to 5.41).",
+      "topic": "Elderly Parents abused by Cruel Daughter-in-law / Secret Return of dutiful Son",
+      "evidence": "Aarohi Myths' '2 साल बाद घर लौटे बेटे ने बूढ़े माँ बाप को ईंट भट्ठे पर मजदूरी करते देखा...' (vsNormal 61.87)",
+      "strength": 9
+    },
+    {
+      "topic": "Forbidden / Complex Family Relations (Widow Sister-in-law & Brother-in-law Emotional Drama)",
+      "evidence": "Aarohi Myths' 'विधवा भाभी को शहर ले गया देवर...' (vsNormal 53.67); GK Hindi Stories' 'करोड़पति विधवा ने तूफानी रात में...' (vsNormal 96.39)",
+      "strength": 8
+    },
+    {
+      "topic": "Serialized Romantic Drama / Karwa Chauth & Relational Betrayal Arcs",
+      "evidence": "Drama Basti's 'Gauri Rudra Full Drama Video Part 1' (32M views, vsNormal 7.26) and Part 2 Karwa Chauth Special",
       "strength": 8
     }
   ],
   "gaps": [
-    "Realistic, grounded Premchand-style moral dramas dealing with modern village/urban class realities without relying on instant magic-billionaire twists.",
-    "Detailed emotional reconciliation and proper legal/administrative justice in Part 2 videos instead of abrupt time skips."
+    "High-quality multi-part serialized narrative continuations where part 2 & 3 retain high emotional payoffs without immediate drop-offs",
+    "Deep literary Hindi storytelling featuring moral dilemmas of wealth vs duty, rooted in classic rural Indian social dynamics (Premchand style) without relying on cheap horror tropes",
+    "Clear resolution of family revenge plots where the oppressed daughter-in-law or elderly parents gain dignified social redemption"
   ],
   "saturated": [
-    "Generic 'Daughter-in-law kicked out -> starts a multi-crore business overnight' without a distinct high-stakes hook.",
-    "Rich arrogant man falling in love with a poor girl purely for her beauty."
+    "Generic horror/Aghori supernatural stories ('राजा की बेटी और अघोरी', vsNormal 0.01; 'हॉस्टल रूम नंबर 13', vsNormal 0.01)",
+    "Standard non-dramatic motivational stories ('विकलांग लड़की बनी IAS', vsNormal 0.06)",
+    "Repetitive 'Golgappe-wala' or low-stakes forced marriage variants without a hidden identity twist ('गोलगप्पे वाले से शादी', vsNormal 0.09)"
   ],
   "title_patterns": [
-    "[Extreme Injustice/Humiliation] -> [Unlikely Power Shift / SDM Return] -> [Emotional Confrontation ('माँगा 5 साल का हिसाब!')]",
-    "[Cruel Family Action] -> [Forced Marriage to 'Beggar'] -> [Massive Secret Reveal ('निकला अरबपति!')]",
-    "[Extreme Poverty Action (दूध के लिए भीख)] + [Shocking Emotional Twist (फिर जो हुआ...)] + [Emoji Stacking 😱💔😭]"
+    "Cruel Relative Action + Extreme Vulnerability + Sudden Shock/Revelation [सौतेली माँ ने... / 2 साल बाद लौटे बेटे ने...]",
+    "Identity Inversion Hook [भिखारी निकला अरबपति का बेटा / गरीब रसोइया बना मालिक का बेटा]",
+    "Inciting Encounter on Dramatic Setting [तूफानी रात में गरीब चरवाहे को... / प्यासे मुसाफिर को पानी पिलाया]"
   ]
 }
