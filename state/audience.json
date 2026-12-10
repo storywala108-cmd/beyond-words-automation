@@ -1,52 +1,47 @@
 {
-  "at": "2026-12-08T06:08:55.896Z",
+  "at": "2026-12-10T07:41:19.808Z",
   "channels": [
-    "Aarohi Myths 1.5M",
-    "Fictional Studio TV",
-    "GK Hindi Stories 1m",
-    "Drama Basti",
-    "U P Story"
+    "Point Of Heart 2.0",
+    "Urdu Story Room",
+    "AI Story Tool",
+    "Toons Online",
+    "Gudiya Tales"
   ],
   "wants": [
     {
-      "topic": "Secret Billionaire/Heir Disguised as Beggar or Poor Servant",
-      "evidence": "U P Story's 'सौतेली माँ ने भिखारी से करा दी शादी...' (vsNormal 26.42) and 'भिखारी बना पति निकला अरबों का वारis' (vsNormal 9.63); Aarohi Myths' 'गरीब रसोइया बनकर आया करोड़पति मालिक का बेटा' (vsNormal 23.5)",
+      "topic": "Immediate Husband/Son Retribution upon Unexpected Return",
+      "evidence": "AI Story Tool's 'शहर से लौटते ही बेटे ने माँ बाप को...' (7M views, 24.32x normal) and 'बारिश में गर्भवती बहु को... तभी अचानक लौट आया बेटा' (1.1M views, 4.4x normal); Point Of Heart's 'Beta America Gaya...' (1.5M views, 35x normal)",
       "strength": 10
     },
     {
-      "topic": "Simple Act of Kindness by Poor Girl Changing Fate Completely",
-      "evidence": "GK Hindi Stories' 'प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया...' hit vsNormal 900.16 with over 14.5M views",
+      "topic": "Karmic Reversal after Female Child Disownment / Gender Bias",
+      "evidence": "Point Of Heart 2.0's 'Pehli Beti Hui To Gaon Ki Biwi Ko... Phir Kismat Ne Hisaab Liya' (2.6M views, 102.3x normal)",
       "strength": 9
     },
     {
-      "topic": "Elderly Parents abused by Cruel Daughter-in-law / Secret Return of dutiful Son",
-      "evidence": "Aarohi Myths' '2 साल बाद घर लौटे बेटे ने बूढ़े माँ बाप को ईंट भट्ठे पर मजदूरी करते देखा...' (vsNormal 61.87)",
+      "topic": "Property Greed & Humiliation of Orphan Sisters/Parents Backfiring",
+      "evidence": "Gudiya Tales' 'लालची भाइयों ने जायदाद के लिए अनाथ बहन की शादी भिखारी से की...' (20.4M views, 21.89x normal)",
       "strength": 9
     },
     {
-      "topic": "Forbidden / Complex Family Relations (Widow Sister-in-law & Brother-in-law Emotional Drama)",
-      "evidence": "Aarohi Myths' 'विधवा भाभी को शहर ले गया देवर...' (vsNormal 53.67); GK Hindi Stories' 'करोड़पति विधवा ने तूफानी रात में...' (vsNormal 96.39)",
-      "strength": 8
-    },
-    {
-      "topic": "Serialized Romantic Drama / Karwa Chauth & Relational Betrayal Arcs",
-      "evidence": "Drama Basti's 'Gauri Rudra Full Drama Video Part 1' (32M views, vsNormal 7.26) and Part 2 Karwa Chauth Special",
+      "topic": "Grounded Moral/Festival Dramas of Poor Families (Premchand Realism)",
+      "evidence": "Toons Online's 'गरीब की दिवाली | एक गरीब परिवार की दिल छू लेने वाली कहानी' (1.6M views, 11,909x normal)",
       "strength": 8
     }
   ],
   "gaps": [
-    "High-quality multi-part serialized narrative continuations where part 2 & 3 retain high emotional payoffs without immediate drop-offs",
-    "Deep literary Hindi storytelling featuring moral dilemmas of wealth vs duty, rooted in classic rural Indian social dynamics (Premchand style) without relying on cheap horror tropes",
-    "Clear resolution of family revenge plots where the oppressed daughter-in-law or elderly parents gain dignified social redemption"
+    "Nuanced literary family conflicts (Premchand style) that avoid cartoonish AI twists and show realistic emotional struggle and social critique.",
+    "Female self-reliance post-abandonment, where the victim builds her own fortune rather than depending on a sudden male savior's return.",
+    "Realistic reconciliation or psychological depth in mother-in-law vs daughter-in-law disputes beyond absolute villainy."
   ],
   "saturated": [
-    "Generic horror/Aghori supernatural stories ('राजा की बेटी और अघोरी', vsNormal 0.01; 'हॉस्टल रूम नंबर 13', vsNormal 0.01)",
-    "Standard non-dramatic motivational stories ('विकलांग लड़की बनी IAS', vsNormal 0.06)",
-    "Repetitive 'Golgappe-wala' or low-stakes forced marriage variants without a hidden identity twist ('गोलगप्पे वाले से शादी', vsNormal 0.09)"
+    "Generic millionaire insulting poor maid at airport/hotel tropes (performed extremely weak on AI Story Tool at 0.03x normal).",
+    "Fairy tale/fantasy princess riddle stories (underperformed on Gudiya Tales at 0.13x normal).",
+    "Preachy cultural/religious moral lectures and drama soundtracks without strong emotional narrative conflict."
   ],
   "title_patterns": [
-    "Cruel Relative Action + Extreme Vulnerability + Sudden Shock/Revelation [सौतेली माँ ने... / 2 साल बाद लौटे बेटे ने...]",
-    "Identity Inversion Hook [भिखारी निकला अरबपति का बेटा / गरीब रसोइया बना मालिक का बेटा]",
-    "Inciting Encounter on Dramatic Setting [तूफानी रात में गरीब चरवाहे को... / प्यासे मुसाफिर को पानी पिलाया]"
+    "[Cruel Relatives' Action] + [Pregnant Wife/Elderly Parents] + [Sudden Return of Son/Husband] + [फिर जो हुआ/फिर किस्मत ने हिसाब लिया]",
+    "[Greedy Act for Property/Money] + [Extreme Humiliation of Innocent relative] + [Dramatic Karmic Payback]",
+    "[Location Shift: शहर/विदेश से लौटते ही] + [Shocking Discovery] + [Big Uncompromising Decision]"
   ]
 }
