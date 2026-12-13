@@ -220,7 +220,7 @@
       "title": "TOON VANI",
       "hits": 2,
       "outlierSum": 100,
-      "scannedAt": "2026-12-03T19:33:58.875Z",
+      "scannedAt": "2026-12-13T07:36:25.554Z",
       "subs": 64700,
       "lastSeen": "2026-11-19T00:26:58.181Z"
     },
@@ -236,7 +236,7 @@
       "title": "Kahaniyon Ka Safar",
       "hits": 3,
       "outlierSum": 150,
-      "scannedAt": "2026-12-03T19:33:59.734Z",
+      "scannedAt": "2026-12-13T07:36:26.120Z",
       "subs": 41700,
       "lastSeen": "2026-11-24T03:59:11.460Z"
     },
@@ -964,7 +964,7 @@
       "title": "Ghibli King",
       "hits": 3,
       "outlierSum": 147.99,
-      "scannedAt": "2026-12-07T00:19:22.024Z",
+      "scannedAt": "2026-12-13T07:36:26.428Z",
       "subs": 11500,
       "lastSeen": "2026-12-08T06:08:39.691Z"
     },
@@ -2196,7 +2196,7 @@
       "title": "Ghar Tak Toons",
       "hits": 4,
       "outlierSum": 141.44,
-      "scannedAt": "2026-12-03T19:33:59.404Z",
+      "scannedAt": "2026-12-13T07:36:25.870Z",
       "subs": 25900,
       "lastSeen": "2026-12-01T08:35:27.680Z"
     },
@@ -2308,7 +2308,7 @@
       "title": "sez style ",
       "hits": 3,
       "outlierSum": 150,
-      "scannedAt": "2026-12-07T00:19:22.665Z",
+      "scannedAt": "2026-12-13T07:36:26.696Z",
       "subs": 48200,
       "lastSeen": "2026-12-08T06:08:39.691Z"
     },
@@ -2906,11 +2906,11 @@
     },
     "UCnF2DgH47dL-S06oB-XC_fw": {
       "title": "Point Of Heart 2.0",
-      "hits": 3,
-      "outlierSum": 150,
+      "hits": 4,
+      "outlierSum": 200,
       "scannedAt": "2026-12-10T07:41:00.679Z",
-      "subs": 10700,
-      "lastSeen": "2026-12-10T07:41:00.124Z"
+      "subs": 10800,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
     },
     "UC8s800EEiHzjqbn7Hc-CjmA": {
       "title": "Hindi Emotional Kahani",
@@ -2938,11 +2938,11 @@
     },
     "UC6SM1WD6vv_TDcwE10isB7A": {
       "title": "Urdu Story Room",
-      "hits": 3,
-      "outlierSum": 150,
+      "hits": 4,
+      "outlierSum": 200,
       "scannedAt": "2026-12-10T07:41:01.044Z",
-      "subs": 10000,
-      "lastSeen": "2026-12-10T07:41:00.124Z"
+      "subs": 10500,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
     },
     "UC3fmrLhBVVPGJ-UkJNbn4Nw": {
       "title": "D&M KAHANI ",
@@ -3319,6 +3319,126 @@
       "scannedAt": null,
       "subs": 35700,
       "lastSeen": "2026-12-10T07:41:00.124Z"
+    },
+    "UCnVabaQfD8Ga-yccloz67eQ": {
+      "title": "Story Life",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 17900,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UC6djKJQAfVDEzedYtKC_y6w": {
+      "title": "Dastaan India ⭐",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 9890,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCUOQTxlwbsVNtA2xovFwy1Q": {
+      "title": "Palat",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 926,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCbiRT6HhgzCGeezX5kN_a2Q": {
+      "title": "Sheru Bhai Ka Jalwa",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 686,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCSFu5O2MRRoev33QL2LyyRg": {
+      "title": "Dramawas",
+      "hits": 1,
+      "outlierSum": 50,
+      "scannedAt": null,
+      "subs": 1530,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCPpPUd4ADUDSgmr-8uDz_8g": {
+      "title": "Rahul Maurya",
+      "hits": 1,
+      "outlierSum": 48.71,
+      "scannedAt": null,
+      "subs": 1680,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCz2mruhnSolG7d1qdqhRH4A": {
+      "title": "Story world ",
+      "hits": 1,
+      "outlierSum": 10.25,
+      "scannedAt": null,
+      "subs": 1300,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCeZcv8NwuayuVG0rypMCLNQ": {
+      "title": "Rahul Robin",
+      "hits": 1,
+      "outlierSum": 0.72,
+      "scannedAt": null,
+      "subs": 172000,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCHEybud1Uu3wT_hGPuA0rsA": {
+      "title": "Chhoti Si Duniya",
+      "hits": 1,
+      "outlierSum": 9.2,
+      "scannedAt": null,
+      "subs": 747,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UC1HONR0T7tqBgwyPFUasVAw": {
+      "title": "Story Tv Show ",
+      "hits": 1,
+      "outlierSum": 1.87,
+      "scannedAt": null,
+      "subs": 291,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCpCMpvg9mgqF3srXP1FxpSQ": {
+      "title": "MBG TooN",
+      "hits": 1,
+      "outlierSum": 1.73,
+      "scannedAt": null,
+      "subs": 72,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCwZ-nZWEt6dl8BT-gISs82A": {
+      "title": "KAHANI SAHIL YADAV",
+      "hits": 1,
+      "outlierSum": 0.2,
+      "scannedAt": null,
+      "subs": 2210,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCsF4hGlfDaYLde9HFu7_cgA": {
+      "title": "JIVAN KI SIKH ",
+      "hits": 1,
+      "outlierSum": 0.03,
+      "scannedAt": null,
+      "subs": 24,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCC1nhru5F5QfMueIIAhWQ-w": {
+      "title": "Balupur Drama ",
+      "hits": 1,
+      "outlierSum": 1,
+      "scannedAt": null,
+      "subs": 0,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
+    },
+    "UCXw7sCkY2AAZuJg7ZCF-8_Q": {
+      "title": "Pk Animation Toon",
+      "hits": 1,
+      "outlierSum": 1,
+      "scannedAt": null,
+      "subs": 0,
+      "lastSeen": "2026-12-13T07:36:25.174Z"
     }
   }
 }

@@ -1,47 +1,54 @@
 {
-  "at": "2026-12-10T07:41:19.808Z",
+  "at": "2026-12-13T07:36:54.795Z",
   "channels": [
-    "Point Of Heart 2.0",
-    "Urdu Story Room",
-    "AI Story Tool",
-    "Toons Online",
-    "Gudiya Tales"
+    "TOON VANI",
+    "Ghar Tak Toons",
+    "Kahaniyon Ka Safar",
+    "Ghibli King",
+    "sez style "
   ],
   "wants": [
     {
-      "topic": "Immediate Husband/Son Retribution upon Unexpected Return",
-      "evidence": "AI Story Tool's 'शहर से लौटते ही बेटे ने माँ बाप को...' (7M views, 24.32x normal) and 'बारिश में गर्भवती बहु को... तभी अचानक लौट आया बेटा' (1.1M views, 4.4x normal); Point Of Heart's 'Beta America Gaya...' (1.5M views, 35x normal)",
+      "topic": "Extreme Status & Class Reversals in Marriage (Dignity over Ego)",
+      "evidence": "Kahaniyon Ka Safar's 'सफाईकर्मी पति के सामने झुक गई तलाकशुदा DSP पत्नी' gained nearly 7M views (152k/day) by subverting power dynamics where an elite spouse faces moral defeat before an honest, humble working husband.",
       "strength": 10
     },
     {
-      "topic": "Karmic Reversal after Female Child Disownment / Gender Bias",
-      "evidence": "Point Of Heart 2.0's 'Pehli Beti Hui To Gaon Ki Biwi Ko... Phir Kismat Ne Hisaab Liya' (2.6M views, 102.3x normal)",
+      "topic": "Daughter-in-Law vs. Aging Parents & Son's Retribution",
+      "evidence": "Ghibli King's 'माँ-बाप की हालत देखकर बेटे ने लिया बड़ा फैसला, फिर बहू के साथ जो हुआ...' hit 28.94x normal views (2.27M views), showing massive appetite for sons standing up for mistreated elderly parents.",
       "strength": 9
     },
     {
-      "topic": "Property Greed & Humiliation of Orphan Sisters/Parents Backfiring",
-      "evidence": "Gudiya Tales' 'लालची भाइयों ने जायदाद के लिए अनाथ बहन की शादी भिखारी से की...' (20.4M views, 21.89x normal)",
-      "strength": 9
+      "topic": "Premchand-style Poverty, Hospitality, and Moral Grace",
+      "evidence": "Ghar Tak Toons' 'बारिश में गरीब के घर आए मेहमान' (31.95x) and 'बारिश में गरीब लकड़हारे के घर आए मेहमान' (16.14x) prove extreme demand for stories testing poor households upholding Maryada/Atithi Devo Bhava during crisis.",
+      "strength": 8
     },
     {
-      "topic": "Grounded Moral/Festival Dramas of Poor Families (Premchand Realism)",
-      "evidence": "Toons Online's 'गरीब की दिवाली | एक गरीब परिवार की दिल छू लेने वाली कहानी' (1.6M views, 11,909x normal)",
+      "topic": "Sacrifice and Betrayal After Achieving Wealth/Success",
+      "evidence": "Ghibli King's 'जिसने बुरे वक्त में साथ दिया, उसे ही अमीर बनकर ठुकरा दिया!' delivered 9.13x normal views, tapping into the emotional ache of being discarded by an ungrateful partner or relative.",
+      "strength": 8
+    },
+    {
+      "topic": "Unconventional Domestic Arrangements & Marital Fate",
+      "evidence": "Ghar Tak Toons' 'दो सहेलियों का एक पति और अनोखी किस्मत' exploded at 62.31x normal views (108k/day), driven by taboo, relational conflict, and destiny between two close friends sharing a spouse.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Nuanced literary family conflicts (Premchand style) that avoid cartoonish AI twists and show realistic emotional struggle and social critique.",
-    "Female self-reliance post-abandonment, where the victim builds her own fortune rather than depending on a sudden male savior's return.",
-    "Realistic reconciliation or psychological depth in mother-in-law vs daughter-in-law disputes beyond absolute villainy."
+    "Nuanced psychological drama where characters aren't cartoonishly evil, but driven by tragic socio-economic compulsion (true Premchand ethos).",
+    "Realistic, mature resolution of divorce and reconciliation without resorting to magical overnight wealth or miraculous IPS/IAS promotions.",
+    "Elderly parents' independent dignity and quiet resilience rather than purely playing passive victims awaiting a son's intervention."
   ],
   "saturated": [
-    "Generic millionaire insulting poor maid at airport/hotel tropes (performed extremely weak on AI Story Tool at 0.03x normal).",
-    "Fairy tale/fantasy princess riddle stories (underperformed on Gudiya Tales at 0.13x normal).",
-    "Preachy cultural/religious moral lectures and drama soundtracks without strong emotional narrative conflict."
+    "Standard 'Husband becomes IAS/IPS officer after 10 years to take revenge on arrogant wife' (Kahaniyon Ka Safar's version crashed at 0.01x normal).",
+    "Generic 'Aalsi Seth / Greedy Merchant obsessed with poor girl's beauty' tropes (Ghibli King's merchant video fell to 0.05x normal).",
+    "Tired 'Lazy Husband / Wise Wife' domestic comedic moral lessons (vsNormal 0.29).",
+    "Melodramatic 'Husband returns after 10 years as a Sadhu' tropes (vsNormal 0.09)."
   ],
   "title_patterns": [
-    "[Cruel Relatives' Action] + [Pregnant Wife/Elderly Parents] + [Sudden Return of Son/Husband] + [फिर जो हुआ/फिर किस्मत ने हिसाब लिया]",
-    "[Greedy Act for Property/Money] + [Extreme Humiliation of Innocent relative] + [Dramatic Karmic Payback]",
-    "[Location Shift: शहर/विदेश से लौटते ही] + [Shocking Discovery] + [Big Uncompromising Decision]"
+    "[High Status Figure] झुक गया/गई [Humble Figure] के सामने + वजह जानकर हर कोई हैरान",
+    "[Relative] की दुर्दशा देखकर [Protagonist] ने लिया बड़ा फैसला, फिर जो हुआ... 😱💔",
+    "जिसने [संकट/बुरे वक्त] में साथ दिया, उसे ही [अमीर बनकर/सफलता पाकर] ठुकरा दिया!",
+    "[प्राकृतिक विपत्ति/बारिश] में [गरीब/बेसहारा] के घर आए [मेहमान/दुश्मन] | अनोखी किस्मत"
   ]
 }
