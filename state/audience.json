@@ -1,54 +1,47 @@
 {
-  "at": "2026-12-13T07:36:54.795Z",
+  "at": "2026-12-14T08:00:57.347Z",
   "channels": [
-    "TOON VANI",
-    "Ghar Tak Toons",
-    "Kahaniyon Ka Safar",
-    "Ghibli King",
-    "sez style "
+    "Drishti Toons",
+    "AI Kanchan ",
+    "Aarohi Myths 1.5M",
+    "GK Hindi Stories 1m",
+    "U P Story"
   ],
   "wants": [
     {
-      "topic": "Extreme Status & Class Reversals in Marriage (Dignity over Ego)",
-      "evidence": "Kahaniyon Ka Safar's 'सफाईकर्मी पति के सामने झुक गई तलाकशुदा DSP पत्नी' gained nearly 7M views (152k/day) by subverting power dynamics where an elite spouse faces moral defeat before an honest, humble working husband.",
+      "topic": "Parental humiliation at brick kilns / labor leading to children achieving civil service status (IAS/SDM/Collector) and dramatic moral payback",
+      "evidence": "Aarohi Myths (2 साल बाद घर लौटे बेटे ने... vsNormal 60.12), AI Kanchan (ईंट-भट्टे पर माँ का अपमान... vsNormal 25.07), Drishti Toons (बेघर बेटे ने कलेक्टर बनकर... vsNormal 25.96)",
       "strength": 10
     },
     {
-      "topic": "Daughter-in-Law vs. Aging Parents & Son's Retribution",
-      "evidence": "Ghibli King's 'माँ-बाप की हालत देखकर बेटे ने लिया बड़ा फैसला, फिर बहू के साथ जो हुआ...' hit 28.94x normal views (2.27M views), showing massive appetite for sons standing up for mistreated elderly parents.",
+      "topic": "Oppressed widowed daughter-in-law or Bhabhi achieving self-reliance and moral vindication against abusive family members",
+      "evidence": "Aarohi Myths (विधवा भाभी को शहर ले गया देवर... vsNormal 55.78), Drishti Toons (पुरानी सिलाई मशीन से करोड़पति बनी विधवा बहू... vsNormal 7.42)",
       "strength": 9
     },
     {
-      "topic": "Premchand-style Poverty, Hospitality, and Moral Grace",
-      "evidence": "Ghar Tak Toons' 'बारिश में गरीब के घर आए मेहमान' (31.95x) and 'बारिश में गरीब लकड़हारे के घर आए मेहमान' (16.14x) prove extreme demand for stories testing poor households upholding Maryada/Atithi Devo Bhava during crisis.",
+      "topic": "Secret identity / Undercover billionaire disguised as a poor cook or beggar marrying/testing a mistreated woman",
+      "evidence": "U P Story (सौतेली माँ ने भिखारी से करा दी शादी... vsNormal 17.38), Aarohi Myths (गरीब रसोइया बनकर आया करोड़पति मालिक का बेटा... vsNormal 23.84)",
       "strength": 8
     },
     {
-      "topic": "Sacrifice and Betrayal After Achieving Wealth/Success",
-      "evidence": "Ghibli King's 'जिसने बुरे वक्त में साथ दिया, उसे ही अमीर बनकर ठुकरा दिया!' delivered 9.13x normal views, tapping into the emotional ache of being discarded by an ungrateful partner or relative.",
-      "strength": 8
-    },
-    {
-      "topic": "Unconventional Domestic Arrangements & Marital Fate",
-      "evidence": "Ghar Tak Toons' 'दो सहेलियों का एक पति और अनोखी किस्मत' exploded at 62.31x normal views (108k/day), driven by taboo, relational conflict, and destiny between two close friends sharing a spouse.",
-      "strength": 8
+      "topic": "Simple act of extreme rural hospitality or kindness to a stranger yielding unexpected life-changing destiny",
+      "evidence": "GK Hindi Stories (प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया... vsNormal 913.25, करोड़पति विधवा ने तूफानी रात में... vsNormal 99.52)",
+      "strength": 9
     }
   ],
   "gaps": [
-    "Nuanced psychological drama where characters aren't cartoonishly evil, but driven by tragic socio-economic compulsion (true Premchand ethos).",
-    "Realistic, mature resolution of divorce and reconciliation without resorting to magical overnight wealth or miraculous IPS/IAS promotions.",
-    "Elderly parents' independent dignity and quiet resilience rather than purely playing passive victims awaiting a son's intervention."
+    "Realistic Premchand-style literary realism exploring rural debt, dignity of labor, and genuine emotional dilemmas rather than sudden magical wealth",
+    "Deeply developed multi-part consequences showing the psychological reform of abusive in-laws rather than rushed slapstick revenge",
+    "Authentic tragicomedy and realistic family sacrifice stories that don't rely on unreal mafia/don tropes"
   ],
   "saturated": [
-    "Standard 'Husband becomes IAS/IPS officer after 10 years to take revenge on arrogant wife' (Kahaniyon Ka Safar's version crashed at 0.01x normal).",
-    "Generic 'Aalsi Seth / Greedy Merchant obsessed with poor girl's beauty' tropes (Ghibli King's merchant video fell to 0.05x normal).",
-    "Tired 'Lazy Husband / Wise Wife' domestic comedic moral lessons (vsNormal 0.29).",
-    "Melodramatic 'Husband returns after 10 years as a Sadhu' tropes (vsNormal 0.09)."
+    "Quick waiter/weter slapped at hotel instantly turning into SDM in 2 lines",
+    "Beggars whose wives turn out to be city dons or mob bosses",
+    "Generic Aghori / horror hostel room stories posted on family drama channels"
   ],
   "title_patterns": [
-    "[High Status Figure] झुक गया/गई [Humble Figure] के सामने + वजह जानकर हर कोई हैरान",
-    "[Relative] की दुर्दशा देखकर [Protagonist] ने लिया बड़ा फैसला, फिर जो हुआ... 😱💔",
-    "जिसने [संकट/बुरे वक्त] में साथ दिया, उसे ही [अमीर बनकर/सफलता पाकर] ठुकरा दिया!",
-    "[प्राकृतिक विपत्ति/बारिश] में [गरीब/बेसहारा] के घर आए [मेहमान/दुश्मन] | अनोखी किस्मत"
+    "[Severe Family Cruelty/Oppression Context] + [Dramatic Career/Status Reversal (SDM/Collector/Billionaire)]",
+    "[Underdog Identity (Widowed Bhabhi/Poor Girl/Beggar Husband)] + [Secret Identity or Miraculous Self-Reliance Triumph]",
+    "Emotive Hindi keywords combined with stark socioeconomic contrasts ('ईंट भट्ठा' vs 'SDM', 'सिलाई मशीन' vs 'करोड़पति')"
   ]
 }
