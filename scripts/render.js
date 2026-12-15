@@ -70,6 +70,10 @@ export function renderVideo(scenes, dir, { musicFiles = [], vcodec = ['libx264',
       g += `[b${N}]format=yuv420p,${SET}[v]`;
       ff(['-loop', '1', '-i', sc.img, ...sc.uiStates.flatMap(p => ['-loop', '1', '-i', p]), '-filter_complex', g, '-map', '[v]',
         '-frames:v', String(n), '-r', String(FPS), '-c:v', ...vcodec, out + '.tmp.mp4']);
+    } else if (sc.visual === 'ink' && sc.anim && fs.existsSync(sc.anim)) {
+      // stick-figure explainer (anim.js, already 1920x1080 30 fps, voice + 1.2 s long): fit the scene, hold the last frame
+      ff(['-i', sc.anim, '-an', '-vf', `fps=${FPS},tpad=stop_mode=clone:stop_duration=30,trim=duration=${sc.len.toFixed(3)},format=yuv420p,${SET}`,
+        '-r', String(FPS), '-c:v', ...vcodec, out + '.tmp.mp4']);
     } else if (sc.visual === 'ink' && sc.motion && fs.existsSync(sc.motion)) {
       // moving clip (MiniMax H3, 832x480, ~5.2 s): upscale, slow down up to 1.6x to fill the scene, then hold the last frame
       const cd = Math.max(1, dur(sc.motion)), k = Math.min(1.6, Math.max(1, sc.len / cd));

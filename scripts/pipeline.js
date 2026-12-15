@@ -8,6 +8,8 @@ import { execFileSync } from 'node:child_process';
 import { ROOT, env, log, tts, TTS_MODELS, fluxImage } from './lib.js';
 import { makeThumb } from './thumb.js';
 import { motionStage } from './motion.js';
+import { renderAnim, closeAnim } from './anim.js';
+import { animSpec } from './anim_spec.js';
 import { researchTrends, pickTopic, nextFormat, nextCategory, CATEGORIES } from './trends.js';
 import { nextEpisode, createSeries, markEpisode, getSeries } from './series.js';
 
@@ -130,6 +132,38 @@ async function step(r) {
     const sc = scenes(), src = srcOf(sc);
     const res = await motionStage(s, dir, sc, src, k => path.join(dir, `img${String(src[k]).padStart(3, '0')}.jpg`), () => save(r));
     if (res === 'waiting') { save(r); return 'waiting'; }
+    s.stage = 'anim'; save(r);
+  }
+  if (s.stage === 'anim') {
+    // owner 2026-12-12: stick-figure explainer animations (cream paper, black ink, red accent) on the scenes that have
+    // no picture of their own (every 3rd picture scene); any failure → that scene keeps the shared picture
+    if (flag('ANIM_ENABLED', 'true')) {
+      const sc = scenes(), src = srcOf(sc);
+      const cast = (s.script.plan?.characters || []).map(c => `${c.name} (${c.role || ''})`).join(', ');
+      // which scenes: every scene without its own picture + more picture scenes spread evenly, ANIM_COUNT in all
+      // (never a chapter's first scene: its chapter card sits top-left; never a motion-clip scene)
+      const want = Number(env.ANIM_COUNT ?? 10), motionPicks = new Set((s.motion?.picks || []).map(Number));
+      const pickSet = new Set(sc.map((x, i) => i).filter(i => sc[i].visual === 'ink' && src[i] !== i));
+      const own = sc.map((x, i) => i).filter(i => sc[i].visual === 'ink' && src[i] === i && x_ok(i));
+      function x_ok(i) { return sc[i].si !== 0 && !motionPicks.has(i); }
+      const extra = Math.max(0, want - pickSet.size);
+      for (let k = 0; k < extra && own.length; k++) pickSet.add(own[Math.min(own.length - 1, Math.floor((k + 0.5) * own.length / extra))]);
+      let made = 0;
+      for (let i = 0; i < sc.length; i++) {
+        if (!pickSet.has(i)) continue;
+        const n = String(i).padStart(3, '0'), out = path.join(dir, `anim${n}.mp4`), specF = path.join(dir, `anim${n}.json`);
+        if (fs.existsSync(out)) continue;
+        try {
+          const ctxText = `Characters: ${cast}. The narrator is "मैं". Just before: ${sc.slice(Math.max(0, i - 3), i).map(x => x.text).join(' ')}`;
+          const spec = fs.existsSync(specF) ? rj(specF, null) : await animSpec(sc[i].text, ctxText);
+          fs.writeFileSync(specF, JSON.stringify(spec));
+          await renderAnim(spec, dur(path.join(dir, `vo${n}.wav`)) + 1.2, out);
+          made++;
+        } catch (e) { log('anim', i, 'skipped:', String(e.message).slice(0, 120)); }
+      }
+      closeAnim();
+      log(`animations: ${made} made`);
+    }
     s.stage = 'thumb'; save(r);
   }
   if (s.stage === 'thumb') {
@@ -156,9 +190,10 @@ async function step(r) {
       if (x.visual === 'ui') {
         try { uiStates = renderUi(x.ui, path.join(dir, `ui${n}`)); } catch (e) { log('ui', i, 'failed → picture instead:', e.message.slice(0, 100)); }
       }
-      const mot = path.join(dir, `mot${n}.mp4`);
+      const mot = path.join(dir, `mot${n}.mp4`), anim = path.join(dir, `anim${n}.mp4`);
       return { ...x, visual: uiStates ? 'ui' : 'ink', uiStates, img: x.visual === 'ink' ? imgOf(i) : pic(i),
         motion: x.visual === 'ink' && fs.existsSync(mot) ? mot : null,
+        anim: x.visual === 'ink' && fs.existsSync(anim) ? anim : null,
         voFile: path.join(dir, `vo${n}.wav`), vo: dur(path.join(dir, `vo${n}.wav`)) };
     });
     // Mixkit tracks are fetched at run time (their licence doesn't allow re-hosting them in a public repo)
