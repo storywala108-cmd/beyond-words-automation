@@ -1,47 +1,48 @@
 {
-  "at": "2026-12-14T08:00:57.347Z",
+  "at": "2026-12-16T06:00:53.428Z",
   "channels": [
-    "Drishti Toons",
-    "AI Kanchan ",
-    "Aarohi Myths 1.5M",
-    "GK Hindi Stories 1m",
-    "U P Story"
+    "Point Of Heart 2.0",
+    "Urdu Story Room",
+    "AI Story Tool",
+    "Toons Online",
+    "Gudiya Tales"
   ],
   "wants": [
     {
-      "topic": "Parental humiliation at brick kilns / labor leading to children achieving civil service status (IAS/SDM/Collector) and dramatic moral payback",
-      "evidence": "Aarohi Myths (2 साल बाद घर लौटे बेटे ने... vsNormal 60.12), AI Kanchan (ईंट-भट्टे पर माँ का अपमान... vsNormal 25.07), Drishti Toons (बेघर बेटे ने कलेक्टर बनकर... vsNormal 25.96)",
+      "topic": "Severe In-Law Injustice during Pregnancy/Childbirth with Divine Retribution (Makafaat-e-Amal)",
+      "evidence": "Point Of Heart 2.0 (2.78M views, vsNormal 78.1 for daughter birth rejection; 1.68M views, vsNormal 32.52 for kicking out pregnant wife while son is in America) and AI Story Tool (1.17M views, vsNormal 4.77 for kicking out pregnant DIL in rain).",
       "strength": 10
     },
     {
-      "topic": "Oppressed widowed daughter-in-law or Bhabhi achieving self-reliance and moral vindication against abusive family members",
-      "evidence": "Aarohi Myths (विधवा भाभी को शहर ले गया देवर... vsNormal 55.78), Drishti Toons (पुरानी सिलाई मशीन से करोड़पति बनी विधवा बहू... vsNormal 7.42)",
+      "topic": "Greedy Relatives Scheming Over Property Against Helpless Orphans/Sisters",
+      "evidence": "Gudiya Tales (21.27M views, vsNormal 19.54 for greedy brothers marrying orphan sister to a beggar for property).",
+      "strength": 10
+    },
+    {
+      "topic": "Son Returning from City/Abroad to Discover Cruel Abuse of Parents or Wife",
+      "evidence": "AI Story Tool (7.33M views, vsNormal 27.1 for son returning from city to shocking sight of parents) and Point Of Heart 2.0 (1.68M views).",
       "strength": 9
     },
     {
-      "topic": "Secret identity / Undercover billionaire disguised as a poor cook or beggar marrying/testing a mistreated woman",
-      "evidence": "U P Story (सौतेली माँ ने भिखारी से करा दी शादी... vsNormal 17.38), Aarohi Myths (गरीब रसोइया बनकर आया करोड़पति मालिक का बेटा... vsNormal 23.84)",
+      "topic": "Extreme Betrayal of Elderly Parents Driven by DIL/Wife Influence",
+      "evidence": "Point Of Heart 2.0 (572K views, vsNormal 8.36 for son leaving parents at an animal farm on wife's word).",
       "strength": 8
-    },
-    {
-      "topic": "Simple act of extreme rural hospitality or kindness to a stranger yielding unexpected life-changing destiny",
-      "evidence": "GK Hindi Stories (प्यासे मुसाफिर को गरीब लड़की ने पानी पिलाया... vsNormal 913.25, करोड़पति विधवा ने तूफानी रात में... vsNormal 99.52)",
-      "strength": 9
     }
   ],
   "gaps": [
-    "Realistic Premchand-style literary realism exploring rural debt, dignity of labor, and genuine emotional dilemmas rather than sudden magical wealth",
-    "Deeply developed multi-part consequences showing the psychological reform of abusive in-laws rather than rushed slapstick revenge",
-    "Authentic tragicomedy and realistic family sacrifice stories that don't rely on unreal mafia/don tropes"
+    "Literary Premchand-style grounded storytelling: Audiences are reacting heavily to emotional injustice but existing videos rely on melodramatic AI/cartoon formats; quiet, emotionally nuanced family-drama with realistic human dignity is missing.",
+    "Realistic reconciliation and moral accountability without absurd fairy-tale tropes (e.g., instant billionaire beggar twists).",
+    "Deep exploration of emotional strain in traditional marriages without falling into extreme physical abuse tropes."
   ],
   "saturated": [
-    "Quick waiter/weter slapped at hotel instantly turning into SDM in 2 lines",
-    "Beggars whose wives turn out to be city dons or mob bosses",
-    "Generic Aghori / horror hostel room stories posted on family drama channels"
+    "Cliché airport humiliation stories ('गरीब समझकर एयरपोर्ट पर किया अपमान')",
+    "Generic floor-crying maid tropes without unique plot twists ('गरीब नौकरानी को फर्श पर रोता देख')",
+    "Basic step-mother/step-daughter mistreatment without strong karma hook ('Sauteli Beti Ko Ghar Ki Nokarani')",
+    "Official drama soundtrack/OST uploads on narrative audio channels ('Rehnuma OST')"
   ],
   "title_patterns": [
-    "[Severe Family Cruelty/Oppression Context] + [Dramatic Career/Status Reversal (SDM/Collector/Billionaire)]",
-    "[Underdog Identity (Widowed Bhabhi/Poor Girl/Beggar Husband)] + [Secret Identity or Miraculous Self-Reliance Triumph]",
-    "Emotive Hindi keywords combined with stark socioeconomic contrasts ('ईंट भट्ठा' vs 'SDM', 'सिलाई मशीन' vs 'करोड़पति')"
+    "[Severe Injustice Action] + [Trigger Condition/Absence of Protector] + 'Phir Jo Hua' / 'Phir Kismat Ne Hisaab Liya'",
+    "[Greedy Kin Action] + [Humiliating Detail e.g., Visai par hans rahi thi bhabhiya] + '...Phir Jo Hua'",
+    "[Return of Son/Husband] + [Shocking Visual State of Victim] + '...Jankar Udh Jayenge Aap Ke Hosh! 😱💔'"
   ]
 }
