@@ -1,28 +1,24 @@
 {
-  "at": "2026-12-16T04:31:08.501Z",
+  "at": "2026-12-16T04:33:11.024Z",
   "medViewsPerDay": 0.05,
   "summary": [
-    "Focus on high-stakes family conflicts where a hidden truth is revealed.",
-    "Prioritize stories where an underdog or 'weak' character proves their worth.",
-    "Ensure the core conflict involves a tangible asset like land, money, or a wedding.",
-    "Avoid abstract corporate drama; keep the stakes rooted in home and family."
+    "Prioritize traditional Hindi-belt social setups like wedding conflicts, parental sacrifice, and village disputes over modern corporate or IT storylines.",
+    "Build plots around clear, tangible stakes such as land registry fraud, dowry demands, forged documents, and elder care.",
+    "Focus on relatable human archetypes (the humble village tailor, the army son, the deceiving elder relative) rather than modern tech professionals."
   ],
   "title": [
-    "Lead with the emotional human moment (e.g., 'Mother's sacrifice', 'Betrayal by brother').",
-    "Include a specific object or event from the story (e.g., 'the envelope', 'the land registry').",
-    "Keep titles under 80 characters to ensure they are fully visible on mobile.",
-    "Avoid clickbait; describe the exact turning point of the story honestly."
+    "Place the most tense, dramatic human decision or reaction at the start of the title.",
+    "Include concrete objects, numbers, and physical evidence (e.g., envelope, 7 years, stitched sari, bank notice).",
+    "Avoid abstract tech terminology (e.g., repository, admin rights, code) which consistently fail with this audience."
   ],
   "hook": [
-    "Start with the climax or the most shocking moment of the story immediately.",
-    "Avoid long introductions; jump straight into the conflict within the first 5 seconds.",
-    "Use a direct, conversational tone that addresses the listener's curiosity.",
-    "Keep the opening narration under 30 seconds to maintain the 42% retention rate."
+    "Eliminate long channel intros and slide immediately into the core emotional conflict within the first 5 seconds.",
+    "Begin directly with dramatic dialogue or character confrontation to stop viewers from leaving during the opening drop-off.",
+    "Introduce the primary stakes or betrayal within 15 seconds before explaining any backstory."
   ],
   "shorts": [
-    "Focus on a single, high-tension moment rather than summarizing the whole story.",
-    "Use titles that pose a question or highlight a specific conflict.",
-    "Ensure the visual or narrative payoff happens within the first 15 seconds.",
-    "Avoid series-based titles for Shorts; make each one a standalone experience."
+    "Select scenes focused on public family insults, sudden notices, or sacrifices.",
+    "Use exact numbers and specific tangible items in Short titles (e.g., 8 लाख का नोटिस, 2.5 लाख की रसीद).",
+    "Avoid technical IT or startup story clips; strictly highlight high-emotion domestic drama."
   ]
 }
