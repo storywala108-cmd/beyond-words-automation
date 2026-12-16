@@ -1,28 +1,27 @@
 {
-  "at": "2026-12-16T06:09:41.634Z",
+  "at": "2026-12-16T21:26:10.663Z",
   "medViewsPerDay": 0.09,
   "summary": [
-    "Focus on family betrayal and property disputes as these have the highest engagement.",
-    "Prioritize stories where a 'mocked' or 'underestimated' character gains a moral or legal victory.",
-    "Avoid complex corporate/tech settings; stick to rural or middle-class domestic conflicts.",
-    "Ensure every story has a clear, high-stakes 'turning point' where the truth is revealed."
+    "Focus stories on grounded domestic, village, and familial conflicts (wedding drama, ancestral land, financial sacrifice) rather than modern tech/corporate settings.",
+    "Ensure the core crisis revolves around concrete human relationships—like brothers, in-laws, or parents—that directly resonate with the regional Hindi belt audience.",
+    "Build story premises around tangible emotional objects or events (e.g., an envelope at a wedding, an unpaid money order, a handwoven sari)."
   ],
   "title": [
-    "Start with the emotional human moment (e.g., 'Mother was at a pilgrimage' instead of 'The Fraud').",
-    "Use high-stakes conflict words like 'betrayal', 'land', 'forgery', or 'sacrifice'.",
-    "Keep titles under 80 characters to ensure they are fully readable on mobile.",
-    "Never use clickbait; describe the actual core conflict of the story accurately."
+    "Lead directly with the human emotional conflict or dramatic turning point before adding any series episode details.",
+    "Use concrete, relatable Hindi trigger words (e.g., लिफाफा, रसीद, जमीन, शादी) while strictly avoiding complex corporate/technical terms like रिपोजिटरी or कोड.",
+    "Keep overall title length under 80 characters to ensure full readability on mobile screens without truncation.",
+    "Frame titles honestly around the primary emotional stake without exaggerating or inventing unmentioned events."
   ],
   "hook": [
-    "Start the video in the middle of the conflict, not with a slow introduction.",
-    "State the injustice clearly within the first 15 seconds to grab attention.",
-    "Use a strong visual or verbal 'evidence' reveal (e.g., a document, a letter, or a secret meeting).",
-    "Keep the opening narration under 30 seconds before transitioning to the story."
+    "Start the first 30 seconds immediately at the high-stakes moment or tangible reveal rather than slow background exposition.",
+    "Introduce the key relationship conflict and physical trigger (e.g., forged thumbprint, unpaid receipt) within the opening sentences.",
+    "Use clear, grounded character dialogue early to establish emotional tension immediately.",
+    "State the immediate emotional consequence of the crisis upfront to capture interest before detailing the backstory."
   ],
   "shorts": [
-    "Focus on a single, punchy moment of conflict or revelation.",
-    "Use a question or a shocking statement in the title to drive curiosity.",
-    "Ensure the 'winner' shorts are less than 60 seconds to maintain high watch percentage.",
-    "Avoid long setups; start the Short with the climax of the scene."
+    "Select Short clips centered on concrete physical objects or sharp emotional standoffs (e.g., 2.5 lakh receipt, pledged shop, insulted sari).",
+    "Avoid corporate tech-focused moments (like changing admin rights or IT revenge) which struggle to gain impressions.",
+    "Title Shorts using direct situational descriptions highlighting pride, sacrifice, or betrayal.",
+    "Keep titles simple, focused on family relationships, and free of heavy plot jargon."
   ]
 }
