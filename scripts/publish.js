@@ -66,12 +66,19 @@ let videoId = already?.id;
 if (!already) {
   for (const k of ['final.mp4', 'thumb.jpg', 'meta.json', 'reel.mp4']) if (files[k]) await download(files[k].id, path.join(tmp, k));
   const meta = JSON.parse(fs.readFileSync(path.join(tmp, 'meta.json'), 'utf8'));
+  // stocked before 2026-12-16: "series | एपिसोड N — hook" → hook first, so phones don't cut off the part that pulls people in
+  const m = meta.title.match(/^(.+?) \| ((?:एपिसोड|भाग) \d+) — (.+)$/u);
+  if (m) { const long = `${m[3]} | ${m[1]} ${m[2]}`; meta.title = [...long].length <= 100 ? long : `${[...m[3]].slice(0, 100 - [...m[2]].length - 3).join('')} | ${m[2]}`; }
   // preflight on the downloaded copy
   const d = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path.join(tmp, 'final.mp4')]).toString());
   if (Math.abs(d - meta.duration) > 3) throw new Error(`downloaded video length ${d} ≠ ${meta.duration}`);
   const slot = new Date(); slot.setUTCHours(hour, 0, 0, 0);
   // two publish slots a day (morning + evening IST): the job runs at the slot, so the video goes public right away
-  const publishAt = String(env.PUBLISH_NOW ?? 'true') === 'true' ? null : (slot - Date.now() > 60 * 60e3 ? slot.toISOString() : null);
+  // GitHub starts this job up to 16 h late, so videos went public at random hours (even 5 AM). Now the video is uploaded
+  // at once and YouTube itself makes it public at the evening slot; more than 3 h past it → next evening, one per slot.
+  if (Date.now() - slot > 3 * 3600e3) slot.setUTCDate(slot.getUTCDate() + 1);
+  while (uploads.some(u => u.publishAt === slot.toISOString())) slot.setUTCDate(slot.getUTCDate() + 1);
+  const publishAt = String(env.PUBLISH_NOW ?? 'true') === 'true' ? null : (slot - Date.now() > 20 * 60e3 ? slot.toISOString() : null);
   log('uploading', meta.title, publishAt ? `(goes public ${publishAt})` : '(public now)');
   const v = await upload(path.join(tmp, 'final.mp4'), { title: meta.title, description: meta.description, tags: meta.tags,
     publishAt, privacy: 'public', categoryId: '24', synthetic: String(env.YT_SYNTHETIC ?? 'true').toLowerCase() === 'true' });
@@ -149,3 +156,6 @@ const props = { publishedAt: new Date().toISOString(), videoId };
 for (const f of Object.values(files)) await move(f.id, qid, pid, props);
 fs.rmSync(tmp, { recursive: true, force: true });
 log('moved to Published; Drive copy is deleted 1 day after YouTube confirms processing');
+
+// the channel manager reads today's numbers and updates the rules the writers follow (a failure never matters here)
+try { const { manage } = await import('./manager.js'); await manage(); } catch (e) { log('manager failed:', String(e.message).slice(0, 200)); }

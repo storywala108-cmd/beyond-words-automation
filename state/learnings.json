@@ -1,12 +1,24 @@
 {
-  "at": "2026-12-13T13:33:55.810Z",
-  "medViewsPerDay": 0,
+  "at": "2026-12-16T04:26:51.213Z",
+  "medViewsPerDay": 0.05,
   "summary": [
-    "Drop multi-part labeling like 'भाग 1' or 'एपिसोड X'; standalone titles perform significantly better.",
-    "Prioritize high-stakes rural family drama and social crisis (weddings, dowry, parental sacrifice) over urban tech/corporate plots.",
-    "Use high-urgency cliffhanger titles focused on pivotal climax moments (e.g., 'बारात लौटने ही वाली थी...').",
-    "Hook viewers within the first 15 seconds to improve retention beyond the current 24% ceiling.",
-    "Abandon the 'कोड और बेवफाई' tech-office storyline as all 6 episodes failed to generate views.",
-    "Focus on emotionally cathartic themes where the underdog or sacrificed parent is vindicated."
+    "Prioritize emotional family conflicts, weddings, and village relationships over corporate IT betrayal stories.",
+    "Anchor story plots around tangible household objects or physical proof (e.g., envelopes, legal notices, sewing shops) that trigger high drama.",
+    "Focus on themes of respect, hidden sacrifices by elders, and sudden reversals of fortune at family gatherings."
+  ],
+  "title": [
+    "Place the core human action and emotional moment at the absolute beginning of the title.",
+    "Eliminate corporate tech terms like 'कोड', 'रिपोजिटरी', or 'एडमिन Rights' in favor of clear family drama terms.",
+    "Keep titles completely honest to the exact story event without adding dramatic claims not present in the narrative."
+  ],
+  "hook": [
+    "Begin narration immediately inside the peak dramatic confrontation without background setup or long intros.",
+    "State the central emotional conflict and the stakes within the first 10 seconds of the audio.",
+    "Introduce a key dialogue or physical action in the opening 30 seconds to maintain audience retention."
+  ],
+  "shorts": [
+    "Extract Shorts strictly from high-tension family drama moments like public insults, unexpected notices, or family sacrifices.",
+    "Avoid making Shorts out of technical IT or startup betrayal storylines.",
+    "Title Shorts around a clear, relatable human conflict using punchy, direct Hindi phrases."
   ]
 }

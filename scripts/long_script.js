@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import { aiJson, env, log } from './lib.js';
 import { narratorFor, bannedHits } from './script_writer.js';
+import { rulesFor } from './rules.js';
 
 const words = s => String(s).trim().split(/\s+/).filter(Boolean).length;
 // spoken Hindi from Gemini TTS ≈ 130-145 words/min → 2,000 words ≈ 14-15 min (one long video a day on free quotas)
@@ -83,7 +84,10 @@ async function writeChapter(topic, plan, i, prevTail) {
   const isLast = i === plan.chapters.length - 1;
   const what = i < 0
     ? 'the COLD OPEN: start inside the most gripping quiet moment with one concrete detail and the secret; no question ' +
-      'as the first line; end on a line that makes the listener stay for the whole story'
+      'as the first line; end on a line that makes the listener stay for the whole story' +
+      '. THE FIRST 30 SECONDS DECIDE EVERYTHING (our data: about half the viewers leave there): scene 1 is the most '+
+      'explosive concrete moment (an act or a spoken line), within two sentences we know who can lose what, and the '+
+      'question of the whole video is open by scene 3; no weather, no scenery, no introductions before that' + rulesFor('hook')
     : `chapter "${ch.name}" (end it on: ${ch.cliffhanger || 'a turn that makes the listener stay'})`;
   const ask = `${NARRATOR}\n\nStory bible + plan: ${JSON.stringify(plan)}\n` +
     `Write ${what} in Hindi — about ${target} words, ${Math.max(3, Math.round(target / 25))} scenes. ` +
@@ -173,7 +177,7 @@ export async function writeLongScript(topic, cacheFile, ctx = {}) {
   const all = chapters.flatMap(c => c.scenes.map(s => s.text)).join(' ');
   const { data: pack } = await aiJson(
     `${NARRATOR}\n\nPackage this Hindi story video for YouTube India. Story bible: ${JSON.stringify(plan.characters)}\n` +
-    `Script: ${all.slice(0, 7000)}\n` +
+    `Script: ${all.slice(0, 7000)}\n` + rulesFor('title') +
     `Return JSON {"title":"max 80 chars, Hindi in Devanagari with at most 2 English words, an honest emotional ` +
     `curiosity hook about what really happens (e.g. मैंने सबसे कहा मैं बर्बाद हो गया… फिर अपनों ने जो किया), one emoji at ` +
     `most","thumb_text":"2-5 big Hindi words for the thumbnail, different from the title, e.g. माँ ने चुप्पी तोड़ी!",` +
@@ -187,9 +191,10 @@ export async function writeLongScript(topic, cacheFile, ctx = {}) {
     { check: d => { if (!d.title || !d.description) throw new Error('no package'); return d; } },
   );
   await verifyPack(pack, all);
-  // series/parts: the label goes in front so the order is clear in search, playlists and Shorts links
+  // series/parts: the human moment comes first (phones cut a title after ~45 letters), the label goes to the end
   if (isSeries()) {
-    pack.title = `${CTX.series.title} | ${epLabel()} — ${pack.title}`.slice(0, 100);
+    const label = [` | ${CTX.series.title} ${epLabel()}`, ` | ${epLabel()}`].find(l => [...pack.title].length + [...l].length <= 100) || '';
+    pack.title = `${pack.title}${label}`.slice(0, 100);
     pack.thumb_text = `${pack.thumb_text}`;
     pack.episodeLabel = epLabel();
   }

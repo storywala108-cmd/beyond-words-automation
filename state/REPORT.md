@@ -1,11 +1,41 @@
-# Beyond Words weekly report (2026-12-13)
+# Beyond Words: रोज़ की report (2026-12-16)
 
-The channel's single breakout hit is 'बारात लौटने ही वाली थी...' with 1,293 views, proving strong audience interest in emotional family crises centered around weddings, sacrifice, and dignity.
-In contrast, serialized multi-episode formats ('एपिसोड 1', 'भाग 1') are stifling discovery, with nearly 85% of videos sitting at zero views.
-Modern corporate/IT betrayal stories ('कोड और बेवफाई') have completely flopped across all six episodes.
-Viewers respond best to relatable rural settings, legal/inheritance disputes, and immediate emotional dilemmas.
-Average retention remains low at roughly 23-24% on working videos, with modern drama crashing down to 5%.
-To grow, transition immediately to standalone, single-story titles that open directly into high-stakes moral conflicts.
+- Subscribers: 5
+- लंबे video के बीच वाले views: 1
+- Short के बीच वाले views: 7
+- शुरुआत के बाद टिके लोग: 42%
 
-Rules for next videos:
-Drop multi-part labeling like 'भाग 1' or 'एपिसोड X'; standalone titles perform significantly better.,Prioritize high-stakes rural family drama and social crisis (weddings, dowry, parental sacrifice) over urban tech/corporate plots.,Use high-urgency cliffhanger titles focused on pivotal climax moments (e.g., 'बारात लौटने ही वाली थी...').,Hook viewers within the first 15 seconds to improve retention beyond the current 24% ceiling.,Abandon the 'कोड और बेवफाई' tech-office storyline as all 6 episodes failed to generate views.,Focus on emotionally cathartic themes where the underdog or sacrificed parent is vindicated.
+- शादी और पारिवारिक रिश्तों पर बनी कहानियों को सबसे ज़्यादा देखा गया।
+- आईटी टेक और कोडिंग की थीम वाली कहानियों पर शून्य व्यूज आए।
+- दर्शक परिवार के आत्मसम्मान और रिश्तों के भावनात्मक ड्रामा को प्राथमिकता देते हैं।
+- वीडियो के टाइटल में तकनीकी शब्दों की जगह भावनात्मक घटना को पहले रखें।
+- कहानियों की शुरुआत में लंबा परिचय हटाकर सीधे मुख्य विवाद से ऑडियो शुरू करें।
+
+## लंबे videos
+- 1293 views | लोग शुरुआत में ही चले गए | बारात लौटने ही वाली थी, तभी बाबूजी ने जेब से वो लिफाफा निकाल दिया! 💍
+- 41 views | लोग शुरुआत में ही चले गए | मुंशीजी की दूसरी ज़िंदगी | भाग 2 — जब सरकारी फाइलों ने मरा लिख दिया, तब मुंशीजी ने उठाया यह कदम 📜
+- 29 views | ठीक | सरहद से लौटे फौजी ने जब बाप के कांपते हाथ देखे 💔
+- 20 views | लोग शुरुआत में ही चले गए | धरमदास का प्याऊ | भाग 2 — जब घमंडी भाई का सब नीलाम हो गया, तब सड़क पर उसे कौन मिला? 💔
+- 8 views | YouTube ने मुश्किल से किसी को दिखाया | अनभुनाया मनी-ऑर्डर | भाग 1 — हर महीने पैसे भेजता रहा अमीर बेटा, फिर रसीद के पीछे छुपे सच ने हिला दिय
+- 6 views | YouTube ने मुश्किल से किसी को दिखाया | लोहा, लकीरें और धोखा | एपिसोड 1 — शहर की चमक और मेरा पहला बड़ा धोखा 💔
+- 6 views | YouTube ने मुश्किल से किसी को दिखाया | राकेश ने दफ्तर से निकाला, फिर पिताजी की उस पुरानी डायरी ने सब बदल दिया 📖
+- 4 views | अभी नया | लोहा, लकीरें और धोखा | एपिसोड 4 — गिरवी रखे माँ के कंगन और शुरू की नई जंग, फिर जो हुआ… ⚙️
+- 4 views | YouTube ने मुश्किल से किसी को दिखाया | तिरंगे की छाँव | भाग 1 — तिरंगे की छाँव: मास्टरनी का अपमान या कुछ और? 🇮🇳
+- 3 views | YouTube ने मुश्किल से किसी को दिखाया | सावली देवी का आखिरी दांव: जमीन या राघव की ज़िंदगी? 🌾
+- 2 views | YouTube ने मुश्किल से किसी को दिखाया | लोहा, लकीरें और धोखा | एपिसोड 3 — जिसे अपना समझा उसने एक दस्तखत से ज़िंदगी तबाह कर दी 💔
+- 2 views | YouTube ने मुश्किल से किसी को दिखाया | लोहा, लकीरें और धोखा | एपिसोड 2 — सोनल की फसाद में चंदन का दिल टूटेगा? 💔
+- 2 views | YouTube ने मुश्किल से किसी को दिखाया | मुंशीजी की दूसरी ज़िंदगी | भाग 1 — सरकारी कागज़ों में मैं मर चुका हूँ, अब क्या करूँ? 📝
+- 2 views | YouTube ने मुश्किल से किसी को दिखाया | तिरंगे की छाँव | भाग 2 — विधवा कहकर झंडे से दूर किया, फिर नए Collector ने जो किया… 🇮🇳
+- 1 views | YouTube ने मुश्किल से किसी को दिखाया | धरमदास का प्याऊ | भाग 1 — भतीजी के लिए ज़मीन बेची, फिर भाई ने लगाया चोरी का इल्ज़ाम 💔
+
+## कमज़ोर videos के लिए नए title के सुझाव
+- माँ की ज़मीन बेची, झूठे हस्ताक्षर के साथ… अभी देखें पूरा सच
+  → बीमार माँ का अंगूठा लगवाकर ली ज़मीन, फिर कोर्ट में खुला बेटे का सच
+- मैंने सबसे कहा मैं बर्बाद हो गया… फिर ताऊजी ने जो किया वो देख दंग रह गया 💔
+  → कारोबार डूबने की झूठी खबर दी, तो ताऊ मुकरे और दर्जी फूफा ने दुकान गिरवी रखी
+- गाँव छोड़ते वक्त माँ ने दी थी रोटियाँ, सात साल बाद हिसाब लेने आया 📖
+  → 7 साल पहले निकम्मा कहकर घर से निकाला, फिर पैतृक ज़मीन नीलाम होने से बचाई
+- कोड और बेवफाई | एपिसोड 6 — माया ने पैसों से मेरा सौदा किया… मैंने सब खोकर भी जीत हासिल की ⚖️
+  → नौकरी और प्यार में मिला धोख़ा, फिर गाँव के दोस्तों के साथ खड़ा किया नया स्टार्टअप
+- पुश्तैनी जमीन छीनने चली आईं, फिर मीरा ने दिखाया हैरानी भरा असली रूप 📓
+  → अनपढ़ समझकर जिसे नौकरानी बनाया, उसी बहू ने अफ़सर बनकर घर की जायदाद बचाई
