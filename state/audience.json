@@ -1,47 +1,49 @@
 {
-  "at": "2026-12-17T00:13:37.989Z",
+  "at": "2026-12-17T22:11:39.756Z",
   "channels": [
-    "Story Life",
-    "M4 CREATIONS ",
-    "Ghar Tak Toons",
-    "Kahaniyon Ka Safar",
-    "Ghibli King"
+    "CHAUPALIYA",
+    "sez style ",
+    "Drishti Toons",
+    "AI Kanchan ",
+    "Aarohi Myths 1.5M"
   ],
   "wants": [
     {
-      "topic": "Orphaned siblings & selfless sacrifice (Yateem Bachha & Choti Behan)",
-      "evidence": "Story Life 'Masoom Yateem Bachon Ko Amir Aashiq Ki Khatir Chor Gayi Maa' (24.59x normal) and Ghibli King 'अनाथ बच्चा अपनी छोटी बहन के दूध के लिए भीख मांग रहा था' (18.33x normal)",
+      "topic": "Child rising to high public office (SDM/Collector) to avenge mistreated/humiliated parents",
+      "evidence": "Drishti Toons 'बेघर बेटे ने कलेक्टर बनकर...' (vsNormal: 24.76), AI Kanchan 'ईंट-भट्टे पर माँ का अपमान, बेटी बनी SDM...' (vsNormal: 26.98)",
       "strength": 10
     },
     {
-      "topic": "Karma & Retribution for mistreating elderly parents / In-laws getting taught a lesson",
-      "evidence": "Ghibli King 'माँ-बाप की हालत देखकर बेटे ने लिया बड़ा फैसला, फिर बहू के साथ जो हुआ...' (29.48x normal) and Ghar Tak Toons 'सौतेली बहन की अनोखी तकदीer | karmon ka fal' (103.42x normal)",
+      "topic": "Discovery of aging parents forced into grueling manual labor (brick kiln/furnace) by cruel in-laws",
+      "evidence": "Aarohi Myths '2 साल बाद घर लौटे बेटे ने बूढ़े माँ बाप को ईंट भट्ठे पर...' (vsNormal: 59.77), AI Kanchan 'ईंट-भट्टे पर माँ का अपमान...' (vsNormal: 26.98)",
+      "strength": 10
+    },
+    {
+      "topic": "Empowered widow overcoming family oppression through self-reliance & traditional skills",
+      "evidence": "Aarohi Myths 'विधवा भाभी को शहर ले गया देवर...' (vsNormal: 57.04), Drishti Toons 'पुरानी सिलाई मशीन से करोड़पति बनी विधवा बहू!' (vsNormal: 6.88)",
       "strength": 9
     },
     {
-      "topic": "Betrayal of loyal supporters after gaining wealth/status",
-      "evidence": "Ghibli King 'जिसने बुरे वक्त में साथ दिया, उसे ही अमीर बनकर ठुकरा दिया!' (9.2x normal)",
+      "topic": "Humiliated poor girl/woman marrying a disguised billionaire or being vindicated in front of greedy relatives",
+      "evidence": "CHAUPALIYA 'लालची भाभियों ने ननद को भिखारी से ब्याहा, वही निकला करोड़पति...' (vsNormal: 1.77, 12M views), Aarohi Myths 'गरीब रसोइया बनकर आया करोड़पति मालिक का बेटा...' (vsNormal: 24.16)",
       "strength": 8
-    },
-    {
-      "topic": "Realistic post-marriage reconciliation and emotional accountability",
-      "evidence": "M4 Creations 'Marriage Melodies | Love After Marriage' and 'True Love Knows When to Say Sorry' (12.15x and 3.52x normal)",
-      "strength": 7
     }
   ],
   "gaps": [
-    "Literary Premchand-style stories with subtle psychological depth rather than extreme shock-value melodramas",
-    "Genuinely realistic depictions of class dynamics in modern Indian marriages without absurd rank-swapping gimmicks (e.g., DSP/Daroga spouse tropes)",
-    "Fulfilling multi-part epilogues showing long-term emotional resolution instead of abrupt cliffhangers"
+    "Realistic Premchand-style grounded rural emotional drama without exaggerated mafia/don twists or absurd magic",
+    "Genuinely earned female entrepreneurship stories (e.g. cottage industries/crafts) rather than overnight billionaire saviors",
+    "Nuanced mother-in-law (Saas-Bahu) reconciliation arcs that avoid cartoonish cruelty or short-form gimmick recipes"
   ],
   "saturated": [
-    "Generic Saas-Bahu property and jewelry disputes ('Saas Ne Bahu Ke Zewar Beti Ko De Diye')",
-    "Clichéd servant theft allegations ('नौकर पर लगा चोरी का झूठा इल्जाम')",
-    "Extreme ascetic transformation twists ('10 साल बाद साधु बनकर लौटा')"
+    "Sudden 'Beggar spouse turns out to be a secret city don/mafia boss' trope (AI Kanchan failed vsNormal 0.02)",
+    "Gimmicky food/cooking hacks mixed into serious family drama (Drishti Toons failed vsNormal 0.01)",
+    "Forced supernatural ghost/horror elements inside sibling/family stories",
+    "Overdone abusive stepmother marrying off daughter to street vendors (Aarohi Myths failed vsNormal 0.05-0.12)"
   ],
   "title_patterns": [
-    "Extreme sacrifice hook: '[Vulnerable Character] + [Shocking Action by Guardian] + [Emotional Outcome/Phrases like Phir Jo Hua.../Hosh Urr Gaye]'",
-    "Karma trigger: '[Unjust Act] + Karmon Ka Fal / 16 Saal Baad / Dekh Kar Sabke Hosh Ud Gaye'",
-    "Taboo/Dramatic relationship premise: '[Unusual Union/Conflict] + Phir Khula Aisa Raaz'"
+    "[Humiliation at low status/labor] + [Return as high authority (SDM/Collector)] + [Revenge/Accountability]",
+    "जिस [Family member/Status] को धक्का मार कर निकाला, वही बनी [High status/Millionaire/Annpurna]!",
+    "[X] साल बाद [Status] बनकर लौटे/आई [Character] + [Shocking truth discovered about suffering parents/spouse] 😱💔",
+    "लालची [Relatives] ने [Protagonist] को [Lowly profession] से ब्याहा/निकाला, फिर जो हुआ... 😱"
   ]
 }
