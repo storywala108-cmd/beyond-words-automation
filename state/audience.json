@@ -1,48 +1,47 @@
 {
-  "at": "2026-12-16T06:00:53.428Z",
+  "at": "2026-12-17T00:13:37.989Z",
   "channels": [
-    "Point Of Heart 2.0",
-    "Urdu Story Room",
-    "AI Story Tool",
-    "Toons Online",
-    "Gudiya Tales"
+    "Story Life",
+    "M4 CREATIONS ",
+    "Ghar Tak Toons",
+    "Kahaniyon Ka Safar",
+    "Ghibli King"
   ],
   "wants": [
     {
-      "topic": "Severe In-Law Injustice during Pregnancy/Childbirth with Divine Retribution (Makafaat-e-Amal)",
-      "evidence": "Point Of Heart 2.0 (2.78M views, vsNormal 78.1 for daughter birth rejection; 1.68M views, vsNormal 32.52 for kicking out pregnant wife while son is in America) and AI Story Tool (1.17M views, vsNormal 4.77 for kicking out pregnant DIL in rain).",
+      "topic": "Orphaned siblings & selfless sacrifice (Yateem Bachha & Choti Behan)",
+      "evidence": "Story Life 'Masoom Yateem Bachon Ko Amir Aashiq Ki Khatir Chor Gayi Maa' (24.59x normal) and Ghibli King 'अनाथ बच्चा अपनी छोटी बहन के दूध के लिए भीख मांग रहा था' (18.33x normal)",
       "strength": 10
     },
     {
-      "topic": "Greedy Relatives Scheming Over Property Against Helpless Orphans/Sisters",
-      "evidence": "Gudiya Tales (21.27M views, vsNormal 19.54 for greedy brothers marrying orphan sister to a beggar for property).",
-      "strength": 10
-    },
-    {
-      "topic": "Son Returning from City/Abroad to Discover Cruel Abuse of Parents or Wife",
-      "evidence": "AI Story Tool (7.33M views, vsNormal 27.1 for son returning from city to shocking sight of parents) and Point Of Heart 2.0 (1.68M views).",
+      "topic": "Karma & Retribution for mistreating elderly parents / In-laws getting taught a lesson",
+      "evidence": "Ghibli King 'माँ-बाप की हालत देखकर बेटे ने लिया बड़ा फैसला, फिर बहू के साथ जो हुआ...' (29.48x normal) and Ghar Tak Toons 'सौतेली बहन की अनोखी तकदीer | karmon ka fal' (103.42x normal)",
       "strength": 9
     },
     {
-      "topic": "Extreme Betrayal of Elderly Parents Driven by DIL/Wife Influence",
-      "evidence": "Point Of Heart 2.0 (572K views, vsNormal 8.36 for son leaving parents at an animal farm on wife's word).",
+      "topic": "Betrayal of loyal supporters after gaining wealth/status",
+      "evidence": "Ghibli King 'जिसने बुरे वक्त में साथ दिया, उसे ही अमीर बनकर ठुकरा दिया!' (9.2x normal)",
       "strength": 8
+    },
+    {
+      "topic": "Realistic post-marriage reconciliation and emotional accountability",
+      "evidence": "M4 Creations 'Marriage Melodies | Love After Marriage' and 'True Love Knows When to Say Sorry' (12.15x and 3.52x normal)",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Literary Premchand-style grounded storytelling: Audiences are reacting heavily to emotional injustice but existing videos rely on melodramatic AI/cartoon formats; quiet, emotionally nuanced family-drama with realistic human dignity is missing.",
-    "Realistic reconciliation and moral accountability without absurd fairy-tale tropes (e.g., instant billionaire beggar twists).",
-    "Deep exploration of emotional strain in traditional marriages without falling into extreme physical abuse tropes."
+    "Literary Premchand-style stories with subtle psychological depth rather than extreme shock-value melodramas",
+    "Genuinely realistic depictions of class dynamics in modern Indian marriages without absurd rank-swapping gimmicks (e.g., DSP/Daroga spouse tropes)",
+    "Fulfilling multi-part epilogues showing long-term emotional resolution instead of abrupt cliffhangers"
   ],
   "saturated": [
-    "Cliché airport humiliation stories ('गरीब समझकर एयरपोर्ट पर किया अपमान')",
-    "Generic floor-crying maid tropes without unique plot twists ('गरीब नौकरानी को फर्श पर रोता देख')",
-    "Basic step-mother/step-daughter mistreatment without strong karma hook ('Sauteli Beti Ko Ghar Ki Nokarani')",
-    "Official drama soundtrack/OST uploads on narrative audio channels ('Rehnuma OST')"
+    "Generic Saas-Bahu property and jewelry disputes ('Saas Ne Bahu Ke Zewar Beti Ko De Diye')",
+    "Clichéd servant theft allegations ('नौकर पर लगा चोरी का झूठा इल्जाम')",
+    "Extreme ascetic transformation twists ('10 साल बाद साधु बनकर लौटा')"
   ],
   "title_patterns": [
-    "[Severe Injustice Action] + [Trigger Condition/Absence of Protector] + 'Phir Jo Hua' / 'Phir Kismat Ne Hisaab Liya'",
-    "[Greedy Kin Action] + [Humiliating Detail e.g., Visai par hans rahi thi bhabhiya] + '...Phir Jo Hua'",
-    "[Return of Son/Husband] + [Shocking Visual State of Victim] + '...Jankar Udh Jayenge Aap Ke Hosh! 😱💔'"
+    "Extreme sacrifice hook: '[Vulnerable Character] + [Shocking Action by Guardian] + [Emotional Outcome/Phrases like Phir Jo Hua.../Hosh Urr Gaye]'",
+    "Karma trigger: '[Unjust Act] + Karmon Ka Fal / 16 Saal Baad / Dekh Kar Sabke Hosh Ud Gaye'",
+    "Taboo/Dramatic relationship premise: '[Unusual Union/Conflict] + Phir Khula Aisa Raaz'"
   ]
 }
