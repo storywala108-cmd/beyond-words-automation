@@ -1,27 +1,24 @@
 {
-  "at": "2026-12-16T21:26:10.663Z",
-  "medViewsPerDay": 0.09,
+  "at": "2026-12-17T18:06:11.766Z",
+  "medViewsPerDay": 0.05,
   "summary": [
-    "Focus stories on grounded domestic, village, and familial conflicts (wedding drama, ancestral land, financial sacrifice) rather than modern tech/corporate settings.",
-    "Ensure the core crisis revolves around concrete human relationships—like brothers, in-laws, or parents—that directly resonate with the regional Hindi belt audience.",
-    "Build story premises around tangible emotional objects or events (e.g., an envelope at a wedding, an unpaid money order, a handwoven sari)."
+    "Focus topics on rooted Indian family emotional conflicts (weddings, ancestral land disputes, aging parents) rather than modern corporate or IT tech betrayals.",
+    "Ground every story around tangible household objects or rural events (wedding envelopes, hand-woven sarees, bank receipts) that resonate with Hindi belt audiences.",
+    "Highlight moral dilemmas involving family pride, betrayal by greedy relatives, and quiet sacrifices rather than abstract professional rivalries."
   ],
   "title": [
-    "Lead directly with the human emotional conflict or dramatic turning point before adding any series episode details.",
-    "Use concrete, relatable Hindi trigger words (e.g., लिफाफा, रसीद, जमीन, शादी) while strictly avoiding complex corporate/technical terms like रिपोजिटरी or कोड.",
-    "Keep overall title length under 80 characters to ensure full readability on mobile screens without truncation.",
-    "Frame titles honestly around the primary emotional stake without exaggerating or inventing unmentioned events."
+    "Put the emotional human conflict and core action in the first 5 words before any formatting details.",
+    "Eliminate complex corporate jargon like 'कोड', 'रिपोजिटरी', or 'डेवलपर' from titles and replace them with plain Hindi terms like 'कागज़', 'ज़मीन', or 'धोखा'.",
+    "Keep titles simple and dramatic while strictly matching the real events of the story without clickbait promises."
   ],
   "hook": [
-    "Start the first 30 seconds immediately at the high-stakes moment or tangible reveal rather than slow background exposition.",
-    "Introduce the key relationship conflict and physical trigger (e.g., forged thumbprint, unpaid receipt) within the opening sentences.",
-    "Use clear, grounded character dialogue early to establish emotional tension immediately.",
-    "State the immediate emotional consequence of the crisis upfront to capture interest before detailing the backstory."
+    "Start narration immediately at the peak of emotional confrontation within the first 10 seconds (e.g., an insult at a gathering or opening a secret document).",
+    "Skip long world-building intros; state who is involved and what family honor or asset is at stake in the very first sentence.",
+    "Introduce a visible, physical object early in the first 30 seconds to anchor the narrative visually and emotionally."
   ],
   "shorts": [
-    "Select Short clips centered on concrete physical objects or sharp emotional standoffs (e.g., 2.5 lakh receipt, pledged shop, insulted sari).",
-    "Avoid corporate tech-focused moments (like changing admin rights or IT revenge) which struggle to gain impressions.",
-    "Title Shorts using direct situational descriptions highlighting pride, sacrifice, or betrayal.",
-    "Keep titles simple, focused on family relationships, and free of heavy plot jargon."
+    "Select moments featuring stark family confrontations, such as in-laws insulting a handloom saree or a mother pawning her house.",
+    "Avoid making Shorts out of corporate or IT-themed story lines as they consistently fail to get views.",
+    "Title Shorts using a single punchy sentence that captures a conflict of dignity or pride using plain Devanagari words."
   ]
 }
