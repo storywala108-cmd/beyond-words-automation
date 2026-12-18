@@ -1,49 +1,48 @@
 {
-  "at": "2026-12-17T22:11:39.756Z",
+  "at": "2026-12-18T22:08:58.954Z",
   "channels": [
-    "CHAUPALIYA",
-    "sez style ",
-    "Drishti Toons",
-    "AI Kanchan ",
-    "Aarohi Myths 1.5M"
+    "GK Hindi Stories 1m",
+    "Point Of Heart 2.0",
+    "Urdu Story Room",
+    "AI Story Tool",
+    "Gudiya Tales"
   ],
   "wants": [
     {
-      "topic": "Child rising to high public office (SDM/Collector) to avenge mistreated/humiliated parents",
-      "evidence": "Drishti Toons 'बेघर बेटे ने कलेक्टर बनकर...' (vsNormal: 24.76), AI Kanchan 'ईंट-भट्टे पर माँ का अपमान, बेटी बनी SDM...' (vsNormal: 26.98)",
+      "topic": "Karma/Justice for the oppressed",
+      "evidence": "High performance of videos featuring 'poor girl/boy' being mistreated by wealthy relatives followed by a twist/revenge (e.g., GK Hindi Stories, Point Of Heart 2.0).",
       "strength": 10
     },
     {
-      "topic": "Discovery of aging parents forced into grueling manual labor (brick kiln/furnace) by cruel in-laws",
-      "evidence": "Aarohi Myths '2 साल बाद घर लौटे बेटे ने बूढ़े माँ बाप को ईंट भट्ठे पर...' (vsNormal: 59.77), AI Kanchan 'ईंट-भट्टे पर माँ का अपमान...' (vsNormal: 26.98)",
-      "strength": 10
-    },
-    {
-      "topic": "Empowered widow overcoming family oppression through self-reliance & traditional skills",
-      "evidence": "Aarohi Myths 'विधवा भाभी को शहर ले गया देवर...' (vsNormal: 57.04), Drishti Toons 'पुरानी सिलाई मशीन से करोड़पति बनी विधवा बहू!' (vsNormal: 6.88)",
+      "topic": "Social/Family betrayal subversion",
+      "evidence": "Titles like 'Sauteli Beti' and 'Maa Baap ko janwaron ke farm mein chhor diya' show that audience craves high-stakes domestic conflict.",
       "strength": 9
     },
     {
-      "topic": "Humiliated poor girl/woman marrying a disguised billionaire or being vindicated in front of greedy relatives",
-      "evidence": "CHAUPALIYA 'लालची भाभियों ने ननद को भिखारी से ब्याहा, वही निकला करोड़पति...' (vsNormal: 1.77, 12M views), Aarohi Myths 'गरीब रसोइया बनकर आया करोड़पति मालिक का बेटा...' (vsNormal: 24.16)",
+      "topic": "Emotional/Heart-wrenching rags-to-riches",
+      "evidence": "Gudiya Tales' massive hit (21M views) regarding a poor orphan girl married to a beggar, proving the 'underdog triumph' angle is the primary driver.",
+      "strength": 10
+    },
+    {
+      "topic": "Mystery/Twist in traditional settings",
+      "evidence": "Videos involving 'raaz' (secrets) and 'twists' consistently outperform standard linear storytelling.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Realistic Premchand-style grounded rural emotional drama without exaggerated mafia/don twists or absurd magic",
-    "Genuinely earned female entrepreneurship stories (e.g. cottage industries/crafts) rather than overnight billionaire saviors",
-    "Nuanced mother-in-law (Saas-Bahu) reconciliation arcs that avoid cartoonish cruelty or short-form gimmick recipes"
+    "Lack of authentic, nuanced character development; most stories rely on shock value rather than emotional depth.",
+    "Absence of moral complexity; viewers often complain about one-dimensional villains.",
+    "Lack of 'Premchand-style' grounded realism; most content is currently leaning too far into exaggerated melodrama."
   ],
   "saturated": [
-    "Sudden 'Beggar spouse turns out to be a secret city don/mafia boss' trope (AI Kanchan failed vsNormal 0.02)",
-    "Gimmicky food/cooking hacks mixed into serious family drama (Drishti Toons failed vsNormal 0.01)",
-    "Forced supernatural ghost/horror elements inside sibling/family stories",
-    "Overdone abusive stepmother marrying off daughter to street vendors (Aarohi Myths failed vsNormal 0.05-0.12)"
+    "Generic 'poor girl married to rich man' tropes.",
+    "Predictable 'evil mother-in-law' scenarios without a unique twist.",
+    "Low-quality AI-generated voiceover stories that lack emotional resonance."
   ],
   "title_patterns": [
-    "[Humiliation at low status/labor] + [Return as high authority (SDM/Collector)] + [Revenge/Accountability]",
-    "जिस [Family member/Status] को धक्का मार कर निकाला, वही बनी [High status/Millionaire/Annpurna]!",
-    "[X] साल बाद [Status] बनकर लौटे/आई [Character] + [Shocking truth discovered about suffering parents/spouse] 😱💔",
-    "लालची [Relatives] ने [Protagonist] को [Lowly profession] से ब्याहा/निकाला, फिर जो हुआ... 😱"
+    "The 'Then what happened' curiosity gap (e.g., 'Phir jo hua kisi ne socha nahi tha')",
+    "Extreme emotional stakes (e.g., 'Ghar se nikala', 'Ruswa kar diya')",
+    "Specific character archetypes in titles (e.g., 'Garib ladki', 'Karodpati vidhwa', 'Aghori')",
+    "Use of emojis to signal high drama (😱, 💔, ✈️, ❤️)"
   ]
 }

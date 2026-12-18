@@ -565,5 +565,38 @@
         "plan": "पिछली बार बड़े बैंक पर साइबर हमले के दौरान रिया का चुराया हुआ सॉफ्टवेयर फेल हो गया था। अमित अपनी बिना सोई रातों की मेहनत और 'ग्राम-सुरक्षा' कोड से उस साइबर हमले को रोककर बैंक के करोड़ों रुपये डूबने से बचा लेता है। पुलिस और साइबर एक्सपर्ट्स की जाँच में साफ हो जाता है कि सिद्धार्थ और रिया ने अमित का अधूरा कोड चुराकर बाजार में उतारा था। कानूनी कार्रवाई में रिया की कंपनी पर ताला लग जाता है और अमित को उसकी ईमानदारी का हक मिलता है। अमित अपनी खुद की कंपनी शुरू करता है और पुणे के नए चमचमाते दफ्तर का फीता काटने के लिए अपने डाकिये पिता को गोरखपुर से बुलाता है।"
       }
     ]
+  },
+  {
+    "id": "sahitya-1797631755422",
+    "cat": "sahitya",
+    "format": "vyangya",
+    "topic": "एक सरकारी बाबू जो ऑफिस की हर फाइल को 'पेंडिंग' रखने का मास्टर है, रिटायरमेंट के दिन पाता है कि उसकी अपनी पेंशन की फाइल भी किसी और बाबू ने 10 साल से 'पेंडिंग' रखी हुई है। वह दफ्तरों के चक्कर काटते हुए उस सिस्टम का शिकार बनता है जो उसने खुद खड़ा किया था।",
+    "title": "पेंडिंग",
+    "world": "A dusty, sun-bleached government office in a small town of Uttar Pradesh. A world of iron almirahs, ink-stained blotting paper, and the eternal hum of a ceiling fan.",
+    "characters": [
+      {
+        "name": "रामजी लाल",
+        "role": "Retired Head Clerk (Senior Assistant)",
+        "look": "60 years old, sharp nose, thinning grey hair, wears a stiffly starched white kurta-pyjama and thick-rimmed glasses, carries a worn-out leather briefcase."
+      },
+      {
+        "name": "विमल",
+        "role": "Young junior clerk",
+        "look": "28 years old, restless eyes, patchy stubble, wears a slightly oversized blue shirt and spectacles, constantly tapping a pen on the desk."
+      }
+    ],
+    "ending": "Ramji Lal spends months navigating the labyrinthine corridors he once ruled. He sees his younger self in the eyes of the indifferent clerks who now delay him with the same practiced detachment he once perfected. One sweltering afternoon, while sitting on the same chipped stone bench where he used to smoke, he watches an old man pleading with a clerk for his pension. The clerk brushes him off with a familiar, 'kal aaiye'. Ramji Lal says nothing. He simply stands up, leaves his own 'pending' file on the clerk's desk, and walks out into the bright, indifferent afternoon sun, finding a strange, quiet dignity in the realization that the system is a machine that devours its own builders.",
+    "createdAt": "2026-12-18T22:09:15.422Z",
+    "episodes": [
+      {
+        "n": 1,
+        "title": "अंतिम हस्ताक्षर",
+        "plan": "Ramji Lal spends his final day of service with a sense of cold superiority, enjoying the power of keeping files 'under process' as he always has. He treats the younger clerks with condescending wisdom, teaching them that a file's value lies in its delay. As he clears his desk, he feels a strange pride in the mountain of pending work he leaves behind. He signs his own retirement papers with a flourish, expecting a seamless transition. The next morning, when he visits the department to collect his settlement, he is met with a blank stare from his successor. He discovers his own pension file has been dormant for a decade due to a clerical error in his service book, a mistake he had once dismissed as a minor technicality.",
+        "cliffhanger": "Ramji Lal sits in the same hard wooden chair he occupied for forty years, staring at his own file which now bears a bright red 'PENDING' stamp, realizing the irony as the clock ticks towards lunch break.",
+        "run": "2026-12-18-22-09-vyangya-ep1",
+        "summary": "",
+        "at": "2026-12-18T22:09:15.426Z"
+      }
+    ]
   }
 ]
