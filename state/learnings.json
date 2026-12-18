@@ -1,24 +1,28 @@
 {
-  "at": "2026-12-17T18:06:11.766Z",
+  "at": "2026-12-18T17:57:23.072Z",
   "medViewsPerDay": 0.05,
   "summary": [
-    "Focus topics on rooted Indian family emotional conflicts (weddings, ancestral land disputes, aging parents) rather than modern corporate or IT tech betrayals.",
-    "Ground every story around tangible household objects or rural events (wedding envelopes, hand-woven sarees, bank receipts) that resonate with Hindi belt audiences.",
-    "Highlight moral dilemmas involving family pride, betrayal by greedy relatives, and quiet sacrifices rather than abstract professional rivalries."
+    "Focus on family conflicts involving property, inheritance, or betrayal of trust.",
+    "Ensure the protagonist is an underdog who is underestimated by their family.",
+    "Include a clear 'turning point' where the protagonist reveals a hidden truth or success.",
+    "Prioritize stories where the resolution involves justice or reclaiming dignity."
   ],
   "title": [
-    "Put the emotional human conflict and core action in the first 5 words before any formatting details.",
-    "Eliminate complex corporate jargon like 'कोड', 'रिपोजिटरी', or 'डेवलपर' from titles and replace them with plain Hindi terms like 'कागज़', 'ज़मीन', or 'धोखा'.",
-    "Keep titles simple and dramatic while strictly matching the real events of the story without clickbait promises."
+    "Lead with the most emotional or shocking human moment of the story.",
+    "Keep titles under 80 characters to ensure readability on mobile.",
+    "Use honest, descriptive language; avoid clickbait that misrepresents the plot.",
+    "Include relevant emojis at the end to add visual interest."
   ],
   "hook": [
-    "Start narration immediately at the peak of emotional confrontation within the first 10 seconds (e.g., an insult at a gathering or opening a secret document).",
-    "Skip long world-building intros; state who is involved and what family honor or asset is at stake in the very first sentence.",
-    "Introduce a visible, physical object early in the first 30 seconds to anchor the narrative visually and emotionally."
+    "Start with the immediate conflict or the 'betrayal' moment within the first 5 seconds.",
+    "Avoid long introductions; jump straight into the action or the central dilemma.",
+    "Use a strong, empathetic voice that highlights the protagonist's struggle.",
+    "Establish the stakes (e.g., losing a home, a broken promise) immediately."
   ],
   "shorts": [
-    "Select moments featuring stark family confrontations, such as in-laws insulting a handloom saree or a mother pawning her house.",
-    "Avoid making Shorts out of corporate or IT-themed story lines as they consistently fail to get views.",
-    "Title Shorts using a single punchy sentence that captures a conflict of dignity or pride using plain Devanagari words."
+    "Pick the most dramatic 30-second segment from a long video.",
+    "Title the Short based on the specific conflict shown in the clip.",
+    "Ensure the title creates curiosity about the outcome of the scene.",
+    "Use high-tension moments where a character is confronted or a secret is revealed."
   ]
 }
