@@ -1,28 +1,26 @@
 {
-  "at": "2026-12-18T17:57:23.072Z",
-  "medViewsPerDay": 0.05,
+  "at": "2026-12-19T17:19:31.309Z",
+  "medViewsPerDay": 0.04,
   "summary": [
-    "Focus on family conflicts involving property, inheritance, or betrayal of trust.",
-    "Ensure the protagonist is an underdog who is underestimated by their family.",
-    "Include a clear 'turning point' where the protagonist reveals a hidden truth or success.",
-    "Prioritize stories where the resolution involves justice or reclaiming dignity."
+    "Prioritize rooted family conflicts, weddings, and generational betrayals over modern IT or corporate tech settings, as tech stories scored zero views.",
+    "Anchor stories around tangible emotional stakes like ancestral land, wedding finances, or parents' sacrifices.",
+    "Write characters with clear moral contrasts (e.g., supportive humble relatives vs. greedy wealthy ones)."
   ],
   "title": [
-    "Lead with the most emotional or shocking human moment of the story.",
-    "Keep titles under 80 characters to ensure readability on mobile.",
-    "Use honest, descriptive language; avoid clickbait that misrepresents the plot.",
-    "Include relevant emojis at the end to add visual interest."
+    "Place the core human moment or emotional turn right at the beginning of the title.",
+    "Keep titles under 80 characters and avoid abstract/poetic phrasing like 'ताने-बाने की साया'.",
+    "Completely eliminate tech jargon such as 'कोड', 'रिपोजिटरी', or 'सॉफ्टवेयर' from titles.",
+    "State the specific relatable situation clearly instead of using vague mystery bait."
   ],
   "hook": [
-    "Start with the immediate conflict or the 'betrayal' moment within the first 5 seconds.",
-    "Avoid long introductions; jump straight into the action or the central dilemma.",
-    "Use a strong, empathetic voice that highlights the protagonist's struggle.",
-    "Establish the stakes (e.g., losing a home, a broken promise) immediately."
+    "Deliver the main dramatic conflict or high-stakes visual within the first 5 seconds to prevent early drop-off.",
+    "Skip long background explanations or atmospheric intros; start directly in the middle of the scene.",
+    "Use dramatic dialog or concrete sensory details (e.g., holding a forged document or a trembling hand) in the first 30 seconds."
   ],
   "shorts": [
-    "Pick the most dramatic 30-second segment from a long video.",
-    "Title the Short based on the specific conflict shown in the clip.",
-    "Ensure the title creates curiosity about the outcome of the scene.",
-    "Use high-tension moments where a character is confronted or a secret is revealed."
+    "Pick clips featuring intense, relatable family moments like wedding disputes or mother-son emotional scenes.",
+    "Use grounded household props (saree, land papers, money receipt) as central anchors in Shorts titles.",
+    "Keep Shorts titles focused entirely on the high-emotion relationship conflict, avoiding technical terms.",
+    "Cut directly to the emotional turning point to maximize completion rates."
   ]
 }
