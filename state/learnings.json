@@ -1,24 +1,23 @@
 {
-  "at": "2026-12-20T05:09:49.608Z",
+  "at": "2026-12-20T17:32:40.362Z",
   "medViewsPerDay": 0.04,
   "summary": [
-    "Focus heavily on relational and emotional family drama (weddings, parent-child sacrifices, ancestral property disputes) which drive the highest view counts.",
-    "Avoid corporate tech-love storylines like IT scams or repository rights, as these consistently generate zero interest among the target Hindi-belt audience.",
-    "Ground stories in relatable village or small-town societal norms where family honor and self-respect (swabhimaan) are at stake."
+    "Focus story setups on tangible family and social conflicts (wedding, land disputes, debt, parental sacrifice) rather than modern tech/corporate settings like IT coding.",
+    "Choose central plot triggers around physical items and events (envelopes, ancestral land, sewing shop, forged thumb prints) that ground the emotional drama."
   ],
   "title": [
-    "Put the emotional climax or high-stakes human action at the very beginning of the title instead of series branding or episode numbers.",
-    "Use strong visual Hindi keywords like 'लिफाफा', 'अंगूठे का निशान', or 'भरे आंगन में अपमान' to make up for the lack of custom thumbnails.",
-    "Keep titles focused on specific personal betrayals or unexpected acts of loyalty that create immediate curiosity."
+    "Put the specific human crisis or emotional betrayal in the first 40 characters instead of generic labels like 'Episode 1'.",
+    "Include concrete emotional and physical details (कांपते हाथ, लिफाफा, सिलाई दुकान, तीर्थ) that immediately paint a scene.",
+    "Avoid abstract poetic metaphors or obscure job terminology that hide the main plot tension."
   ],
   "hook": [
-    "Start the video immediately with the peak dramatic sentence or confronting scene rather than slow atmospheric setup.",
-    "Introduce the main character's immediate conflict within the first 10 seconds to improve viewer retention after opening.",
-    "End the first 30 seconds on a dramatic turning point or unresolved moral shock to keep viewers watching past p25."
+    "Start narration right at the point of public confrontation or dramatic action without lengthy background exposition.",
+    "State the central emotional conflict or betrayal within the first two sentences of the video.",
+    "Use visceral human sensory cues (such as silent tears, sudden silence in the courtyard, or trembling hands) to lock early retention."
   ],
   "shorts": [
-    "Extract Shorts exclusively from intense emotional confrontations, such as public family insults or unexpected discoveries.",
-    "Title Shorts with complete dramatic statements focused on relational tension rather than vague episode references.",
-    "Cut straight into high-energy speech or action in the first frame without intro cards to prevent immediate swipes."
+    "Select Short clips strictly from scenes involving heavy emotional insult, sacrifice, or sharp truth reveals.",
+    "Write titles focusing on direct character relationships and immediate social stakes rather than corporate technical steps.",
+    "Cut all initial channel intros or context setups so the video hits the peak dramatic moment in the very first second."
   ]
 }
