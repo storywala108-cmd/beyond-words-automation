@@ -1,48 +1,52 @@
 {
-  "at": "2026-12-18T22:08:58.954Z",
+  "at": "2026-12-20T21:41:29.621Z",
   "channels": [
-    "GK Hindi Stories 1m",
-    "Point Of Heart 2.0",
-    "Urdu Story Room",
-    "AI Story Tool",
-    "Gudiya Tales"
+    "Universe Story.     3.1M",
+    "Story Life",
+    "M4 CREATIONS ",
+    "Ghar Tak Toons",
+    "Kahaniyon Ka Safar"
   ],
   "wants": [
     {
-      "topic": "Karma/Justice for the oppressed",
-      "evidence": "High performance of videos featuring 'poor girl/boy' being mistreated by wealthy relatives followed by a twist/revenge (e.g., GK Hindi Stories, Point Of Heart 2.0).",
+      "topic": "Orphaned/abandoned children facing cruelty and the subsequent return/regret of the mother years later",
+      "evidence": "Story Life's video 'Masoom Yateem Bachon Ko Amir Aashiq Ki Khatir Chor Gayi Maa | 16 Saal Baad Urr Gaye Hosh' (37.48x normal, 8.8M views) and Universe Story's 'A Little Girl Left Crying on the Streets | Her Mother Returns' (212.66x normal, 3.1M views).",
       "strength": 10
     },
     {
-      "topic": "Social/Family betrayal subversion",
-      "evidence": "Titles like 'Sauteli Beti' and 'Maa Baap ko janwaron ke farm mein chhor diya' show that audience craves high-stakes domestic conflict.",
+      "topic": "Status-reversal and poetic justice (Karma/Mukafat-e-Amal) between husband and wife involving societal titles or extreme sacrifice",
+      "evidence": "Kahaniyon Ka Safar's 'सफाईकर्मी पति के सामने झुक गई तलाकशुदा DSP पत्नी...' (7.2M views) and Universe Story's pregnant bahu dowry abuse leading to divine retribution (61.65x normal).",
       "strength": 9
     },
     {
-      "topic": "Emotional/Heart-wrenching rags-to-riches",
-      "evidence": "Gudiya Tales' massive hit (21M views) regarding a poor orphan girl married to a beggar, proving the 'underdog triumph' angle is the primary driver.",
-      "strength": 10
+      "topic": "Sautela/Sautan (step-family / co-wife) dynamic with unexpected moral twists and fate shifts",
+      "evidence": "Ghar Tak Toons' 'सौतेली बहन की अनोखी तकदीer' (69.99x normal) and 'दो सहेलियों का एक पति और अनोखी किस्मत' (32.76x normal).",
+      "strength": 8
     },
     {
-      "topic": "Mystery/Twist in traditional settings",
-      "evidence": "Videos involving 'raaz' (secrets) and 'twists' consistently outperform standard linear storytelling.",
+      "topic": "Sacrificial sibling bonds where an older child protects or raises a younger sibling through extreme hardship",
+      "evidence": "Story Life's 'Yateem Bachcha Apni Choti Behan Ko Paalne Ke Liye Tarap Raha Tha' (5.23x normal, 1.5M views).",
       "strength": 8
+    },
+    {
+      "topic": "Arranged marriage emotional closure and slow-burn post-marriage loyalty tested by past lovers",
+      "evidence": "M4 Creations' 'Marriage Melodies | Love After Marriage' and 'Your Wife Calls Your Old Crush?' maintaining 7.8x to 10x performance and thousands of engaged comments.",
+      "strength": 7
     }
   ],
   "gaps": [
-    "Lack of authentic, nuanced character development; most stories rely on shock value rather than emotional depth.",
-    "Absence of moral complexity; viewers often complain about one-dimensional villains.",
-    "Lack of 'Premchand-style' grounded realism; most content is currently leaning too far into exaggerated melodrama."
+    "Nuanced, Premchand-esque psychological realism showing both sides of family conflicts instead of cartoonish, 100% evil in-laws or abusive mothers.",
+    "Well-crafted multi-part longform resolutions where the wronged party earns dignified self-reliance rather than just accidental overnight wealth or miracle revenge.",
+    "Realistic middle-class joint family inheritance/property disputes where ethical dilemmas divide otherwise decent brothers and sisters-in-law."
   ],
   "saturated": [
-    "Generic 'poor girl married to rich man' tropes.",
-    "Predictable 'evil mother-in-law' scenarios without a unique twist.",
-    "Low-quality AI-generated voiceover stories that lack emotional resonance."
+    "Generic Saas-Bahu jewelry theft tropes ('Saas Ne Bahu Ke Zewar Beti Ko De Diye' tanked at 0.01x normal).",
+    "Melodramatic 'unfaithful wife leaves disabled/poor husband for rich lover' without deep emotional payoff ('Apahij Shohar Ki 5 Saal Khidmat...' hit 0x normal).",
+    "Surface-level moral tales about petty thieves or greedy shopkeepers ('नौकर पर लगा चोरी का झूठा इल्जाम', 'लालची राशन वाले की तकदीर' both underperformed heavily)."
   ],
   "title_patterns": [
-    "The 'Then what happened' curiosity gap (e.g., 'Phir jo hua kisi ne socha nahi tha')",
-    "Extreme emotional stakes (e.g., 'Ghar se nikala', 'Ruswa kar diya')",
-    "Specific character archetypes in titles (e.g., 'Garib ladki', 'Karodpati vidhwa', 'Aghori')",
-    "Use of emojis to signal high drama (😱, 💔, ✈️, ❤️)"
+    "[Extreme cruelty/sacrifice] + [Time lapse: 'X Saal Baad'] + [Shocking revelation: 'Hosh Ud Gaye / Sab Ro Pade']",
+    "[Disparity of social rank: सफाईकर्मी पति / DSP पत्नी] + [Surprising submission/reversal: 'सामने झुक गई'] + [Curiosity trigger: 'वजह जानकर हर कोई हैरान']",
+    "[Vulnerable family role: Yateem Bachcha / Pregnant Bahu] + [Injustice catalyst: Dahej / Amir Aashiq] + [Moral inevitability: Mukafat-e-Amal / Karmon Ka Fal]"
   ]
 }
