@@ -1,23 +1,24 @@
 {
-  "at": "2026-12-20T17:32:40.362Z",
-  "medViewsPerDay": 0.04,
+  "at": "2026-12-21T21:18:48.669Z",
+  "medViewsPerDay": 0.03,
   "summary": [
-    "Focus story setups on tangible family and social conflicts (wedding, land disputes, debt, parental sacrifice) rather than modern tech/corporate settings like IT coding.",
-    "Choose central plot triggers around physical items and events (envelopes, ancestral land, sewing shop, forged thumb prints) that ground the emotional drama."
+    "Prioritize rooted family conflicts over corporate IT/office settings (e.g., weddings, ancestral property, parental sacrifices).",
+    "Focus story themes around tangible physical objects of emotional value, such as legal receipts, wedding envelopes, or hand-woven sarees.",
+    "Keep village and domestic family dynamics central, avoiding abstract modern tech backdrops which underperform in impression reach."
   ],
   "title": [
-    "Put the specific human crisis or emotional betrayal in the first 40 characters instead of generic labels like 'Episode 1'.",
-    "Include concrete emotional and physical details (कांपते हाथ, लिफाफा, सिलाई दुकान, तीर्थ) that immediately paint a scene.",
-    "Avoid abstract poetic metaphors or obscure job terminology that hide the main plot tension."
+    "Place the main emotional human moment at the very beginning of the title.",
+    "Mention specific relational characters (e.g., बाबूजी, बहू, फूफा, माँ) directly in the title.",
+    "Avoid software or tech jargon like 'कोड', 'रिपोजिटरी', or 'एपिसोड' in primary titles as they lower viewer interest."
   ],
   "hook": [
-    "Start narration right at the point of public confrontation or dramatic action without lengthy background exposition.",
-    "State the central emotional conflict or betrayal within the first two sentences of the video.",
-    "Use visceral human sensory cues (such as silent tears, sudden silence in the courtyard, or trembling hands) to lock early retention."
+    "Introduce the core emotional crisis or betrayal within the first 15 seconds of the narration.",
+    "Clearly name the key family members involved and state the exact stake immediately.",
+    "Avoid long atmospheric background intros; jump straight into the central confrontation or reveal."
   ],
   "shorts": [
-    "Select Short clips strictly from scenes involving heavy emotional insult, sacrifice, or sharp truth reveals.",
-    "Write titles focusing on direct character relationships and immediate social stakes rather than corporate technical steps.",
-    "Cut all initial channel intros or context setups so the video hits the peak dramatic moment in the very first second."
+    "Select clips featuring high-drama domestic confrontations (e.g., insults in courtyards or sacrifices for dignity).",
+    "Include the emotional climax directly in the Short's title using relatable family terminology.",
+    "Avoid choosing Shorts clips that rely heavily on corporate IT plots or subtle admin betrayals."
   ]
 }
