@@ -1,24 +1,24 @@
 {
-  "at": "2026-12-21T21:18:48.669Z",
+  "at": "2026-12-22T19:40:56.512Z",
   "medViewsPerDay": 0.03,
   "summary": [
-    "Prioritize rooted family conflicts over corporate IT/office settings (e.g., weddings, ancestral property, parental sacrifices).",
-    "Focus story themes around tangible physical objects of emotional value, such as legal receipts, wedding envelopes, or hand-woven sarees.",
-    "Keep village and domestic family dynamics central, avoiding abstract modern tech backdrops which underperform in impression reach."
+    "Ground conflicts in relatable Indian social rituals and physical artifacts (e.g., wedding envelopes, bank receipts, ancestral land, sarees) rather than abstract corporate or IT settings.",
+    "Focus on family hierarchy clashes (father-in-law, mother, brother, tailor uncle) where loyalty is tested by financial stress or humiliation.",
+    "Prioritize domestic emotional stakes (sacrifice of stridhan, mother living in poverty, returning soldier) over modern workplace vengeance."
   ],
   "title": [
-    "Place the main emotional human moment at the very beginning of the title.",
-    "Mention specific relational characters (e.g., बाबूजी, बहू, फूफा, माँ) directly in the title.",
-    "Avoid software or tech jargon like 'कोड', 'रिपोजिटरी', or 'एपिसोड' in primary titles as they lower viewer interest."
+    "Lead with the physical action or concrete object first (e.g., लिफाफा, संदूक, रसीद, कांपते हाथ) instead of character names or episode tags.",
+    "When formatting multi-part or series titles, place the emotional human event before the episode label, keeping series tags at the very end.",
+    "Keep thumbnail text strictly under 5-6 high-contrast Hindi words highlighting the exact turning point without clickbait exaggeration."
   ],
   "hook": [
-    "Introduce the core emotional crisis or betrayal within the first 15 seconds of the narration.",
-    "Clearly name the key family members involved and state the exact stake immediately.",
-    "Avoid long atmospheric background intros; jump straight into the central confrontation or reveal."
+    "Drop the viewer directly into the physical confrontation or discovery within the first 10 seconds; do not start with scenery or lengthy backstories.",
+    "Name the exact relationship and stakes immediately (e.g., 'बाबूजी का कांपता हाथ', 'तिजोरी में रखी पीली रसीद') to stop the 5-second drop-off.",
+    "Pose the moral dilemma immediately in narration before transitioning to chronological events."
   ],
   "shorts": [
-    "Select clips featuring high-drama domestic confrontations (e.g., insults in courtyards or sacrifices for dignity).",
-    "Include the emotional climax directly in the Short's title using relatable family terminology.",
-    "Avoid choosing Shorts clips that rely heavily on corporate IT plots or subtle admin betrayals."
+    "Extract the single highest-voltage moment of direct insult or unexpected sacrifice (e.g., sari insulted in courtyard, mother pledging her home).",
+    "Avoid corporate jargon or technical words ('रिपोजिटरी', 'क्लाइंट', 'एडमिन राइट्स') which generated 0 views; use everyday colloquial Hindi.",
+    "Keep Short titles focused on one dramatic action sentence under 50 characters, ending with #shorts."
   ]
 }
