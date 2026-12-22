@@ -601,5 +601,44 @@
         "at": "2026-12-18T22:09:15.426Z"
       }
     ]
+  },
+  {
+    "id": "sahitya-1797900199289",
+    "cat": "sahitya",
+    "format": "gaon",
+    "topic": "एक सेवानिवृत्त पोस्टमैन के पास दशकों से जमा उन पत्रों का बंडल मिलता है, जिन्हें उसने कभी नहीं खोला क्योंकि वे उन लोगों के थे जो अब गाँव छोड़ चुके थे। जब वह एक पत्र की गुमनाम पते वाली गुत्थी सुलझाता है, तो उसे पता चलता है कि उस एक पत्र में उस पूरे गाँव की खोई हुई जमीन के मूल दस्तावेज़ थे, जिससे गाँव वालों की पुश्तैनी जायदाद माफिया से बच गई।",
+    "title": "खाकी झोली के राज",
+    "world": "A sleepy, dusty village named Rampur in the 1990s, where time moves at the pace of bullock carts and letters are the only bridge to the world.",
+    "characters": [
+      {
+        "name": "रामदास",
+        "role": "Retired Postman",
+        "look": "70-year-old man, lean and stooped, thin grey hair, wears a faded khaki shirt with copper buttons, carries an old leather satchel as his constant companion."
+      },
+      {
+        "name": "बिल्लू",
+        "role": "Village youth/helper",
+        "look": "22-year-old boy, energetic and curious, messy black hair, wears a mismatched sports jersey and trousers, always carries a local newspaper."
+      }
+    ],
+    "ending": "Ramdas sits on his porch as the sunset turns the village sky into burnt orange; he burns the empty satchel, watching the ashes rise, realizing that his 'delivery' of the truth has saved more than just paper—it has saved the village's soul, and he dies that night with a smile, finally unburdened.",
+    "createdAt": "2026-12-22T00:43:19.289Z",
+    "episodes": [
+      {
+        "n": 1,
+        "title": "दफन पन्नों का रहस्य",
+        "plan": "Ramdas spends his twilight years cleaning his attic and discovers a secret compartment filled with undelivered letters from decades ago. These letters were meant for residents who migrated during a famine that hit the village fifty years back. He feels a pang of guilt but realizes he held them because he could never confirm their whereabouts. One envelope, heavy and sealed with wax, catches his eye due to its unique, official-looking stamp. As he and Billu start tracing the sender's address, they discover a series of cryptic, coded messages inside.",
+        "cliffhanger": "Ramdas realizes that the envelope contains the original, authentic British-era land ownership records that were once stolen from the village council, records that now invalidate the fraudulent claims of a land-grabbing syndicate targeting the village common land.",
+        "run": "2026-12-22-00-43-gaon-ep1",
+        "summary": "",
+        "at": "2026-12-22T00:43:19.292Z"
+      },
+      {
+        "n": 2,
+        "title": "अंतिम पते की गवाही",
+        "plan": "Ramdas decides he must return the land to the village, but the documents need to be authenticated by the District office within forty-eight hours. The duo faces subtle pressure from the local syndicate to 'misplace' the papers. They embark on a quiet, arduous journey to the district headquarters, relying on old contacts and the sheer weight of historical truth. They manage to file the documents legally, successfully securing the village's heritage and preventing the eviction of families from their ancestral homes. Ramdas finally finds peace, feeling his life-long duty as a postman is at last complete.",
+        "cliffhanger": "The papers are verified by the authorities, and the land is declared protected; Ramdas watches from a distance as the village children play in the open field that was meant to be turned into a shopping complex."
+      }
+    ]
   }
 ]
