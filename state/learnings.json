@@ -1,24 +1,28 @@
 {
-  "at": "2026-12-22T19:40:56.512Z",
+  "at": "2026-12-23T19:21:57.943Z",
   "medViewsPerDay": 0.03,
   "summary": [
-    "Ground conflicts in relatable Indian social rituals and physical artifacts (e.g., wedding envelopes, bank receipts, ancestral land, sarees) rather than abstract corporate or IT settings.",
-    "Focus on family hierarchy clashes (father-in-law, mother, brother, tailor uncle) where loyalty is tested by financial stress or humiliation.",
-    "Prioritize domestic emotional stakes (sacrifice of stridhan, mother living in poverty, returning soldier) over modern workplace vengeance."
+    "Focus on high-stakes family conflicts where an underdog character faces a clear, immediate injustice.",
+    "Prioritize stories where a hidden secret or a betrayal is revealed through physical evidence like a document, letter, or key.",
+    "Ensure the protagonist undergoes a visible transformation from being mocked to proving their worth through hard work.",
+    "Avoid abstract emotional plots; every story must have a tangible 'win' or 'loss' at the end."
   ],
   "title": [
-    "Lead with the physical action or concrete object first (e.g., लिफाफा, संदूक, रसीद, कांपते हाथ) instead of character names or episode tags.",
-    "When formatting multi-part or series titles, place the emotional human event before the episode label, keeping series tags at the very end.",
-    "Keep thumbnail text strictly under 5-6 high-contrast Hindi words highlighting the exact turning point without clickbait exaggeration."
+    "Place the most dramatic human moment (the betrayal or the revelation) at the very beginning of the title.",
+    "Use honest, descriptive language; avoid clickbait that does not match the actual story content.",
+    "Include the specific format (e.g., 'Part 2', 'Episode X') at the end to help viewers track series progress.",
+    "Keep titles under 80 characters to ensure they are fully readable on mobile devices."
   ],
   "hook": [
-    "Drop the viewer directly into the physical confrontation or discovery within the first 10 seconds; do not start with scenery or lengthy backstories.",
-    "Name the exact relationship and stakes immediately (e.g., 'बाबूजी का कांपता हाथ', 'तिजोरी में रखी पीली रसीद') to stop the 5-second drop-off.",
-    "Pose the moral dilemma immediately in narration before transitioning to chronological events."
+    "Start the video with the climax or the most intense moment of the story, not with an introduction.",
+    "Immediately introduce the central conflict (money, land, or betrayal) within the first 10 seconds.",
+    "Use a clear, urgent tone to explain what is at stake for the protagonist right from the start.",
+    "Avoid slow-paced scene setting; jump straight into the action that drives the plot."
   ],
   "shorts": [
-    "Extract the single highest-voltage moment of direct insult or unexpected sacrifice (e.g., sari insulted in courtyard, mother pledging her home).",
-    "Avoid corporate jargon or technical words ('रिपोजिटरी', 'क्लाइंट', 'एडमिन राइट्स') which generated 0 views; use everyday colloquial Hindi.",
-    "Keep Short titles focused on one dramatic action sentence under 50 characters, ending with #shorts."
+    "Pick the most emotionally charged moment from the long video that stands alone without needing context.",
+    "Use a title that poses a question or highlights a specific, shocking action taken by a character.",
+    "Ensure the short has a clear beginning, middle, and end within the 60-second limit.",
+    "Focus on visual storytelling; if the short requires too much dialogue to explain, choose a different scene."
   ]
 }
