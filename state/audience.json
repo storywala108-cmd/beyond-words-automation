@@ -1,43 +1,43 @@
 {
-  "at": "2026-12-22T00:43:12.631Z",
+  "at": "2026-12-23T23:05:33.682Z",
   "channels": [
-    "Ghibli King",
-    "CHAUPALIYA",
-    "sez style ",
-    "AI Kanchan ",
-    "Aarohi Myths 1.5M"
+    "LAG HERO OP",
+    "GK Hindi Stories 1m",
+    "Point Of Heart 2.0",
+    "Urdu Story Room",
+    "AI Story Tool"
   ],
   "wants": [
     {
-      "topic": "Revenge of the Underestimated (IPS/CEO/Billionaire return)",
-      "evidence": "Ghibli King (aPc6BT6PGEw), CHAUPALIYA (artPSVoPqEE), Aarohi Myths (GE-3nnLLw4I)",
+      "topic": "Justice for the mistreated/betrayed",
+      "evidence": "High performance of 'Phri Kismat Ne Hisaab Liya' and 'Phir Jo Hua' themes across Point Of Heart 2.0 and AI Story Tool.",
       "strength": 10
     },
     {
-      "topic": "Familial Betrayal & Abuse of the Vulnerable (Widows/Orphans/Elderly)",
-      "evidence": "Aarohi Myths (KPPMP5mEv_I), Ghibli King (opQTI8FqsDQ), AI Kanchan (Qx4pSu0IOms)",
+      "topic": "Emotional/Heart-wrenching family rejection",
+      "evidence": "GK Hindi Stories 1m's massive success with 'Pyaase Musafir' and AI Story Tool's 'Ghar se nikala' narratives.",
       "strength": 9
     },
     {
-      "topic": "Justice for the Marginalized (Maid/Laborer/Poor girl)",
-      "evidence": "AI Kanchan (XgzzQ3xHX2Q), CHAUPALIYA (NivJcD5Va84)",
+      "topic": "Social status reversals (Rich to poor/Poor to rich)",
+      "evidence": "GK Hindi Stories 1m's 'Karodpati widow' and 'Ghar chhodkar karodpati ladki' titles.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Long-form character arcs where the 'revenge' isn't just a sudden reveal but a slow, satisfying process.",
-    "Stories that move away from the 'billionaire' trope into more grounded, realistic socio-economic struggles that still offer catharsis.",
-    "Interactions that address the 'villain's' perspective or internal monologue to make the drama feel less one-dimensional."
+    "Long-form emotional resolution (viewers often ask for 'part 2' when stories end abruptly)",
+    "Realistic character consequences (viewers complain when the 'villain' doesn't face sufficient social shame)",
+    "Authentic rural-urban cultural clashes in family settings"
   ],
   "saturated": [
-    "The 'Ghost/Supernatural' trope in family settings (seen in declining performance for 'sez style' and AI Kanchan).",
-    "Extreme, cartoonish villainy (e.g., 'evil sister-in-law' or 'stepmother' plots that lack nuance).",
-    "Tutorials or behind-the-scenes content (viewers explicitly ignore these in favor of pure narrative)."
+    "Generic 'ghost' or 'horror' stories mixed with family drama (often underperform)",
+    "Basic 'betrayal' stories without a strong twist or emotional hook",
+    "OST (Original Soundtrack) videos which see near-zero engagement compared to narrative content"
   ],
   "title_patterns": [
-    "The 'Then/Now' contrast (e.g., '9 years later IPS wife vs coconut seller husband').",
-    "The 'Public Humiliation/Reveal' hook (e.g., 'Everyone was shocked when...').",
-    "High-stakes emotional stakes with emoji-heavy thumbnails (😱💔🔥).",
-    "Direct address of the 'villain's' action followed by a vague, ominous outcome (e.g., '...then what happened left everyone speechless')."
+    "Use of high-stakes emotional triggers: 'Ghar se nikala' (kicked out of house), 'Karodpati' (millionaire), 'Bada faisla' (big decision)",
+    "Emoji-heavy clickbait: 😱, 💔, 😭, ✈️, 🔥",
+    "Curiosity gap endings: 'Phir jo hua kisi ne socha nahi tha' (what happened next was unthinkable)",
+    "Direct address to the viewer's emotional state: 'Jankar ud jayenge aap ke hosh' (your senses will be blown away)"
   ]
 }
