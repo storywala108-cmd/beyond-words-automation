@@ -78,5 +78,15 @@
     "recentLong": 2,
     "recentShort": 8,
     "opening": 0.42
+  },
+  {
+    "day": "2026-12-24",
+    "subs": 5,
+    "total": 3637,
+    "medLong": 1,
+    "medShort": 6,
+    "recentLong": 3,
+    "recentShort": 8,
+    "opening": 0.42
   }
 ]
