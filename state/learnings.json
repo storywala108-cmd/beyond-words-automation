@@ -1,28 +1,28 @@
 {
-  "at": "2026-12-24T19:16:24.261Z",
+  "at": "2026-12-25T19:02:42.647Z",
   "medViewsPerDay": 0.03,
   "summary": [
-    "Focus on high-stakes family moral conflicts involving respect, financial deceit, and sudden status reversals.",
-    "Set stories in relatable Indian socio-economic environments like wedding mandaps, village land disputes, and traditional workshops.",
-    "Anchor narrative tension around tangible objects or evidence such as bank receipts, uncashed money orders, or land deeds.",
-    "Prioritize stories featuring understated, hardworking protagonists who endure silent sacrifice before final vindication."
+    "Focus on high-stakes family drama, wedding tensions, and parental sacrifices over modern corporate or tech settings.",
+    "Feature humble, grounded occupations (halwai, railway gangman, fauji, tailor) that resonate strongly with the Hindi belt audience.",
+    "Drop IT/coding romance storylines completely as they consistently generate zero views.",
+    "Ensure stories deal with immediate moral choices, public humiliation, or unexpected acts of dignity."
   ],
   "title": [
-    "Place the core human emotional moment or visual confrontation at the very beginning of the title.",
-    "Keep overall title length strictly under 80 characters for full visibility on mobile devices.",
-    "Include concrete emotional anchors or specific figures like '2.5 लाख', 'जूठी पत्तल', or 'रसीद'.",
-    "Position series branding or episode tags at the end of the title rather than the front."
+    "Lead with the core emotional shock or social conflict, never with internal character names or series tags.",
+    "Place series episode markers at the very end of the title rather than at the front.",
+    "Include concrete, visually evocative objects in the title (dirty plates, red lantern, uncashed money order, sewing machine).",
+    "Keep titles under 80 characters to ensure the main conflict remains visible on mobile devices."
   ],
   "hook": [
-    "Open the story within the first 5 seconds directly at the moment of insult or key turning point.",
-    "Introduce the main physical clue or tangible object before reaching the 30-second mark.",
-    "Establish clear personal stakes immediately without prolonged atmospheric or background setup.",
-    "Deliver steady voiceover pacing to ensure viewer retention remains high past the initial opening."
+    "Start immediately at the moment of betrayal or humiliation within the first 10 seconds.",
+    "Introduce the opposing forces and class/emotional imbalance right away without long background setup.",
+    "Use direct action and vivid dialogue in the opening scene instead of passive exposition.",
+    "Anchor the scene in a relatable cultural setting like a wedding venue or a village court."
   ],
   "shorts": [
-    "Select high-drama clip moments featuring immediate emotional confrontation or public revelation.",
-    "Use straightforward, high-impact Hindi titles containing concrete details or exact numbers.",
-    "Avoid contextual buildup clips; start the Short directly on the visual climax.",
-    "Focus Shorts content on universal emotional triggers like maternal sacrifice and standing up against disrespect."
+    "Select scenes featuring instant moral justice or shocking visual contrasts (e.g., officer son seeing mother at brick kiln).",
+    "Title Shorts using the core dramatic action rather than vague character updates.",
+    "Avoid multi-part references or internal character names in Short titles.",
+    "Focus on high-emotion topics like mother's sacrifice, public insult, and secret receipts."
   ]
 }
