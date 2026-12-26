@@ -1,43 +1,47 @@
 {
-  "at": "2026-12-23T23:05:33.682Z",
+  "at": "2026-12-26T21:58:29.248Z",
   "channels": [
-    "LAG HERO OP",
-    "GK Hindi Stories 1m",
-    "Point Of Heart 2.0",
-    "Urdu Story Room",
-    "AI Story Tool"
+    "Mirastories",
+    "KAHAANTRIX",
+    "Gudiya Tales",
+    "Universe Story.     3.1M",
+    "Story Life"
   ],
   "wants": [
     {
-      "topic": "Justice for the mistreated/betrayed",
-      "evidence": "High performance of 'Phri Kismat Ne Hisaab Liya' and 'Phir Jo Hua' themes across Point Of Heart 2.0 and AI Story Tool.",
+      "topic": "Mother abandoning young children for a rich lover/wealth, returning years later to facing severe karma or shock",
+      "evidence": "Mirastories video 'अमीर प्रेमी के लिए 3 मासूम बच्चों को छोड़ गई माँ' (vsNormal 1557.62) and Story Life video 'Masoom Yateem Bachon Ko Amir Aashiq Ki Khatir Chor Gayi Maa' (vsNormal 72.30)",
       "strength": 10
     },
     {
-      "topic": "Emotional/Heart-wrenching family rejection",
-      "evidence": "GK Hindi Stories 1m's massive success with 'Pyaase Musafir' and AI Story Tool's 'Ghar se nikala' narratives.",
+      "topic": "Secretly wealthy billionaire disguised as a beggar who marries/saves an abused orphan girl or widow",
+      "evidence": "Gudiya Tales video 'लालची भाइयों ने जायदाद के लिए अनाथ बहन की शादी भिखारी से की...' (vsNormal 17.82) and KAHAANTRIX top videos featuring beggar-billionaire tropes",
       "strength": 9
     },
     {
-      "topic": "Social status reversals (Rich to poor/Poor to rich)",
-      "evidence": "GK Hindi Stories 1m's 'Karodpati widow' and 'Ghar chhodkar karodpati ladki' titles.",
+      "topic": "Cruelty/torture against pregnant daughter-in-law over dowry with immediate divine retribution (Mukafat-e-Amal)",
+      "evidence": "Universe Story videos 'Dahej Na Dene Par Saas Aur Sautan Ne Pregnant Bahu Par Kiya Zulm' (vsNormal 64.20) and Urdu equivalent (vsNormal 39.77)",
+      "strength": 8
+    },
+    {
+      "topic": "Orphaned elder sibling making extreme sacrifices to raise younger sister after parental betrayal/death",
+      "evidence": "Story Life video 'Yateem Bachcha Apni Choti Behan Ko Paalne Ke Liye Tarap Raha Tha' (vsNormal 6.02) and Universe Story 'A Little Girl Left Crying on the Streets' (vsNormal 204.77)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Long-form emotional resolution (viewers often ask for 'part 2' when stories end abruptly)",
-    "Realistic character consequences (viewers complain when the 'villain' doesn't face sufficient social shame)",
-    "Authentic rural-urban cultural clashes in family settings"
+    "Literary Premchand-style moral ambiguity and rich Hindustani prose; existing channels rely on repetitive, formulaic sensationalism.",
+    "Realistic psychological depth in long-term reunions (e.g., true emotional fallout after 15-16 years rather than sudden abrupt shock).",
+    "Stories exploring the father's perspective after spousal abandonment without immediate dramatic tropes."
   ],
   "saturated": [
-    "Generic 'ghost' or 'horror' stories mixed with family drama (often underperform)",
-    "Basic 'betrayal' stories without a strong twist or emotional hook",
-    "OST (Original Soundtrack) videos which see near-zero engagement compared to narrative content"
+    "Standard Saas-Bahu jewelry theft and domestic arguments (Story Life's video on this scored a low vsNormal of 0.01).",
+    "Generic disabled husband abandoned by unfaithful wife without high-stakes twists (Story Life vsNormal 0.01).",
+    "Basic fantasy/fairytale princess condition tropes (Gudiya Tales '12 राजकुमारों' scored vsNormal 1.0 vs their 17.82 peak)."
   ],
   "title_patterns": [
-    "Use of high-stakes emotional triggers: 'Ghar se nikala' (kicked out of house), 'Karodpati' (millionaire), 'Bada faisla' (big decision)",
-    "Emoji-heavy clickbait: 😱, 💔, 😭, ✈️, 🔥",
-    "Curiosity gap endings: 'Phir jo hua kisi ne socha nahi tha' (what happened next was unthinkable)",
-    "Direct address to the viewer's emotional state: 'Jankar ud jayenge aap ke hosh' (your senses will be blown away)"
+    "[Act of Extreme Betrayal/Abandonment] + [Time Jump (e.g. 15-16 Saal Baad)] + [Shocking Consequence (होश उड़ गए / फिर जो हुआ)]",
+    "[Cruel Action by Relatives] + [Secret Saviour Disguise (भिखारी बनकर आया करोड़पति)] + [Dramatic Outcome (फिर जो हुआ 😱)]",
+    "[Victim Status (मासूम यतीम / गर्भवती बहू)] + [Zulm/Torture Keyword] + [Moral Retribution Hook (Mukafat-e-Amal / होश उड़ गए)]"
   ]
 }
