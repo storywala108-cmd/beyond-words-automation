@@ -1,47 +1,49 @@
 {
-  "at": "2026-12-26T21:58:29.248Z",
+  "at": "2026-12-27T22:23:08.171Z",
   "channels": [
-    "Mirastories",
-    "KAHAANTRIX",
-    "Gudiya Tales",
-    "Universe Story.     3.1M",
-    "Story Life"
+    "Ghar Tak Toons",
+    "Kahaniyon Ka Safar",
+    "Ghibli King",
+    "CHAUPALIYA",
+    "sez style "
   ],
   "wants": [
     {
-      "topic": "Mother abandoning young children for a rich lover/wealth, returning years later to facing severe karma or shock",
-      "evidence": "Mirastories video 'अमीर प्रेमी के लिए 3 मासूम बच्चों को छोड़ गई माँ' (vsNormal 1557.62) and Story Life video 'Masoom Yateem Bachon Ko Amir Aashiq Ki Khatir Chor Gayi Maa' (vsNormal 72.30)",
+      "topic": "Extreme weather hardship paired with extreme hospitality from poor families",
+      "evidence": "Ghar Tak Toons' 'ठंड में गरीब घर आए मेहमान' achieved 239.24x vsNormal (4.2M views in 9 days) and 'बारिश में गरीब के घर आए मेहमान' (19.93x vsNormal)",
       "strength": 10
     },
     {
-      "topic": "Secretly wealthy billionaire disguised as a beggar who marries/saves an abused orphan girl or widow",
-      "evidence": "Gudiya Tales video 'लालची भाइयों ने जायदाद के लिए अनाथ बहन की शादी भिखारी से की...' (vsNormal 17.82) and KAHAANTRIX top videos featuring beggar-billionaire tropes",
+      "topic": "Status-reversal post-separation (e.g., DSP/IPS wife returning after years to find estranged husband in extreme poverty)",
+      "evidence": "Kahaniyon Ka Safar's DSP wife/sanitation worker story (125k views/day) and Ghibli King's '9 साल बाद IPS बनकर लौटी पत्नी... सड़क किनारे नारियल बेचता मिला पति' (5.97x vsNormal)",
       "strength": 9
     },
     {
-      "topic": "Cruelty/torture against pregnant daughter-in-law over dowry with immediate divine retribution (Mukafat-e-Amal)",
-      "evidence": "Universe Story videos 'Dahej Na Dene Par Saas Aur Sautan Ne Pregnant Bahu Par Kiya Zulm' (vsNormal 64.20) and Urdu equivalent (vsNormal 39.77)",
-      "strength": 8
+      "topic": "Underdog forced-marriage revenge where cruel in-laws marry victim off to a 'beggar' who is secretly a billionaire",
+      "evidence": "CHAUPALIYA's 'लालची भाभियों ने ननद को भिखारी से ब्याहा, वही निकला करोड़पति' (14M views, 535k views/day, 1.12x vsNormal)",
+      "strength": 9
     },
     {
-      "topic": "Orphaned elder sibling making extreme sacrifices to raise younger sister after parental betrayal/death",
-      "evidence": "Story Life video 'Yateem Bachcha Apni Choti Behan Ko Paalne Ke Liye Tarap Raha Tha' (vsNormal 6.02) and Universe Story 'A Little Girl Left Crying on the Streets' (vsNormal 204.77)",
+      "topic": "Sibling survival against poverty (orphans caring for younger siblings, sisters rebuilding life together)",
+      "evidence": "Ghibli King's orphan child begging for milk for younger sister (9.95x vsNormal) and sez style's underground home building (4.37x vsNormal)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Literary Premchand-style moral ambiguity and rich Hindustani prose; existing channels rely on repetitive, formulaic sensationalism.",
-    "Realistic psychological depth in long-term reunions (e.g., true emotional fallout after 15-16 years rather than sudden abrupt shock).",
-    "Stories exploring the father's perspective after spousal abandonment without immediate dramatic tropes."
+    "Realistic Premchand-style moral dilemmas with nuanced grey characters instead of exaggerated 'secret billionaire/IPS' plot armors",
+    "Grounded emotional drama depicting middle-class domestic sacrifices during natural or financial crises",
+    "Nuanced emotional resolution between separated couples beyond pure shock-value revenge"
   ],
   "saturated": [
-    "Standard Saas-Bahu jewelry theft and domestic arguments (Story Life's video on this scored a low vsNormal of 0.01).",
-    "Generic disabled husband abandoned by unfaithful wife without high-stakes twists (Story Life vsNormal 0.01).",
-    "Basic fantasy/fairytale princess condition tropes (Gudiya Tales '12 राजकुमारों' scored vsNormal 1.0 vs their 17.82 peak)."
+    "Rich businessman hiring/rescuing a poor girl selling street food",
+    "Husband abandoning his family and returning 10 years later as a Sadhu (monk)",
+    "Domestic servant falsely accused of theft by wealthy employers",
+    "Greedy local shopkeeper/ration provider getting instant karmic punishment",
+    "Behind-the-scenes meta tutorials on video production"
   ],
   "title_patterns": [
-    "[Act of Extreme Betrayal/Abandonment] + [Time Jump (e.g. 15-16 Saal Baad)] + [Shocking Consequence (होश उड़ गए / फिर जो हुआ)]",
-    "[Cruel Action by Relatives] + [Secret Saviour Disguise (भिखारी बनकर आया करोड़पति)] + [Dramatic Outcome (फिर जो हुआ 😱)]",
-    "[Victim Status (मासूम यतीम / गर्भवती बहू)] + [Zulm/Torture Keyword] + [Moral Retribution Hook (Mukafat-e-Amal / होश उड़ गए)]"
+    "[Time Gap: X साल बाद] [High Status: IPS/DSP/SP] बनकर [लौटी/लौटा] [Wife/Husband]... [Humble Location: सड़क किनारे/चाय की टपरी पर] [Low Status Activity] 😱💔",
+    "[Extreme Weather: ठंड/बारिश] में गरीब घर आए मेहमान | [Moral/Emotional Hook]",
+    "[Cruel Relatives: लालची भाभियों] ने [Victim: ननद] को [Low Status: भिखारी] से ब्याहा, वही निकला [Secret Wealth: करोड़पति], फिर जो हुआ... 😱"
   ]
 }
