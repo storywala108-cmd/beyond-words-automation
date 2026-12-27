@@ -1,28 +1,24 @@
 {
-  "at": "2026-12-27T05:53:48.280Z",
+  "at": "2026-12-27T18:15:38.108Z",
   "medViewsPerDay": 0.03,
   "summary": [
-    "Focus on high-stakes family conflicts involving parents, weddings, or social humiliation.",
-    "Ensure the story revolves around a 'hidden secret' or 'forgotten sacrifice' that is revealed at the climax.",
-    "Prioritize emotional injustice (e.g., a child shaming a parent) over workplace or technical drama.",
-    "Keep narratives grounded in traditional Indian social structures where status and respect are central."
+    "Focus primarily on rooted family drama, wedding tensions, and parent-child sacrifice stories, which consistently perform best.",
+    "Avoid corporate IT, modern tech, or office betrayal themes, as they repeatedly get zero views and impressions.",
+    "Base stories around concrete physical objects of conflict like financial ledgers, land papers, wedding envelopes, or uncashed money orders."
   ],
   "title": [
-    "Place the most emotional human moment or conflict at the very beginning of the title.",
-    "Use honest, descriptive language that summarizes the core conflict without clickbait.",
-    "Include a relevant emoji at the end to signify the genre (e.g., 💍 for weddings, 💔 for betrayal).",
-    "Keep titles under 80 characters to ensure they are fully readable on mobile devices."
+    "Put the human emotional clash or specific tangible object at the very beginning of the title.",
+    "Keep titles under 70 characters using simple, everyday Hindi spoken across the Hindi belt.",
+    "Be completely honest to the plot without misleading clickbait or exaggerated claims."
   ],
   "hook": [
-    "Start the video immediately with the central conflict, not a slow introduction.",
-    "State the 'injustice' within the first 30 seconds to establish immediate stakes.",
-    "Use a direct, conversational tone that addresses the viewer's empathy.",
-    "Avoid long scene-setting; jump straight into the moment of tension."
+    "Start immediately in the middle of the confrontation or high-stakes moment in the first 10 seconds.",
+    "State the central emotional dilemma within the first two sentences rather than setting up background details.",
+    "Show a tangible physical action or object early to visually anchor the listener."
   ],
   "shorts": [
-    "Focus on a single, high-tension moment from the long video that can stand alone.",
-    "Use the most dramatic dialogue line from the story as the title.",
-    "Ensure the Short title clearly hints at a 'twist' or 'reaction' to encourage clicks.",
-    "Do not use generic titles; ensure every Short title is unique to the specific scene."
+    "Select moments featuring severe emotional disrespect or major parental sacrifices.",
+    "Strictly avoid technical, office, or admin-rights content for Shorts.",
+    "Write short titles that clearly state the moral or emotional conflict in simple Hindi."
   ]
 }
