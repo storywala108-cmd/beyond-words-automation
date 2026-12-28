@@ -1,24 +1,28 @@
 {
-  "at": "2026-12-27T18:15:38.108Z",
-  "medViewsPerDay": 0.03,
+  "at": "2026-12-28T22:59:34.949Z",
+  "medViewsPerDay": 0.02,
   "summary": [
-    "Focus primarily on rooted family drama, wedding tensions, and parent-child sacrifice stories, which consistently perform best.",
-    "Avoid corporate IT, modern tech, or office betrayal themes, as they repeatedly get zero views and impressions.",
-    "Base stories around concrete physical objects of conflict like financial ledgers, land papers, wedding envelopes, or uncashed money orders."
+    "Focus on high-stakes family conflicts involving social status or betrayal.",
+    "Prioritize stories where a 'hidden' truth or past sacrifice is revealed in a public setting.",
+    "Ensure the protagonist faces a clear, unfair challenge that requires a moral or clever resolution.",
+    "Avoid abstract plots; keep stories grounded in relatable Indian settings like weddings, workplaces, or villages."
   ],
   "title": [
-    "Put the human emotional clash or specific tangible object at the very beginning of the title.",
-    "Keep titles under 70 characters using simple, everyday Hindi spoken across the Hindi belt.",
-    "Be completely honest to the plot without misleading clickbait or exaggerated claims."
+    "Start with the human emotional moment or the central conflict first.",
+    "Include a high-stakes 'then what happened' element to create curiosity.",
+    "Use honest, descriptive language; avoid clickbait that does not match the story content.",
+    "Keep titles under 80 characters to ensure they are fully readable on mobile devices."
   ],
   "hook": [
-    "Start immediately in the middle of the confrontation or high-stakes moment in the first 10 seconds.",
-    "State the central emotional dilemma within the first two sentences rather than setting up background details.",
-    "Show a tangible physical action or object early to visually anchor the listener."
+    "Start immediately with the most intense moment of the conflict, not a slow introduction.",
+    "Clearly state the unfair treatment or the 'betrayal' within the first 30 seconds.",
+    "Use a strong visual or emotional anchor to keep the viewer from clicking away.",
+    "Avoid long character introductions; jump straight into the action that defines the character."
   ],
   "shorts": [
-    "Select moments featuring severe emotional disrespect or major parental sacrifices.",
-    "Strictly avoid technical, office, or admin-rights content for Shorts.",
-    "Write short titles that clearly state the moral or emotional conflict in simple Hindi."
+    "Focus on a single, high-impact emotional beat from the story.",
+    "Use a title that highlights a specific, shocking action (e.g., 'son did this', 'father said that').",
+    "Ensure the first frame of the Short contains the conflict, not a title card.",
+    "Keep the pacing fast; cut out all pauses and unnecessary dialogue."
   ]
 }
