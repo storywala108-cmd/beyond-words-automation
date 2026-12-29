@@ -1,28 +1,24 @@
 {
-  "at": "2026-12-28T22:59:34.949Z",
+  "at": "2026-12-29T20:30:04.941Z",
   "medViewsPerDay": 0.02,
   "summary": [
-    "Focus on high-stakes family conflicts involving social status or betrayal.",
-    "Prioritize stories where a 'hidden' truth or past sacrifice is revealed in a public setting.",
-    "Ensure the protagonist faces a clear, unfair challenge that requires a moral or clever resolution.",
-    "Avoid abstract plots; keep stories grounded in relatable Indian settings like weddings, workplaces, or villages."
+    "Choose stories centered on high-stakes Indian family moments (weddings, parental sacrifices, village conflicts) over modern corporate/IT environments.",
+    "Anchor central story conflicts around tangible physical objects (an envelope, a ledger, a saree, a lantern) rather than abstract technical assets like code or software rights.",
+    "Root character motivations in traditional social values, respect, and betrayal within close personal relationships."
   ],
   "title": [
-    "Start with the human emotional moment or the central conflict first.",
-    "Include a high-stakes 'then what happened' element to create curiosity.",
-    "Use honest, descriptive language; avoid clickbait that does not match the story content.",
-    "Keep titles under 80 characters to ensure they are fully readable on mobile devices."
+    "Place the emotional human drama and primary conflict at the very beginning of the title.",
+    "Keep total title length under 80 characters for full readability on mobile screens without truncation.",
+    "Move series names and episode tags to the end of the title so the core hook is read first."
   ],
   "hook": [
-    "Start immediately with the most intense moment of the conflict, not a slow introduction.",
-    "Clearly state the unfair treatment or the 'betrayal' within the first 30 seconds.",
-    "Use a strong visual or emotional anchor to keep the viewer from clicking away.",
-    "Avoid long character introductions; jump straight into the action that defines the character."
+    "Start the video narration immediately at the turning point of action within the first 5 seconds.",
+    "Show explicit emotional tension or disrespect in the opening line instead of background setup.",
+    "Introduce the key physical object or stakes before giving long character introductions."
   ],
   "shorts": [
-    "Focus on a single, high-impact emotional beat from the story.",
-    "Use a title that highlights a specific, shocking action (e.g., 'son did this', 'father said that').",
-    "Ensure the first frame of the Short contains the conflict, not a title card.",
-    "Keep the pacing fast; cut out all pauses and unnecessary dialogue."
+    "Select Short clips featuring raw emotional confrontations or public disrespect, which drive over 50% retention.",
+    "Avoid Shorts focused on technical corporate dialogue or administrative workplace actions.",
+    "Use titles that state the dramatic social situation clearly rather than scene numbers or generic summaries."
   ]
 }
