@@ -1,24 +1,28 @@
 {
-  "at": "2026-12-29T20:30:04.941Z",
+  "at": "2026-12-30T19:55:30.194Z",
   "medViewsPerDay": 0.02,
   "summary": [
-    "Choose stories centered on high-stakes Indian family moments (weddings, parental sacrifices, village conflicts) over modern corporate/IT environments.",
-    "Anchor central story conflicts around tangible physical objects (an envelope, a ledger, a saree, a lantern) rather than abstract technical assets like code or software rights.",
-    "Root character motivations in traditional social values, respect, and betrayal within close personal relationships."
+    "Focus stories on grounded family dynamics and high-stakes social drama (wedding disputes, parental sacrifice, land/dignity) rather than modern corporate or tech environments.",
+    "Center betrayals around personal relationships and public honor rather than office politics or IP ownership.",
+    "Prioritize Hindi belt cultural realities like mandis, village politics, railway workers, and family elder respect.",
+    "Ensure character motives stem from family honor, survival, and deep emotional bonds rather than career advancement."
   ],
   "title": [
-    "Place the emotional human drama and primary conflict at the very beginning of the title.",
-    "Keep total title length under 80 characters for full readability on mobile screens without truncation.",
-    "Move series names and episode tags to the end of the title so the core hook is read first."
+    "Place the core human conflict or emotional shock in the first 5 words of the title.",
+    "Use concrete dramatic symbols (like red lantern, old ledger, legal papers) instead of technical jargon like repository or code.",
+    "Keep part numbers or episode tags at the end so the story hook remains prominent.",
+    "Strictly limit titles to under 80 characters while preserving honest narrative context."
   ],
   "hook": [
-    "Start the video narration immediately at the turning point of action within the first 5 seconds.",
-    "Show explicit emotional tension or disrespect in the opening line instead of background setup.",
-    "Introduce the key physical object or stakes before giving long character introductions."
+    "Start immediately with active dialogue or a dramatic physical event in the first 10 seconds.",
+    "Skip long corporate backstories and jump directly into the moment of betrayal or confrontation.",
+    "Establish the central stakes (e.g., a mother's dignity, a father's secret) right at the opening.",
+    "Keep narration concise and emotionally driven to reduce drop-offs in the first 30 seconds."
   ],
   "shorts": [
-    "Select Short clips featuring raw emotional confrontations or public disrespect, which drive over 50% retention.",
-    "Avoid Shorts focused on technical corporate dialogue or administrative workplace actions.",
-    "Use titles that state the dramatic social situation clearly rather than scene numbers or generic summaries."
+    "Select moments featuring intense social humiliation, public confrontation, or deep sacrifice.",
+    "Avoid technical or dry business scenes like contract signings or software approvals.",
+    "Write titles focused strictly on the core emotional flashpoint rather than narrative summaries.",
+    "Include clear, high-retention titles ending with #shorts."
   ]
 }
