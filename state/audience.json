@@ -1,49 +1,45 @@
 {
-  "at": "2026-12-27T22:23:08.171Z",
+  "at": "2026-12-29T23:44:27.686Z",
   "channels": [
-    "Ghar Tak Toons",
-    "Kahaniyon Ka Safar",
-    "Ghibli King",
-    "CHAUPALIYA",
-    "sez style "
+    "AI Kanchan ",
+    "Aarohi Myths 1.5M",
+    "GK Hindi Stories 1m",
+    "Point Of Heart 2.0",
+    "Urdu Story Room"
   ],
   "wants": [
     {
-      "topic": "Extreme weather hardship paired with extreme hospitality from poor families",
-      "evidence": "Ghar Tak Toons' 'ठंड में गरीब घर आए मेहमान' achieved 239.24x vsNormal (4.2M views in 9 days) and 'बारिश में गरीब के घर आए मेहमान' (19.93x vsNormal)",
-      "strength": 10
-    },
-    {
-      "topic": "Status-reversal post-separation (e.g., DSP/IPS wife returning after years to find estranged husband in extreme poverty)",
-      "evidence": "Kahaniyon Ka Safar's DSP wife/sanitation worker story (125k views/day) and Ghibli King's '9 साल बाद IPS बनकर लौटी पत्नी... सड़क किनारे नारियल बेचता मिला पति' (5.97x vsNormal)",
+      "topic": "Cruel Daughter-in-law abusing elderly parents while son is away, followed by sudden exposure/karma",
+      "evidence": "Aarohi Myths ('2 साल बाद घर लौटे बेटे ने बूढ़े माँ बाप को ईंट भट्ठे पर मजदूरी करते देखा', vsNormal: 27.51) and Point Of Heart 2.0 ('Biwi Ki Baaton Mein Aa Kar Bete Ne Maa Baap...', vsNormal: 9.63)",
       "strength": 9
     },
     {
-      "topic": "Underdog forced-marriage revenge where cruel in-laws marry victim off to a 'beggar' who is secretly a billionaire",
-      "evidence": "CHAUPALIYA's 'लालची भाभियों ने ननद को भिखारी से ब्याहा, वही निकला करोड़पति' (14M views, 535k views/day, 1.12x vsNormal)",
+      "topic": "Husband/In-laws kicking out pregnant wife or wife who gave birth to a baby girl",
+      "evidence": "Point Of Heart 2.0 ('Pehli Beti Hui To Gaon Ki Biwi Ko...', vsNormal: 69.19; 'Hamila Bahu Ko Ghar Se Nikaal Diya', vsNormal: 36.38)",
       "strength": 9
     },
     {
-      "topic": "Sibling survival against poverty (orphans caring for younger siblings, sisters rebuilding life together)",
-      "evidence": "Ghibli King's orphan child begging for milk for younger sister (9.95x vsNormal) and sez style's underground home building (4.37x vsNormal)",
+      "topic": "Secret millionaire / rich stranger intervening to rescue helpless person and punish abusers",
+      "evidence": "AI Kanchan ('करोड़पति लड़की माँ को खाना खिलाया', vsNormal: 3.48), Aarohi Myths ('करोड़पति मालिक का बेटा', vsNormal: 11.36), GK Hindi Stories ('करोड़पति विधवा ने तूफानी रात में...', vsNormal: 103.49)",
+      "strength": 8
+    },
+    {
+      "topic": "Taboo family dynamics with intense drama (e.g., widowed sister-in-law & brother-in-law city move)",
+      "evidence": "Aarohi Myths ('विधवा भाभी को शहर ले गया देवर...', vsNormal: 28.01)",
       "strength": 8
     }
   ],
   "gaps": [
-    "Realistic Premchand-style moral dilemmas with nuanced grey characters instead of exaggerated 'secret billionaire/IPS' plot armors",
-    "Grounded emotional drama depicting middle-class domestic sacrifices during natural or financial crises",
-    "Nuanced emotional resolution between separated couples beyond pure shock-value revenge"
+    "Realistic, literary Premchand-style emotional resolution for abandoned mothers that avoids over-the-top fantasy/horror tropes",
+    "Nuanced stories about modern inter-generational conflicts where the son balances both wife and parents without immediate extreme villanization"
   ],
   "saturated": [
-    "Rich businessman hiring/rescuing a poor girl selling street food",
-    "Husband abandoning his family and returning 10 years later as a Sadhu (monk)",
-    "Domestic servant falsely accused of theft by wealthy employers",
-    "Greedy local shopkeeper/ration provider getting instant karmic punishment",
-    "Behind-the-scenes meta tutorials on video production"
+    "Out-of-place supernatural/horror stories on emotional family channels (e.g., भूत दूल्हा, अघोरी की रहस्यमयी रात - perform at < 0.01 vsNormal)",
+    "Standard non-dramatic stepmother/stepsister maid tropes (Sauteli Beti Ko Ghar Ki Nokarani)"
   ],
   "title_patterns": [
-    "[Time Gap: X साल बाद] [High Status: IPS/DSP/SP] बनकर [लौटी/लौटा] [Wife/Husband]... [Humble Location: सड़क किनारे/चाय की टपरी पर] [Low Status Activity] 😱💔",
-    "[Extreme Weather: ठंड/बारिश] में गरीब घर आए मेहमान | [Moral/Emotional Hook]",
-    "[Cruel Relatives: लालची भाभियों] ने [Victim: ननद] को [Low Status: भिखारी] से ब्याहा, वही निकला [Secret Wealth: करोड़पति], फिर जो हुआ... 😱"
+    "[Severe Injustice / Shocking Family Action] + फिर जो हुआ + [Emotional Outcome / रूह काँप गई / सच्चाई खुली] + 😱😭💔",
+    "[Rich Person Hiding Identity / Kindness to Stranger] + फिर किस्मत ने हिसाब लिया / सबके होश उड़ गए",
+    "[Cruelty against Pregnant Wife / Baby Girl] + Phir Kismat Ne Hisaab Liya"
   ]
 }
