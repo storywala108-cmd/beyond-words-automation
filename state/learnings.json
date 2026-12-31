@@ -1,28 +1,24 @@
 {
-  "at": "2026-12-30T19:55:30.194Z",
-  "medViewsPerDay": 0.02,
+  "at": "2026-12-31T20:14:50.795Z",
+  "medViewsPerDay": 0.03,
   "summary": [
-    "Focus stories on grounded family dynamics and high-stakes social drama (wedding disputes, parental sacrifice, land/dignity) rather than modern corporate or tech environments.",
-    "Center betrayals around personal relationships and public honor rather than office politics or IP ownership.",
-    "Prioritize Hindi belt cultural realities like mandis, village politics, railway workers, and family elder respect.",
-    "Ensure character motives stem from family honor, survival, and deep emotional bonds rather than career advancement."
+    "Prioritize wedding dynamics, village land conflicts, and parental sacrifice themes over IT/tech office drama, as wedding and parent themes yielded the highest audience reach and views.",
+    "Root conflicts in traditional Hindi belt social structures (galla mandi, family pride, elder ill-treatment) rather than abstract corporate IT settings like Hinjewadi code repositories.",
+    "Ensure stories focus on immediate emotional turning points—such as sudden deceit during a crisis or public humiliation—rather than prolonged technical setups."
   ],
   "title": [
-    "Place the core human conflict or emotional shock in the first 5 words of the title.",
-    "Use concrete dramatic symbols (like red lantern, old ledger, legal papers) instead of technical jargon like repository or code.",
-    "Keep part numbers or episode tags at the end so the story hook remains prominent.",
-    "Strictly limit titles to under 80 characters while preserving honest narrative context."
+    "Place the main emotional shock or human confrontation right at the start of the title instead of technical labels or generic premises.",
+    "Avoid front-loading titles with heavy series branding like 'एपिसोड 1' or 'भाग 2'; present the narrative hook first to maximize clicks.",
+    "Keep title vocabulary grounded in everyday conversational Hindi spoken in the Hindi belt (e.g., 'बाबूजी', 'ससुर', 'गारा ढोना', 'बही-खाता') and strictly under 80 characters."
   ],
   "hook": [
-    "Start immediately with active dialogue or a dramatic physical event in the first 10 seconds.",
-    "Skip long corporate backstories and jump directly into the moment of betrayal or confrontation.",
-    "Establish the central stakes (e.g., a mother's dignity, a father's secret) right at the opening.",
-    "Keep narration concise and emotionally driven to reduce drop-offs in the first 30 seconds."
+    "Start the video narration directly at the central moment of tension or betrayal within the first 10 seconds, cutting out lengthy atmospheric introductions.",
+    "Introduce the key relationship and immediate high-stakes sacrifice before explaining background history.",
+    "Use direct dialogue or a jarring action in the opening sentences to hold early audience retention past the initial drop-off mark."
   ],
   "shorts": [
-    "Select moments featuring intense social humiliation, public confrontation, or deep sacrifice.",
-    "Avoid technical or dry business scenes like contract signings or software approvals.",
-    "Write titles focused strictly on the core emotional flashpoint rather than narrative summaries.",
-    "Include clear, high-retention titles ending with #shorts."
+    "Select moments depicting raw family conflict, public disrespect, or dramatic triumph (e.g., wedding insults or maternal sacrifices) which consistently generate higher watch time.",
+    "Write Shorts titles that clearly name the specific action and emotion without complex corporate jargon.",
+    "Keep Shorts story arcs self-contained within 30-50 seconds to maintain high completion percentages."
   ]
 }
