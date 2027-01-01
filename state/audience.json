@@ -1,45 +1,39 @@
 {
-  "at": "2026-12-29T23:44:27.686Z",
+  "at": "2027-01-01T23:47:41.124Z",
   "channels": [
-    "AI Kanchan ",
-    "Aarohi Myths 1.5M",
-    "GK Hindi Stories 1m",
-    "Point Of Heart 2.0",
-    "Urdu Story Room"
+    "Mirastories",
+    "KAHAANTRIX",
+    "Gudiya Tales",
+    "Universe Story.     3.1M",
+    "Story Life"
   ],
   "wants": [
     {
-      "topic": "Cruel Daughter-in-law abusing elderly parents while son is away, followed by sudden exposure/karma",
-      "evidence": "Aarohi Myths ('2 साल बाद घर लौटे बेटे ने बूढ़े माँ बाप को ईंट भट्ठे पर मजदूरी करते देखा', vsNormal: 27.51) and Point Of Heart 2.0 ('Biwi Ki Baaton Mein Aa Kar Bete Ne Maa Baap...', vsNormal: 9.63)",
+      "topic": "Mother abandoning young children for a rich lover, returning years later to a dramatic karmic twist",
+      "evidence": "Mirastories (vsNormal: 180.53, 10M+ views), Story Life (vsNormal: 93.85, 23M+ views), and Universe Story (vsNormal: 207.76, 3.5M views) all spiked massively on this exact storyline.",
+      "strength": 10
+    },
+    {
+      "topic": "Billionaire disguised as a beggar testing family greed and rewarding the abused orphan/daughter-in-law",
+      "evidence": "Gudiya Tales (vsNormal: 17.4, 23M views) and KAHAANTRIX top videos (8.9M and 2.6M views) consistently out-perform standard family dramas with this trope.",
       "strength": 9
     },
     {
-      "topic": "Husband/In-laws kicking out pregnant wife or wife who gave birth to a baby girl",
-      "evidence": "Point Of Heart 2.0 ('Pehli Beti Hui To Gaon Ki Biwi Ko...', vsNormal: 69.19; 'Hamila Bahu Ko Ghar Se Nikaal Diya', vsNormal: 36.38)",
-      "strength": 9
-    },
-    {
-      "topic": "Secret millionaire / rich stranger intervening to rescue helpless person and punish abusers",
-      "evidence": "AI Kanchan ('करोड़पति लड़की माँ को खाना खिलाया', vsNormal: 3.48), Aarohi Myths ('करोड़पति मालिक का बेटा', vsNormal: 11.36), GK Hindi Stories ('करोड़पति विधवा ने तूफानी रात में...', vsNormal: 103.49)",
-      "strength": 8
-    },
-    {
-      "topic": "Taboo family dynamics with intense drama (e.g., widowed sister-in-law & brother-in-law city move)",
-      "evidence": "Aarohi Myths ('विधवा भाभी को शहर ले गया देवर...', vsNormal: 28.01)",
+      "topic": "Orphaned siblings struggling against poverty, particularly elder brother taking care of younger sister",
+      "evidence": "Story Life video 'Yateem Bachcha Apni Choti Behan Ko Paalne Ke Liye Tarap Raha Tha' achieved 5.66x normal views.",
       "strength": 8
     }
   ],
   "gaps": [
-    "Realistic, literary Premchand-style emotional resolution for abandoned mothers that avoids over-the-top fantasy/horror tropes",
-    "Nuanced stories about modern inter-generational conflicts where the son balances both wife and parents without immediate extreme villanization"
+    "Groundment in classic Premchand-style realistic moral dilemmas and literary narrative tone, as most viral hits lean heavily into exaggerated Pakistani soap opera tropes.",
+    "Detailed emotional aftermath and psychological depth of abandoned children growing up self-reliant, beyond just the sudden 16-year time-leap twist."
   ],
   "saturated": [
-    "Out-of-place supernatural/horror stories on emotional family channels (e.g., भूत दूल्हा, अघोरी की रहस्यमयी रात - perform at < 0.01 vsNormal)",
-    "Standard non-dramatic stepmother/stepsister maid tropes (Sauteli Beti Ko Ghar Ki Nokarani)"
+    "Generic princess/fairytale folklore stories ('राजकुमारी की शर्ते') without realistic Indian social drama hooks.",
+    "Repetitive dowry abuse by mother-in-law/sautan stories lacking unique plot twists or karma elements."
   ],
   "title_patterns": [
-    "[Severe Injustice / Shocking Family Action] + फिर जो हुआ + [Emotional Outcome / रूह काँप गई / सच्चाई खुली] + 😱😭💔",
-    "[Rich Person Hiding Identity / Kindness to Stranger] + फिर किस्मत ने हिसाब लिया / सबके होश उड़ गए",
-    "[Cruelty against Pregnant Wife / Baby Girl] + Phir Kismat Ne Hisaab Liya"
+    "[Betrayal/Cruel Act] + [Time Leap (15-16 साल बाद)] + [Shocking Twist Hook ('फिर जो हुआ/होश उड़ गए')]",
+    "[Extreme Low Identity (भिखारी/गरीब)] समझकर [Cruelty], वही निकला [Secret Billionaire/करोड़पति]… [Emotional Payoff]"
   ]
 }
