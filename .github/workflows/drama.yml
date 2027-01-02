@@ -123,7 +123,7 @@ jobs:
           printf '%s\n' "$ENV_FILE" | tr -d '\r' > .env
           git pull -q || true
           D=$(python -c "import json; print(json.load(open('runs/farm.json'))['dir'])")
-          [ -d in ] && cp -rn in/. "$D"/ ; ls "$D" | grep -c "^mot" || true
+          if [ -d in ]; then cp -r in/. "$D"/; fi; ls "$D" | grep -c "^mot" || true
           node scripts/drama/make.js film
       - name: Into the queue
         if: vars.DRAMA_QUEUE == 'on'

@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     concurrency: { group: make, cancel-in-progress: false }
-    if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'make') || (github.event_name == 'schedule' && startsWith(github.event.schedule, '15 ') && vars.AUTO_POST == 'on')
+    if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'make') || (github.event_name == 'schedule' && startsWith(github.event.schedule, '15 ') && vars.AUTO_POST == 'on' && vars.DRAMA_MAKE != 'on')   # the drama series uses the same free pictures a day
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
