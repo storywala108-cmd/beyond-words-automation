@@ -16,14 +16,15 @@ def get(n):
 t = time.time(); list(ThreadPoolExecutor(4).map(get, FILES)); print('models', round(time.time() - t), 's', flush=True)
 if not glob.glob(D + '/sd/**/sd-cli', recursive=True): zipfile.ZipFile(D + '/sd.zip').extractall(D + '/sd')
 C = glob.glob(D + '/sd/**/sd-cli', recursive=True)[0]; os.chmod(C, 0o755); env = {**os.environ, 'LD_LIBRARY_PATH': os.path.dirname(C)}
-W, Ht = 704, 416; took = 0; n = 0
+took = 0; n = 0
 for j in J:
+    W, Ht = j.get('size') or (704, 416)      # small far faces melt at 704x416: they need a bigger picture (2027-01-02)
     if time.time() + max(took * 1.15, 600) > END: print('time is up, the rest next run'); break
     # owner 2026-12-29 "fast": 73 frames cost half of 121, so the movement is made short and slowed down smoothly (drama 2027-01-02: at most 1.35x, people must move at a natural speed)
-    want = float(j['seconds']) + .15; f = next((n for n in (49, 73, 97, 121) if n / 24 * 1.35 >= want), 121); t = time.time(); a = j['out'] + '.avi'; png = j['out'] + '.png'
+    want = float(j['seconds']) + .15; f = next((n for n in (49, 73, 97, 121) if n / 24 * 1.35 >= want), 121); f = j.get('frames') or f; t = time.time(); a = j['out'] + '.avi'; png = j['out'] + '.png'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', j['image'], '-vf', f'scale={W}:{Ht}:force_original_aspect_ratio=increase,crop={W}:{Ht}', png], check=True)
     r = subprocess.run([C, '-M', 'vid_gen', '--diffusion-model', D + '/wan.gguf', '--t5xxl', D + '/t5.gguf', '--vae', D + '/vae.safetensors', '--tae', D + '/tiny.safetensors', '-i', png, '-p', j['prompt'], '--cfg-scale', '1',
-        '--steps', '4', '--sampling-method', 'euler', '--flow-shift', '5', '-W', str(W), '-H', str(Ht), '--video-frames', str(f), '--fps', '24', '--diffusion-fa', '--mmap', '-t', str(os.cpu_count()), '-s', str(j.get('seed', 7)), '-o', a], env=env, capture_output=True, text=True, timeout=5400)
+        '--steps', '4', '--sampling-method', 'euler', '--flow-shift', '5', '-W', str(W), '-H', str(Ht), '--video-frames', str(f), '--fps', '24', '--diffusion-fa', '--mmap', '-t', str(os.cpu_count()), '-s', str(j.get('seed', 7)), '-o', a], env=env, capture_output=True, text=True, timeout=20000)
     if r.returncode or not os.path.exists(a): print('failed', os.path.basename(j['out']), (r.stdout + r.stderr)[-300:], flush=True); continue
     k = min(2.1, want / (f / 24)); smooth = ['-vf', f'setpts={k:.4f}*PTS,minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1'] if k > 1.02 else ['-vf', 'fps=25']
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a, *smooth, '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', j['out'] + '.part.mp4'], check=True); os.replace(j['out'] + '.part.mp4', j['out']); os.remove(a); os.remove(png)
