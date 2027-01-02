@@ -44,13 +44,15 @@ await download(f.id, local);
 const p = { ...f.appProperties };
 const mark = async extra => { Object.assign(p, extra); await setProps(f.id, extra); };
 const link = `https://youtu.be/${videoId}`;
-const tags = '#shorts #hindikahani #familydrama #emotionalstory #beyondwords';
-const caption = `${m.title}\n\nपूरी कहानी देखिए YouTube पर: Beyond Words (@beyondwordskahani)\n\n${tags}`;
+const tags = m.tags || '#shorts #hindikahani #familydrama #emotionalstory #beyondwords';
+// drama series (2027-01-02): which episode and part this is, where it goes on
+const full = m.series ? `पूरा एपिसोड ${m.episode}` : 'पूरी कहानी', about = m.series ? `\n${m.series} · एपिसोड ${m.episode} · भाग ${m.part}/${m.parts}\nअगला हिस्सा न छूटे, इसलिए फ़ॉलो कीजिए।` : '';
+const caption = `${m.title}${about}\n\n${full} देखिए YouTube पर: Beyond Words (@beyondwordskahani)\n\n${tags}`;
 
 if (on('YT_ENABLED') && !p.ytShort) {
   try {
     const v = await upload(local, { title: `${m.title} #shorts`.slice(0, 100), privacy: 'public', categoryId: '24',
-      description: `${m.title}\n\nपूरी कहानी यहाँ देखिए: ${link}\n\n${tags}`, tags: ['hindi kahani', 'family drama', 'shorts', 'emotional story'],
+      description: `${m.title}${about}\n\n${full} यहाँ देखिए: ${link}\n\n${tags}`, tags: m.series ? ['korean drama in hindi', 'hindi drama', 'love story', 'revenge', 'shorts'] : ['hindi kahani', 'family drama', 'shorts', 'emotional story'],
       synthetic: String(env.YT_SYNTHETIC ?? 'true').toLowerCase() === 'true' });
     await mark({ ytShort: v.id }); log('YOUTUBE SHORT https://youtube.com/shorts/' + v.id);
   } catch (e) { log('youtube short failed:', e.message.slice(0, 200)); }

@@ -90,11 +90,11 @@ if (!already) {
   try { await setThumbnail(v.id, path.join(tmp, 'thumb.jpg')); log('thumbnail set'); } catch (e) { log('thumbnail failed:', e.message.slice(0, 120)); }
   // playlists: the category's + the series' own (owner 2026-11-12); a failure never blocks publishing
   try {
-    const CAT = { family: 'परिवार की कहानियाँ | Beyond Words', sahitya: 'साहित्यिक कहानियाँ | Beyond Words', citylove: 'शहर, प्यार और धोखा | Beyond Words' };
+    const CAT = { family: 'परिवार की कहानियाँ | Beyond Words', sahitya: 'साहित्यिक कहानियाँ | Beyond Words', citylove: 'शहर, प्यार और धोखा | Beyond Words', drama: 'कोरियन लव ड्रामा (हिंदी) | Beyond Words' };
     const cat = meta.category || 'family';
     await addToPlaylist(await ensurePlaylist(`cat-${cat}`, CAT[cat] || CAT.family), v.id);
     if (meta.seriesId && meta.seriesTitle) {
-      await addToPlaylist(await ensurePlaylist(`series-${meta.seriesId}`, `${meta.seriesTitle} — सभी ${cat === 'citylove' ? 'एपिसोड' : 'भाग'}`,
+      await addToPlaylist(await ensurePlaylist(`series-${meta.seriesId}`, `${meta.seriesTitle} — सभी ${['citylove', 'drama'].includes(cat) ? 'एपिसोड' : 'भाग'}`,
         'एक के बाद एक, क्रम से देखिए।'), v.id);
     }
     log('added to playlists');

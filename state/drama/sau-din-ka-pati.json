@@ -1,0 +1,129 @@
+{
+ "id": "sau-din-ka-pati",
+ "title": "सौ दिन का पति",
+ "total": 30,
+ "logline": "सियोल। शादी के दिन ठुकराई गई हाना पिता की कंपनी बचाने के लिए एक अनजान डिलीवरी बॉय से सौ दिन की शादी करती है। वो नहीं जानती कि जून असल में अरबपति कांग ग्रुप का वारिस है, और उसने ये शादी बदला लेने के लिए की है।",
+ "secret": "आग हाना के पिता ने नहीं लगाई थी। उन्हें फँसाया गया था। असली गुनहगार जून के अपने घर में है: उसका चाचा कांग दोसिक, जिसने कंपनी हथियाने के लिए आग लगवाई और मिन्हो के पिता से मदद ली। आग से जून को बचाने वाली लड़की हाना ही थी।",
+ "era": "the present day",
+ "world": "modern Seoul, South Korea",
+ "cast": {
+  "jun": {
+   "name": "जून",
+   "role": "डिलीवरी बॉय, असल में अरबपति वारिस",
+   "sex": "man",
+   "age": 29,
+   "voice": "Orus",
+   "face": "a handsome 29-year-old Korean man, tall and lean, sharp jaw, calm deep dark eyes, soft black hair falling over the forehead",
+   "dress": "a worn navy-blue delivery jacket over a plain white T-shirt",
+   "tag": "डिलीवरी बॉय"
+  },
+  "hana": {
+   "name": "हाना",
+   "role": "ठुकराई गई दुल्हन",
+   "sex": "woman",
+   "age": 24,
+   "voice": "Leda",
+   "face": "a beautiful 24-year-old Korean woman, soft oval face, big bright brown eyes, long dark-brown wavy hair",
+   "dress": "a modest elegant white satin wedding gown with long lace sleeves and a high lace collar",
+   "tag": "दुल्हन"
+  },
+  "minho": {
+   "name": "मिन्हो",
+   "role": "धोखेबाज़ मंगेतर",
+   "sex": "man",
+   "age": 30,
+   "voice": "Fenrir",
+   "face": "a 30-year-old Korean man, slick side-parted black hair, narrow proud eyes, clean-shaven, thin arrogant smile",
+   "dress": "an expensive black tuxedo with a bow tie",
+   "tag": "हाना का मंगेतर"
+  },
+  "sora": {
+   "name": "सोरा",
+   "role": "सौतेली बहन",
+   "sex": "woman",
+   "age": 23,
+   "voice": "Kore",
+   "face": "a 23-year-old Korean woman, heart-shaped face, sharp cat-like eyes, straight black hair in a chin-length bob, red lipstick",
+   "dress": "a modest ruby-red evening dress with long sleeves and a diamond necklace",
+   "tag": "हाना की सौतेली बहन"
+  },
+  "vakil": {
+   "name": "वकील",
+   "role": "पिता का पुराना वकील",
+   "sex": "man",
+   "age": 60,
+   "voice": "Sadaltager",
+   "face": "a 60-year-old Korean man, thin kind face, round steel glasses, neat grey hair",
+   "dress": "a dark grey three-piece suit with a pocket watch chain",
+   "tag": ""
+  },
+  "choi": {
+   "name": "सेक्रेटरी चोई",
+   "role": "जून का वफ़ादार",
+   "sex": "man",
+   "age": 45,
+   "voice": "Algieba",
+   "face": "a 45-year-old Korean man, broad face, short black hair greying at the temples, serious loyal eyes",
+   "dress": "a black suit, black tie and black leather gloves",
+   "tag": "जून के सेक्रेटरी"
+  }
+ },
+ "places": {
+  "hall": "a luxurious wedding hall in Seoul at night: crystal chandeliers, rows of white roses, cream marble floor, tall closed windows with the night city outside",
+  "room": "Jun's tiny warm rooftop room in Seoul at night: one bare bulb, a low wooden table, a thin mattress with a quilt, a window with the glittering city",
+  "alley": "a narrow wet alley below the rooftop house at night: brick walls, pink and blue neon light reflected on the wet ground, fine rain"
+ },
+ "plan": [
+  {
+   "n": 1,
+   "title": "दुल्हन बदल गई",
+   "cliff": "जून का बदला खुलता है, और ऊपर खिड़की पर हाना की परछाईं दिखती है"
+  },
+  {
+   "n": 2,
+   "title": "दराज़ में करोड़ों की घड़ी",
+   "cliff": "हाना ने सिर्फ़ गाड़ियाँ देखीं, बात नहीं सुनी। जून झूठ बोलता है। सुबह हाना को उसकी दराज़ में करोड़ों की घड़ी मिलती है"
+  },
+  {
+   "n": 3,
+   "title": "बिल्डिंग किसने ख़रीदी?",
+   "cliff": "मिन्हो हाना को उसी की कंपनी से निकलवाता है, तभी एक अनजान ख़रीदार पूरी बिल्डिंग ख़रीद लेता है। काग़ज़ पर नाम है: के. जून"
+  },
+  {
+   "n": 4,
+   "title": "वेटर के सामने झुका बैंकर",
+   "cliff": "पार्टी में सोरा हाना का अपमान करती है। जून वेटर बनकर खड़ा है, और शहर का सबसे बड़ा बैंकर उसके सामने झुक जाता है"
+  },
+  {
+   "n": 5,
+   "title": "तिजोरी का राज़",
+   "cliff": "जून हाना के पिता की तिजोरी खोलता है। सबूत मिलना था, पर अंदर उसके अपने बचपन की फ़ोटो है"
+  },
+  {
+   "n": 6,
+   "title": "आग से किसने बचाया?",
+   "cliff": "हाना बताती है कि दस साल पहले उसने आग से एक लड़के को निकाला था। उसके हाथ पर जलने का निशान है। वो लड़का जून था"
+  },
+  {
+   "n": 7,
+   "title": "पोते की क़ीमत",
+   "cliff": "जून बदला छोड़ना चाहता है। तभी उसकी दादी हाना के सामने चेक रखती है: मेरे पोते की क़ीमत बताओ। राज़ खुल जाता है"
+  },
+  {
+   "n": 8,
+   "title": "कटे हुए ब्रेक",
+   "cliff": "हाना घर छोड़ देती है। मिन्हो उसकी गाड़ी के ब्रेक काट चुका है"
+  },
+  {
+   "n": 9,
+   "title": "मैं तुम्हारा पति हूँ",
+   "cliff": "हाना की याददाश्त से सिर्फ़ जून मिटा है। बिस्तर के पास मिन्हो बैठा है: मैं तुम्हारा पति हूँ"
+  },
+  {
+   "n": 10,
+   "title": "आग का असली चेहरा",
+   "cliff": "आग की असली वीडियो मिलती है। हाना के पिता बेगुनाह हैं। चेहरा साफ़ होता है, और वो जून के अपने घर का आदमी है"
+  }
+ ],
+ "done": []
+}

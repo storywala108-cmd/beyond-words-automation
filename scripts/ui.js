@@ -135,3 +135,18 @@ export function renderUi(ui, outDir) {
 if (process.argv[1]?.endsWith('ui.js')) {
   console.log(renderUi(JSON.parse(process.argv[2]), process.argv[3]));
 }
+
+// transparent PNG with any Hindi text (drawn by Chrome: libass breaks conjuncts)
+export function textPng(body, css, png, w, h) {
+  if (fs.existsSync(png)) return png;
+  const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fontCss()}*{margin:0;box-sizing:border-box}` +
+    `html,body{width:${w}px;height:${h}px;overflow:hidden;background:transparent}${css}</style></head><body>${body}</body></html>`;
+  const f = png.replace(/\.png$/, '.html');
+  fs.writeFileSync(f, html);
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-sandbox', '--default-background-color=00000000',
+    `--window-size=${w},${h}`, `--screenshot=${path.resolve(png)}`, '--virtual-time-budget=1000', pathToFileURL(path.resolve(f)).href], { stdio: 'ignore' });
+  fs.unlinkSync(f);
+  if (!fs.existsSync(png)) throw new Error('text screenshot failed');
+  return png;
+}
+export { esc as escHtml };
