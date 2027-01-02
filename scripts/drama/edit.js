@@ -141,7 +141,7 @@ async function thumbnail(st, s, dir) {
     const v = await look('Background picture of a thumbnail, 3D animated film look. JSON {"ok":bool (one clear main person with a well made face, hands normal, no writing),"face_x":0-100,"face_y":0-100}', [back], d => { if (typeof d.ok !== 'boolean') throw new Error('bad'); return d; }); if (v) st.thumbFace = v.data.face_x; if (!v || v.data.ok) break; }
   const cut = path.join(P, 'hero.png'); execFileSync(PY, [path.join(ROOT, 'scripts', 'cutout.py'), hero, cut], { stdio: 'inherit' });
   const sx = Math.min(0.85, Math.max(0.5, (st.thumbFace ?? 70) / 100));
-  const th = path.join(dir, 'thumb.jpg'), make = y0 => makeBigThumb(back, cut, th, t.text, 1, { sx, top: -62, width: 1300, cx: 950, heroX: -110, heroH: 740, heroY: -4, L: 520, R: 1256, y0, hs: [112, 150], emoji: '', lift: true });
+  const th = path.join(dir, 'thumb.jpg'), make = y0 => makeBigThumb(back, cut, th, t.text, 1, { sx, top: -62, width: 1300, cx: 950, heroX: -110, heroH: 740, heroY: -4, L: 520, R: 1256, y0, hs: [112, 150], emoji: '', lift: true, part: st.n });
   make(358); const v = await look('A finished video thumbnail with two lines of Hindi words. JSON {"covered":bool (letters lie over the eyes, nose or mouth of a person),"cut":bool (letters are cut off at the edge)}', [th], d => { if (typeof d.covered !== 'boolean') throw new Error('bad'); return d; });
   if (v?.data.covered) make(404);   // lower only when a face needs the room
   log('thumbnail:', t.text);
