@@ -7,9 +7,9 @@ import { pathToFileURL } from 'node:url';
 import { ROOT, env, aiJson, fluxRaw, hissIn, log } from '../lib.js';
 import { gradeOf, lufs, dur } from '../film.js';
 import { look } from '../eye.js';
-import { makeBigThumb } from '../thumb_big.js';
+import { dramaThumb } from './thumb.js';
 import { musicBed } from './music.js';
-import { pack } from './write.js';
+import { pack, saveSeries } from './write.js';
 import { portrait } from './shots.js';
 
 const FPS = 25, W = 1920, H = 1080, PY = process.env.PYTHON || 'python';
@@ -127,7 +127,7 @@ export async function makeFilm(r, s, save) {
   st.shorts = await shorts(st, s, dir, total, subs); save();
 }
 
-// ---- thumbnail: face with feeling in front, the opponent behind, two lines of question --------------------------------------------------------
+// ---- thumbnail: face with feeling in front, the opponent behind, hard words in coloured blocks (thumb.js) --------------------------------------------------------
 async function thumbnail(st, s, dir) {
   const t = st.pack.thumb, e = st.e, hk = t.hero, ok = t.other, A = 'Frame of a premium 3D animated feature film made in computer animation, stylized 3D animated characters, large glossy eyes, smooth skin, sculpted hair, bright punchy light, rich colours, no writing. ';
   const hr = await portrait(hk, s, e.wear?.[hk], dir), or = await portrait(ok, s, e.wear?.[ok], dir), P = path.join(dir, 'thumb'); fs.mkdirSync(P, { recursive: true });
@@ -137,12 +137,14 @@ async function thumbnail(st, s, dir) {
     await fluxRaw(`${A}Portrait of exactly one person from the chest up, in the middle, free space on both sides of the shoulders and above the hair: ${t.feeling}. Very strong readable feeling, eyes wide and shining, turned slightly to the right. Plain light grey studio wall. ${who(hk)}`, hero, { width: 1024, height: 1024, refs: [hr] });
     const v = await look('A portrait for a thumbnail, 3D animated film look. JSON {"ok":bool (exactly one person, face, hair and both shoulders completely inside the picture, strong feeling, eyes and mouth well made, plain background)}', [hero], d => { if (typeof d.ok !== 'boolean') throw new Error('bad'); return d; }); if (!v || v.data.ok) break; }
   for (let k = 0; k < 3; k++) { back = path.join(P, `back${k}.jpg`);
-    await fluxRaw(`${A}Medium shot, one person on the right half of the picture, head in the upper third, left half calm background: ${t.other_pic}. Place: ${s.places[e.scenes[0].place]}. ${who(ok)}`, back, { refs: [or] });
+    await fluxRaw(`${A}Medium shot, one person on the right half of the picture, whole head in the upper half of the picture, chin above the middle, left half calm background: ${t.other_pic}. Place: ${s.places[e.scenes[0].place]}. ${who(ok)}`, back, { refs: [or] });
     const v = await look('Background picture of a thumbnail, 3D animated film look. JSON {"ok":bool (one clear main person with a well made face, hands normal, no writing),"face_x":0-100,"face_y":0-100}', [back], d => { if (typeof d.ok !== 'boolean') throw new Error('bad'); return d; }); if (v) st.thumbFace = v.data.face_x; if (!v || v.data.ok) break; }
   const cut = path.join(P, 'hero.png'); execFileSync(PY, [path.join(ROOT, 'scripts', 'cutout.py'), hero, cut], { stdio: 'inherit' });
   const sx = Math.min(0.85, Math.max(0.5, (st.thumbFace ?? 70) / 100));
-  makeBigThumb(back, cut, path.join(dir, 'thumb.jpg'), t.text, st.n % 4 === 0 ? 1 : 0, { sx, top: 0, width: 1280, cx: 960, heroX: -110, heroH: 740, heroY: -4, L: 500, R: 1264, y0: 404, hs: [112, 146], emoji: '' });
-  log('thumbnail:', t.text);
+  const th = path.join(dir, 'thumb.jpg'), make = lift => dramaThumb(back, cut, th, t.words, st.n - 1, { sx, lift });
+  make(0); const v = await look('A finished video thumbnail with Hindi words in coloured blocks or a speech bubble. JSON {"covered":bool (a block or bubble lies over the eyes, nose or mouth of a person),"cut":bool (letters are cut off or run out of their block)}', [th], d => { if (typeof d.covered !== 'boolean') throw new Error('bad'); return d; });
+  if (v?.data.covered || v?.data.cut) make(0.8);   // smaller words, lower
+  s.lastThumb = t.words.kind; saveSeries(s); log('thumbnail:', t.words.kind, t.words.num || '', t.words.unit || '', t.words.text);
 }
 
 // ---- Shorts: the episode in up to 4 parts, each ≤ 43 s (Instagram), each ends at an open moment and sends to the full episode ----------------
