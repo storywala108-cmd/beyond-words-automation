@@ -26,14 +26,15 @@ const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&
 const CHROME = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome', '/usr/bin/chromium-browser'].find(p => p && fs.existsSync(p));
 // strips: [{png, html}], all w×h: one tall page is photographed, then cut, so 70 subtitles take seconds
 function draw(strips, css, w, h, dir) {
-  const todo = strips.filter(s => !fs.existsSync(s.png)), N = 16;
+  const key = s => `${w}x${h}|${css}|${s.html}`, same = s => fs.existsSync(s.png) && fs.existsSync(s.png + '.txt') && fs.readFileSync(s.png + '.txt', 'utf8') === key(s);   // changed words are drawn anew
+  const todo = strips.filter(s => !same(s)), N = 16;
   for (let i = 0; i < todo.length; i += N) {
     const part = todo.slice(i, i + N), f = path.join(dir, `_draw${i}.html`), sheet = path.join(dir, `_draw${i}.png`);
     fs.writeFileSync(f, `<!doctype html><meta charset="utf-8"><style>${fontUrl('M', 'Mukta-ExtraBold.ttf')}${fontUrl('K', 'Khand-Bold.ttf')}*{margin:0;box-sizing:border-box}html,body{width:${w}px;height:${h * part.length}px;background:transparent;overflow:hidden}` +
       `.r{position:absolute;left:0;width:${w}px;height:${h}px;overflow:hidden}${css}</style>${part.map((s, k) => `<div class="r" style="top:${k * h}px">${s.html}</div>`).join('')}`);
     execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-sandbox', '--default-background-color=00000000', `--window-size=${w},${h * part.length}`, `--screenshot=${path.resolve(sheet)}`, '--virtual-time-budget=2500', pathToFileURL(path.resolve(f)).href], { stdio: 'ignore' });
     ff(['-i', sheet, '-filter_complex', `[0:v]split=${part.length}${part.map((_, k) => `[a${k}]`).join('')};` + part.map((_, k) => `[a${k}]crop=${w}:${h}:0:${k * h}[o${k}]`).join(';'), ...part.flatMap((s, k) => ['-map', `[o${k}]`, '-frames:v', '1', s.png])]);
-    fs.rmSync(f); fs.rmSync(sheet);
+    fs.rmSync(f); fs.rmSync(sheet); for (const x of part) fs.writeFileSync(x.png + '.txt', key(x));
   }
 }
 // one transparent track: blank, text, blank … → two texts can never stand there at the same time
