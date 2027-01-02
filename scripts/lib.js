@@ -361,7 +361,15 @@ export async function fluxRaw(prompt, outPath, { width = 1344, height = 768, ref
         { method: 'POST', headers: { authorization: `Bearer ${env.CF_API_TOKEN}` }, body: fd }, { tries: 1, timeoutMs: 120000 });
       if (!d.result?.image) throw new Error('no image');
       fs.writeFileSync(outPath, Buffer.from(d.result.image, 'base64')); return;
-    } catch (e) { last = e; if (/4006|daily free|allocation/i.test(e.message)) { e.quota = true; throw e; } }
+    } catch (e) { last = e; if (/4006|daily free|allocation/i.test(e.message)) { e.quota = true; if (fluxSpace(prompt, outPath, { width, height, refs })) return; throw e; } }
   }
   throw last;
+}
+// own free pictures used up → the makers' public page of the same model, no login (2027-01-02); it has a small allowance too
+let spaceShut = false;
+function fluxSpace(prompt, outPath, { width, height, refs }) {
+  if (spaceShut) return false; const f = outPath + '.job.json';
+  try { fs.writeFileSync(f, JSON.stringify({ prompt, out: outPath, width, height, refs: refs.slice(0, 3) }));
+    const { HF_TOKEN, ...rest } = process.env; execFileSync('python', ['-X', 'utf8', '-I', path.join(ROOT, 'scripts', 'flux_space.py'), f], { stdio: ['ignore', 'ignore', 'pipe'], timeout: 180000, env: { ...rest, HF_HUB_DISABLE_IMPLICIT_TOKEN: '1' } }); return true;
+  } catch (e) { const t = String(e.stderr || e.message).trim().slice(-220); log('public picture page:', t); if (/quota|limit|login/i.test(t)) spaceShut = true; return false; } finally { fs.rmSync(f, { force: true }); }
 }

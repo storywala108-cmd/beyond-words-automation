@@ -46,13 +46,15 @@ function track(list, total, w, h, dir, name) {
 }
 // a spoken line → short subtitle pieces with their times (by length of the words)
 export function pieces(x, at, max = 34) {
-  const out = []; let cur = '';
-  for (const w of x.say.split(/\s+/).filter(Boolean)) {
-    if (cur && ([...(cur + ' ' + w)].length > max || /[।?!]$/.test(cur) || (/(\.\.\.|,)$/.test(cur) && [...cur].length > max * 0.55))) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w;
+  const len = t => [...t].length, clauses = x.say.match(/[^।?!,]+?(?:\.{3}|[।?!,]+|$)/gu).map(t => t.trim()).filter(Boolean), out = [];
+  // whole clauses first; a long one is shared evenly, so no single word is left over
+  for (const c of clauses) {
+    if (out.length && /,$/.test(out.at(-1)) && len(out.at(-1)) + len(c) < max) { out[out.length - 1] += ' ' + c; continue; }
+    const w = c.split(/\s+/), n = Math.ceil(len(c) / max); let k = 0;
+    for (let i = 0; i < n; i++) { const left = w.slice(k).join(' '), goal = len(left) / (n - i); let t = '';
+      while (k < w.length && (i === n - 1 || !t || len(t + ' ' + w[k]) - goal <= goal - len(t))) t = t ? t + ' ' + w[k++] : w[k++]; if (t) out.push(t); }
   }
-  if (cur) out.push(cur);
-  for (let i = out.length - 1; i > 0; i--) if ([...out[i]].length < 7 && !/[।?!]$/.test(out[i - 1]) && [...out[i - 1]].length + [...out[i]].length < max * 1.25) { out[i - 1] += ' ' + out[i]; out.splice(i, 1); }
-  const n = out.map(t => [...t].length + 5), sum = n.reduce((a, b) => a + b, 0); let t = at + 0.02;
+  const n = out.map(t => len(t) + (/[।?!.]$/.test(t) ? 7 : /,$/.test(t) ? 4 : 1)), sum = n.reduce((a, b) => a + b, 0); let t = at + 0.02;
   return out.map((text, i) => { const d = (x.voice + 0.12) * n[i] / sum, r = { text, from: t, to: t + d }; t += d; return r; });
 }
 
@@ -158,7 +160,7 @@ async function shorts(st, s, dir, total, subs) {
     draw([{ png: ov, html: `<div class="p">${esc(s.title)} · एपिसोड ${st.n} · भाग ${i + 1}/${parts.length}</div><div class="h">${esc(hook)}</div><div class="f">पूरा एपिसोड YouTube पर · Beyond Words</div>` }],
       `.p{position:absolute;left:0;right:0;top:96px;text-align:center;font:40px/1 M;color:#ffd95a;-webkit-text-stroke:8px #000;paint-order:stroke fill}.h{position:absolute;left:30px;right:30px;top:146px;text-align:center;font:${[...hook].length > 24 ? 76 : 92}px/1.15 K;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;white-space:nowrap}` +
       `.f{position:absolute;left:0;right:0;top:1592px;text-align:center;font:38px/1 M;color:#fff;-webkit-text-stroke:8px #000;paint-order:stroke fill}`, 1080, 1920, T);
-    const cap = st.items.filter(x => x.wav && x.at >= p.a - 0.01 && x.at < p.b - 0.1).flatMap(x => pieces(x, x.at - p.a, 20).map(q => ({ ...q, who: x.who }))); cap.forEach((q, k) => { q.png = path.join(T, `sc${i}_${k}.png`); });
+    const cap = st.items.filter(x => x.wav && x.at >= p.a - 0.01 && x.at < p.b - 0.1).flatMap(x => pieces(x, x.at - p.a, 22).map(q => ({ ...q, who: x.who }))); cap.forEach((q, k) => { q.png = path.join(T, `sc${i}_${k}.png`); });
     draw(cap.map(q => ({ png: q.png, html: `<div class="s ${q.who === 'narrator' ? 'n' : ''}">${esc(q.text)}</div>` })), `.s{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font:84px/1.1 M;color:#fff;-webkit-text-stroke:16px #000;paint-order:stroke fill;white-space:nowrap}.n{color:#ffd95a}`, 1080, 170, T);
     const f = `short${i}.mp4`;
     ff(['-ss', p.a.toFixed(3), '-t', d.toFixed(3), '-i', path.join(dir, 'vert_raw.mp4'), '-ss', p.a.toFixed(3), '-t', d.toFixed(3), '-i', path.join(dir, 'mix.wav'), '-i', ov, ...track(cap, d, 1080, 170, T, `cap${i}`), '-filter_complex',

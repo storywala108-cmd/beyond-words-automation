@@ -1,5 +1,5 @@
 """Makes the person of a clip say the given sound: moving lips on a moving clip. Works without a graphics card.
-python maker/lips.py <clip or picture> <sound.wav> <out.mp4> [side]     side = left / right / big: whose face when several are seen
+python maker/lips.py <clip or picture> <sound.wav> <out.mp4> [side]     side = left / right / big / 0-100 (where the face is, in % of the width): whose face when several are seen
 MuseTalk 1.5 (MIT code and weights), face points from MediaPipe (Apache-2.0). Needs env MUSETALK = folder with the code and models/."""
 import sys,os,time,subprocess,numpy as np,cv2,torch
 src,wav,out=[os.path.abspath(p) for p in sys.argv[1:4]];side=sys.argv[4] if len(sys.argv)>4 else 'big'
@@ -35,7 +35,7 @@ for f in F:
         for w in (H*3//4,H//2):
             if C:break
             C=[c for y in range(0,H-w+1,max(1,w//2)) for x in range(0,W-w+1,w//2) for c in mesh(f,x,y,w)]
-    if C:last=min(C,key=lambda c:abs(c-last).mean()) if last is not None else {'left':min,'right':max}[side](C,key=lambda c:c[:,0].mean()) if side in('left','right') else max(C,key=lambda c:np.ptp(c[:,1]))
+    if C:last=min(C,key=lambda c:abs(c-last).mean()) if last is not None else min((c for c in C if np.ptp(c[:,1])>.45*max(np.ptp(q[:,1]) for q in C)),key=lambda c:abs(c[:,0].mean()-W*float(side)/100)) if side.replace('.','').isdigit() else {'left':min,'right':max}[side](C,key=lambda c:c[:,0].mean()) if side in('left','right') else max(C,key=lambda c:np.ptp(c[:,1]))
     K.append(last)
 if last is None:sys.exit('no face found')
 first=next(k for k in K if k is not None);K=np.array([first if k is None else k for k in K])

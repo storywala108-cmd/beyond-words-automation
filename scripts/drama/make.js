@@ -13,7 +13,11 @@ import { planShots, paintAll } from './shots.js';
 
 const RUNS = path.join(ROOT, 'runs'), what = process.argv[2] || 'plan', MACHINES = Number(env.CLIP_MACHINES || 16);
 fs.mkdirSync(RUNS, { recursive: true });
-const open = () => { for (const d of fs.readdirSync(RUNS).filter(d => d.startsWith('drama-')).sort()) { const f = path.join(RUNS, d, 'state.json'), s = rj(f, null); if (s && s.stage !== 'done') return { dir: path.join(RUNS, d), f, s }; } return null; };
+const open = () => { for (const d of fs.readdirSync(RUNS).filter(d => d.startsWith('drama-')).sort()) { const f = path.join(RUNS, d, 'state.json'), s = rj(f, null); if (!s || s.stage === 'done') continue;
+  // paths written on another machine are made to fit this one
+  const dir = path.join(RUNS, d), here = p => { const q = p.replace(/\\/g, '/').split('/'); return path.join(dir, q.at(-2), q.at(-1)); };
+  for (const x of s.items || []) if (x.wav) x.wav = here(x.wav); for (const h of s.shots || []) if (h.img) h.img = here(h.img);
+  return { dir, f, s }; } return null; };
 const save = r => wj(r.f, r.s);
 // how long a wordless picture stays
 const ACT = { impact: 2.6, glass: 2.2, door: 3.2, heart: 3.4, whoosh: 2.6 };
@@ -26,6 +30,22 @@ export function timeline(e, lines) {
   const last = e.scenes.at(-1), l = lines.find(l => l.id === 'next');
   out.push({ id: 'next', scene: e.scenes.length - 1, place: last.place, mood: last.mood, kind: 'line', who: 'narrator', tone: e.next.tone, say: e.next.say, wav: l.wav, voice: l.sec, sec: l.sec + 1.2 });
   return out;
+}
+
+function farm(r) {
+  const st = r.s;
+  const sec = h => { const x = st.items.find(x => x.id === h.item), all = st.shots.filter(y => y.item === h.item).length; return x.sec / all; }, rel = f => path.relative(ROOT, f).replace(/\\/g, '/');
+  // the part of the line that is heard during this shot: the lips follow exactly this sound
+  const lipWav = h => { if (!h.speaks) return {}; const x = st.items.find(x => x.id === h.item), all = st.shots.filter(y => y.item === h.item), k = all.indexOf(h), d = sec(h), f = path.join(r.dir, 'voice', `lip_${h.id}.wav`);
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', x.wav, '-af', `apad=whole_dur=${(x.sec + 0.5).toFixed(3)},atrim=${(k * d).toFixed(3)}:${((k + 1) * d).toFixed(3)},asetpts=PTS-STARTPTS`, f]);
+    return { wav: rel(f), side: h.who.length > 1 ? String(Math.round(h.focus)) : 'big' }; };
+  const todo = st.shots.filter(h => h.score !== undefined && fs.existsSync(h.img) && !fs.existsSync(path.join(r.dir, `mot_${h.id}.mp4`)));
+  // the opening and the faces first; every machine gets a mix
+  const jobs = todo.map((h, i) => ({ image: rel(h.img), seconds: sec(h), out: `mot_${h.id}.mp4`, seed: 7 + i, prompt: `High quality 3D animated feature film, sharp stable faces, natural weight and smooth motion. ${h.move}`, ...lipWav(h) }));
+  wj(path.join(RUNS, 'farm.json'), { dir: rel(r.dir), seed: 7, agnes: [], cpu: jobs, still: todo.map((h, i) => ({ img: rel(h.img), out: `alive_${h.id}.mp4`, seconds: sec(h) + 0.3, move: i })) });
+  log(`${jobs.length} shots for ${MACHINES} clip machines`);
+  if (st.stage === 'paint' && !jobs.length) { fs.rmSync(path.join(RUNS, 'farm.json'), { force: true }); return; }
+  st.round = (st.round || 0) + 1; save(r);
 }
 
 async function plan() {
@@ -44,19 +64,9 @@ async function plan() {
     await speakAll(lines, s, r.dir); st.items = timeline(st.e, lines); log(`length ${st.items.reduce((a, x) => a + x.sec, 0).toFixed(0)} s`); st.stage = 'shots'; save(r);
   }
   if (st.stage === 'shots') { st.shots = await planShots(st.items, s, st.e); st.stage = 'paint'; save(r); }
-  if (st.stage === 'paint') { try { await paintAll(st.shots, s, st.e, r.dir); } finally { save(r); } st.stage = 'clips'; save(r); }
-  if (st.stage === 'clips') {
-    const sec = h => { const x = st.items.find(x => x.id === h.item), all = st.shots.filter(y => y.item === h.item).length; return x.sec / all; }, rel = f => path.relative(ROOT, f).replace(/\\/g, '/');
-    // the part of the line that is heard during this shot: the lips follow exactly this sound
-    const lipWav = h => { if (!h.speaks) return {}; const x = st.items.find(x => x.id === h.item), all = st.shots.filter(y => y.item === h.item), k = all.indexOf(h), d = sec(h), f = path.join(r.dir, 'voice', `lip_${h.id}.wav`);
-      execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', x.wav, '-af', `apad=whole_dur=${(x.sec + 0.5).toFixed(3)},atrim=${(k * d).toFixed(3)}:${((k + 1) * d).toFixed(3)},asetpts=PTS-STARTPTS`, f]);
-      return { wav: rel(f), side: h.who.length > 1 && h.focus < 45 ? 'left' : h.who.length > 1 && h.focus > 55 ? 'right' : 'big' }; };
-    const todo = st.shots.filter(h => !fs.existsSync(path.join(r.dir, `mot_${h.id}.mp4`)));
-    // the opening and the faces first; every machine gets a mix
-    const jobs = todo.map((h, i) => ({ image: rel(h.img), seconds: sec(h), out: `mot_${h.id}.mp4`, seed: 7 + i, prompt: `High quality 3D animated feature film, sharp stable faces, natural weight and smooth motion. ${h.move}`, ...lipWav(h) }));
-    wj(path.join(RUNS, 'farm.json'), { dir: rel(r.dir), seed: 7, agnes: [], cpu: jobs, still: todo.map((h, i) => ({ img: rel(h.img), out: `alive_${h.id}.mp4`, seconds: sec(h) + 0.3, move: i })) });
-    log(`${jobs.length} shots for ${MACHINES} clip machines`);
-  }
+  // pictures used up for today: the clip machines already start with the finished ones, the rest follows in the next run
+  if (st.stage === 'paint') { try { await paintAll(st.shots, s, st.e, r.dir); st.stage = 'clips'; } catch (e) { if (!e.quota) throw e; log('free pictures used up, the rest is painted in the next run:', e.message.slice(0, 90)); } finally { save(r); } }
+  if (st.stage === 'clips' || st.stage === 'paint') farm(r);
   if (st.stage === 'ready') log('a finished episode waits for the owner:', st.id);
 }
 
@@ -69,7 +79,8 @@ async function carry(way) {
 }
 
 if (what === 'push' || what === 'pull') await carry(what);
-else if (what === 'plan') await plan();
-else if (what === 'film') { const r = open(); if (!r || r.s.stage !== 'clips') throw new Error('no episode waits for its film'); const { makeFilm } = await import('./edit.js'); await makeFilm(r, await currentSeries(), () => save(r)); r.s.stage = 'ready'; save(r); fs.rmSync(path.join(RUNS, 'farm.json'), { force: true }); }
+else if (what === 'plan') { try { await plan(); } catch (e) { if (!e.quota && !e.wait) throw e; log('free allowance used up, the next run goes on here:', e.message.slice(0, 120)); } }
+else if (what === 'film') { const r = open(); if (r?.s.stage === 'paint') { fs.rmSync(path.join(RUNS, 'farm.json'), { force: true }); log('clips kept:', fs.readdirSync(r.dir).filter(f => f.startsWith('mot_')).length, '- the last pictures come with the next run'); process.exit(0); }
+  if (!r || r.s.stage !== 'clips') throw new Error('no episode waits for its film'); if (r.s.round >= 4) process.env.MIN_MOVING ||= '0'; const { makeFilm } = await import('./edit.js'); await makeFilm(r, await currentSeries(), () => save(r)); r.s.stage = 'ready'; save(r); fs.rmSync(path.join(RUNS, 'farm.json'), { force: true }); }
 else if (what === 'queue') { const r = open(); if (r?.s.stage !== 'ready') { log('nothing to queue'); process.exit(0); } const { queue } = await import('./edit.js'); await queue(r.dir); episodeDone(await currentSeries(), r.s.n, r.s.id); r.s.stage = 'done'; save(r);
   for (const f of fs.readdirSync(r.dir)) if (f !== 'state.json') fs.rmSync(path.join(r.dir, f), { recursive: true, force: true }); }

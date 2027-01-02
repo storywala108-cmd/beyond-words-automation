@@ -41,8 +41,8 @@ export function fewLabels(segs, total) {
 // owner 2026-12-28 "कलर ग्रेडिंग भी अच्छा से": every shot is first brought to the same exposure (so cuts don't jump), then gets our own film look by the
 // chapter's mood (assets/luts, scripts/make_luts.py), a soft glow around the lights, vignette and fine grain. Drawn graphics keep their own colours.
 function light(clip) {   // mean brightness of 5 frames → gentle gamma, never a flat or washed picture
-  try { const b = execFileSync('ffmpeg', ['-v', 'error', '-i', clip, '-vf', `fps=${(5 / Math.max(dur(clip), 1)).toFixed(3)},scale=64:36,format=gray`, '-frames:v', '5', '-f', 'rawvideo', '-'], { maxBuffer: 1e7 });
-    const y = b.reduce((a, v) => a + v, 0) / b.length / 255; return Math.min(1.28, Math.max(0.92, 1 + (0.37 - y) * 1.5)); } catch { return 1; }
+  try { const b = execFileSync('ffmpeg', ['-v', 'error', '-i', clip, '-vf', `fps=${(5 / Math.max(dur(clip) || 1, 1)).toFixed(3)},scale=64:36,format=gray`, '-frames:v', '5', '-f', 'rawvideo', '-'], { maxBuffer: 1e7 });
+    const y = b.reduce((a, v) => a + v, 0) / b.length / 255; return y > 0 ? Math.min(1.28, Math.max(0.92, 1 + (0.37 - y) * 1.5)) : 1; } catch { return 1; }
 }
 const lut = m => path.join(ROOT, 'assets', 'luts', `${['epic', 'war', 'suspense', 'sad', 'host'].includes(m) ? m : 'epic'}.cube`).replace(/\\/g, '/').replace(':', '\\:');
 export const gradeOf = (clip, mood) => `eq=gamma=${light(clip).toFixed(3)},format=gbrp,lut3d=file='${lut(mood)}':interp=tetrahedral,split[ga][gb];[gb]scale=iw/4:-2,curves=all='0/0 0.62/0 1/1',gblur=sigma=14,scale=${W}:${H}[gl];` +
