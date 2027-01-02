@@ -11,7 +11,7 @@ import { currentSeries, writeEpisode, episodeDone, pack, rj, wj } from './write.
 import { speakAll } from './voice.js';
 import { planShots, paintAll } from './shots.js';
 
-const RUNS = path.join(ROOT, 'runs'), what = process.argv[2] || 'plan', MACHINES = Number(env.CLIP_MACHINES || 16);
+const RUNS = path.join(ROOT, 'runs'), what = process.argv[2] || 'plan', MACHINES = Number(env.CLIP_MACHINES || 18);
 fs.mkdirSync(RUNS, { recursive: true });
 const open = () => { for (const d of fs.readdirSync(RUNS).filter(d => d.startsWith('drama-')).sort()) { const f = path.join(RUNS, d, 'state.json'), s = rj(f, null); if (!s || s.stage === 'done') continue;
   // paths written on another machine are made to fit this one
@@ -40,10 +40,14 @@ function farm(r) {
     execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', x.wav, '-af', `apad=whole_dur=${(x.sec + 0.5).toFixed(3)},atrim=${(k * d).toFixed(3)}:${((k + 1) * d).toFixed(3)},asetpts=PTS-STARTPTS`, f]);
     return { wav: rel(f), side: h.who.length > 1 ? String(Math.round(h.focus)) : 'big' }; };
   const todo = st.shots.filter(h => h.score !== undefined && fs.existsSync(h.img) && !fs.existsSync(path.join(r.dir, `mot_${h.id}.mp4`)));
-  // the opening and the faces first; every machine gets a mix
-  const jobs = todo.map((h, i) => ({ image: rel(h.img), seconds: sec(h), out: `mot_${h.id}.mp4`, seed: 7 + i, prompt: `High quality 3D animated feature film, sharp stable faces, natural weight and smooth motion. ${h.move}`, ...lipWav(h) }));
+  // trials 2027-01-02: a face that fills the picture stays perfect at 704x416 (50 min a shot); smaller faces melt there and need 1280x704 (49 frames, 95 min)
+  const big = h => h.who.length > 1 || !/close/.test(h.size), load = Array(MACHINES).fill(0);
+  const jobs = todo.map((h, i) => ({ image: rel(h.img), seconds: sec(h), out: `mot_${h.id}.mp4`, seed: 7 + i, ...(big(h) ? { size: [1280, 704], frames: 49 } : {}),
+    prompt: `High quality 3D animated feature film, sharp stable faces, natural weight and smooth motion. ${h.move.replace(/[^.]*\b(push|pull|zoom|pan|pans|dolly|tilt|orbit|camera)\b[^.]*\.?\s*$/i, '').trim()} The faces keep exactly their identity and their mood, things stay in the hands that hold them, nobody new appears. Still camera.`, ...lipWav(h) }));
+  // the long ones are dealt out first, always to the machine with the least work
+  for (const [j, min] of jobs.map(j => [j, (j.size ? 85 : 41) + (j.wav ? 9 : 0)]).sort((a, b) => b[1] - a[1])) { const k = load.indexOf(Math.min(...load)); load[k] += min; j.m = k + 1; }
   wj(path.join(RUNS, 'farm.json'), { dir: rel(r.dir), seed: 7, agnes: [], cpu: jobs, still: todo.map((h, i) => ({ img: rel(h.img), out: `alive_${h.id}.mp4`, seconds: sec(h) + 0.3, move: i })) });
-  log(`${jobs.length} shots for ${MACHINES} clip machines`);
+  log(`${jobs.length} shots for ${MACHINES} clip machines, about ${Math.max(...load)} minutes`);
   if (st.stage === 'paint' && !jobs.length) { fs.rmSync(path.join(RUNS, 'farm.json'), { force: true }); return; }
   st.round = (st.round || 0) + 1; save(r);
 }

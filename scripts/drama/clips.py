@@ -4,7 +4,7 @@ First of all a living still of each shot, so a shot is never missing. Results in
 import json, os, subprocess, sys, time
 k, n, minutes = int(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); T0 = time.time(); left = lambda: minutes - (time.time() - T0) / 60
 F = json.load(open('runs/farm.json', encoding='utf8')); out = os.path.abspath('out'); os.makedirs(out, exist_ok=True); py = sys.executable
-still, jobs = F['still'][k - 1::n], F['cpu'][k - 1::n]; HOME = os.path.expanduser('~')
+still, jobs = F['still'][k - 1::n], [j for i, j in enumerate(F['cpu']) if j.get('m', i % n + 1) == k]; HOME = os.path.expanduser('~')
 def run(a, t=5400, **kw):
     try: r = subprocess.run(a, capture_output=True, text=True, timeout=t, **kw); return r.returncode == 0, (r.stdout + r.stderr)[-400:]
     except subprocess.TimeoutExpired: return False, 'too long'

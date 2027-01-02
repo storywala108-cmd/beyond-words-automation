@@ -16,7 +16,7 @@ def get(n):
 t = time.time(); list(ThreadPoolExecutor(4).map(get, FILES)); print('models', round(time.time() - t), 's', flush=True)
 if not glob.glob(D + '/sd/**/sd-cli', recursive=True): zipfile.ZipFile(D + '/sd.zip').extractall(D + '/sd')
 C = glob.glob(D + '/sd/**/sd-cli', recursive=True)[0]; os.chmod(C, 0o755); env = {**os.environ, 'LD_LIBRARY_PATH': os.path.dirname(C)}
-took = 0; n = 0
+took = 0; n = 0; TONE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tone.py')
 for j in J:
     W, Ht = j.get('size') or (704, 416)      # small far faces melt at 704x416: they need a bigger picture (2027-01-02)
     if time.time() + max(took * 1.15, 600) > END: print('time is up, the rest next run'); break
@@ -26,6 +26,8 @@ for j in J:
     r = subprocess.run([C, '-M', 'vid_gen', '--diffusion-model', D + '/wan.gguf', '--t5xxl', D + '/t5.gguf', '--vae', D + '/vae.safetensors', '--tae', D + '/tiny.safetensors', '-i', png, '-p', j['prompt'], '--cfg-scale', '1',
         '--steps', '4', '--sampling-method', 'euler', '--flow-shift', '5', '-W', str(W), '-H', str(Ht), '--video-frames', str(f), '--fps', '24', '--diffusion-fa', '--mmap', '-t', str(os.cpu_count()), '-s', str(j.get('seed', 7)), '-o', a], env=env, capture_output=True, text=True, timeout=20000)
     if r.returncode or not os.path.exists(a): print('failed', os.path.basename(j['out']), (r.stdout + r.stderr)[-300:], flush=True); continue
+    # big clips are opened in pieces, each piece starts too dark and tinted: evened out before the slowing down (2027-01-02)
+    if os.path.exists(TONE) and subprocess.run([sys.executable, TONE, a, a + '.mp4'], capture_output=True).returncode == 0: os.remove(a); a += '.mp4'
     k = min(2.1, want / (f / 24)); smooth = ['-vf', f'setpts={k:.4f}*PTS,minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1'] if k > 1.02 else ['-vf', 'fps=25']
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a, *smooth, '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', j['out'] + '.part.mp4'], check=True); os.replace(j['out'] + '.part.mp4', j['out']); os.remove(a); os.remove(png)
     took = time.time() - t; n += 1; print('clip', os.path.basename(j['out']), f, 'frames', round(took), 's', flush=True)

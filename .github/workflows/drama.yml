@@ -1,7 +1,7 @@
 name: Beyond Words drama
 
 # Owner 2027-01-02: a Korean-style micro drama series in Hindi, one episode a day, 3D animated film look, people who really move and speak.
-# plan (story, voices, pictures) → 16 clip machines (moving picture, lips, sharpening) → film (edit, thumbnail, 4 Shorts) → Drive queue.
+# plan (story, voices, pictures) → 18 clip machines (moving picture, lips, sharpening) → film (edit, thumbnail, 4 Shorts) → Drive queue.
 # video.yml publishes from the queue (7 PM episode, 4 Shorts a day). Switches (repo variables): DRAMA_MAKE = on makes episodes by itself,
 # DRAMA_QUEUE = on puts finished episodes into the publishing queue (off = the episode waits for the owner's OK).
 on:
@@ -69,10 +69,10 @@ jobs:
     needs: plan
     if: needs.plan.outputs.clips == 'yes' && inputs.step != 'film'
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 340
     strategy:
       fail-fast: false
-      matrix: { k: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] }
+      matrix: { k: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
@@ -92,7 +92,7 @@ jobs:
           bash scripts/setup_lips.sh > lips.log 2>&1 || { tail -20 lips.log; exit 1; }
           pip install -q numpy pillow opencv-python-headless transformers && pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           df -h / | tail -1
-          python scripts/drama/clips.py ${{ matrix.k }} 16 215
+          python scripts/drama/clips.py ${{ matrix.k }} 18 300
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'clips-${{ matrix.k }}', path: out, if-no-files-found: ignore, retention-days: 5 }

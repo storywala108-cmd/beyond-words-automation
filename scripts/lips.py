@@ -49,6 +49,17 @@ ap=AudioProcessor(feature_extractor_path='models/whisper');wh=WhisperModel.from_
 def mask(k,b):
     """lower face up to the nose, soft edge, slightly inside the outline so that the jaw never doubles"""
     m=np.zeros((H,W),np.uint8);p=k[LOW];c=p.mean(0);w=b[2]-b[0];cv2.fillPoly(m,[(c+(p-c)*.97).astype(np.int32)],255);q=max(3,int(w*.07)//2*2+1);return cv2.GaussianBlur(m,(q,q),0)[...,None]/255.
+LIPS=[61,146,91,181,84,17,314,405,321,375,291,409,270,269,267,0,37,39,40,185];lab=lambda a:cv2.cvtColor((a.clip(0,255)/255).astype(np.float32),cv2.COLOR_BGR2LAB);strength=lambda ab,m,skin:float(np.sort((ab-skin)[...,0][m>.5])[-max(1,int((m>.5).sum()*.3)):].mean()) if (m>.5).any() else 0.
+def lipmask(k,b,grow=1.):
+    m=np.zeros((b[3]-b[1],b[2]-b[0]),np.float32);p=k[LIPS]-[b[0],b[1]];c=p.mean(0);q=c+(p-c)*grow;cv2.fillPoly(m,[q.astype(np.int32)],1.);return m
+def natural(i,r):
+    """the lip model paints everybody's lips red: the colour is turned down to the strength the character's own lips have"""
+    b=B[i];x,y,x2,y2=b;m=lipmask(K[i],b);R=lab(r);skin=np.median(R[(y2-y)//2:][...,1:].reshape(-1,2),0);w=x2-x;big=cv2.GaussianBlur(lipmask(K[i],b,1.45),(0,0),max(1,w*.03))
+    if i not in OWN:
+        o=lab(F[i][y:y2,x:x2].astype(np.float32));OWN[i]=strength(o[...,1:],m,np.median(o[(y2-y)//2:][...,1:].reshape(-1,2),0))
+    REF.append(OWN[i]);GEN.append(strength(R[...,1:],cv2.dilate(m,np.ones((3,3))),skin));s=float(np.clip(np.median(REF)/max(1e-3,np.median(GEN)),.3,1))
+    R[...,1:]=skin+(R[...,1:]-skin)*(1-big[...,None]*(1-s));R[...,0]+=big*m*(1-s)*6;return cv2.cvtColor(R,cv2.COLOR_LAB2BGR)*255
+OWN={};REF=[];GEN=[]
 with torch.no_grad():
     fe,n16=ap.get_audio_feature(a16);ch=ap.get_whisper_chunk(fe,dev,dt,wh,n16,fps=FPS,audio_padding_length_left=2,audio_padding_length_right=2);n=len(ch)
     order=[i%(2*len(F)) for i in range(n)];order=[i if i<len(F) else 2*len(F)-1-i for i in order]                # a short clip runs back and forth
@@ -58,6 +69,6 @@ with torch.no_grad():
     for wb,lb in datagen(ch,[lat[i] for i in order],batch_size=8,device=dev):
         for r in vae.decode_latents(unet.model(lb.to(dev,dt),torch.tensor([0],device=dev),encoder_hidden_states=pe(wb.to(dev,dt))).sample):
             i=order[j];x,y,x2,y2=B[i];f=F[i].astype(np.float32);g=f.copy();r=cv2.resize(r.astype(np.uint8),(x2-x,y2-y),interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
-            d=(f[y:y+(y2-y)//2,x:x2].mean((0,1))-r[:(y2-y)//2].mean((0,1))).clip(-12,12);g[y:y2,x:x2]=r+d;m=mask(K[i],B[i]);p.stdin.write((f*(1-m)+g*m).clip(0,255).astype(np.uint8).tobytes());j+=1
+            d=(f[y:y+(y2-y)//2,x:x2].mean((0,1))-r[:(y2-y)//2].mean((0,1))).clip(-12,12);g[y:y2,x:x2]=natural(i,r+d);m=mask(K[i],B[i]);p.stdin.write((f*(1-m)+g*m).clip(0,255).astype(np.uint8).tobytes());j+=1
         if j%16==0:say(j,'of',n)
-p.stdin.close();p.wait();os.remove(a16);say('done')
+p.stdin.close();p.wait();os.remove(a16);say('done, lip colour %.1f -> own %.1f,'%(np.median(GEN),np.median(REF)))
