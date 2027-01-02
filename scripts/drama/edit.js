@@ -7,9 +7,9 @@ import { pathToFileURL } from 'node:url';
 import { ROOT, env, aiJson, fluxRaw, hissIn, log } from '../lib.js';
 import { gradeOf, lufs, dur } from '../film.js';
 import { look } from '../eye.js';
-import { dramaThumb } from './thumb.js';
+import { makeBigThumb } from '../thumb_big.js';
 import { musicBed } from './music.js';
-import { pack, saveSeries } from './write.js';
+import { pack } from './write.js';
 import { portrait } from './shots.js';
 
 const FPS = 25, W = 1920, H = 1080, PY = process.env.PYTHON || 'python';
@@ -127,7 +127,7 @@ export async function makeFilm(r, s, save) {
   st.shorts = await shorts(st, s, dir, total, subs); save();
 }
 
-// ---- thumbnail: face with feeling in front, the opponent behind, hard words in coloured blocks (thumb.js) --------------------------------------------------------
+// ---- thumbnail: face with feeling in front, the opponent behind, white line + red question, a little higher (owner 2027-01-02) --------------------------------------------------------
 async function thumbnail(st, s, dir) {
   const t = st.pack.thumb, e = st.e, hk = t.hero, ok = t.other, A = 'Frame of a premium 3D animated feature film made in computer animation, stylized 3D animated characters, large glossy eyes, smooth skin, sculpted hair, bright punchy light, rich colours, no writing. ';
   const hr = await portrait(hk, s, e.wear?.[hk], dir), or = await portrait(ok, s, e.wear?.[ok], dir), P = path.join(dir, 'thumb'); fs.mkdirSync(P, { recursive: true });
@@ -141,10 +141,10 @@ async function thumbnail(st, s, dir) {
     const v = await look('Background picture of a thumbnail, 3D animated film look. JSON {"ok":bool (one clear main person with a well made face, hands normal, no writing),"face_x":0-100,"face_y":0-100}', [back], d => { if (typeof d.ok !== 'boolean') throw new Error('bad'); return d; }); if (v) st.thumbFace = v.data.face_x; if (!v || v.data.ok) break; }
   const cut = path.join(P, 'hero.png'); execFileSync(PY, [path.join(ROOT, 'scripts', 'cutout.py'), hero, cut], { stdio: 'inherit' });
   const sx = Math.min(0.85, Math.max(0.5, (st.thumbFace ?? 70) / 100));
-  const th = path.join(dir, 'thumb.jpg'), make = lift => dramaThumb(back, cut, th, t.words, st.n - 1, { sx, lift });
-  make(0); const v = await look('A finished video thumbnail with Hindi words in coloured blocks or a speech bubble. JSON {"covered":bool (a block or bubble lies over the eyes, nose or mouth of a person),"cut":bool (letters are cut off or run out of their block)}', [th], d => { if (typeof d.covered !== 'boolean') throw new Error('bad'); return d; });
-  if (v?.data.covered || v?.data.cut) make(0.8);   // smaller words, lower
-  s.lastThumb = t.words.kind; saveSeries(s); log('thumbnail:', t.words.kind, t.words.num || '', t.words.unit || '', t.words.text);
+  const th = path.join(dir, 'thumb.jpg'), make = y0 => makeBigThumb(back, cut, th, t.text, 1, { sx, top: -62, width: 1300, cx: 950, heroX: -110, heroH: 740, heroY: -4, L: 520, R: 1256, y0, hs: [112, 150], emoji: '', lift: true });
+  make(358); const v = await look('A finished video thumbnail with two lines of Hindi words. JSON {"covered":bool (letters lie over the eyes, nose or mouth of a person),"cut":bool (letters are cut off at the edge)}', [th], d => { if (typeof d.covered !== 'boolean') throw new Error('bad'); return d; });
+  if (v?.data.covered) make(404);   // lower only when a face needs the room
+  log('thumbnail:', t.text);
 }
 
 // ---- Shorts: the episode in up to 4 parts, each ≤ 43 s (Instagram), each ends at an open moment and sends to the full episode ----------------

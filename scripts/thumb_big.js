@@ -16,7 +16,7 @@ const COLOURS = [
   { a: '#ffffff', k: ['#ff6a4d', '#f0160c', '#b30000'], sky: ['#ffb52e', '#ffe9b0'] },
   { a: '#ffe11a', k: ['#ffffff', '#ffffff', '#dfeaff'], sky: ['#123a8c', '#8fc0f0'] },
   { a: '#ffffff', k: ['#fff36b', '#ffd400', '#ff9d00'], sky: ['#a51d12', '#ff9a4d'] }];
-export function makeBigThumb(subject, hero, out, text, n = 0, { sx = .47, top = -8, width = 1300, heroH = 735, heroX = 6, heroY = 4, cx = 905, L = 60, R = 1262, y0 = 352, hs = [150, 178], emoji = 'think', ex = 1096, ey = 296, es = 178 } = {}) {
+export function makeBigThumb(subject, hero, out, text, n = 0, { sx = .47, top = -8, width = 1300, heroH = 735, heroX = 6, heroY = 4, cx = 905, L = 60, R = 1262, y0 = 352, hs = [150, 178], emoji = 'think', ex = 1096, ey = 296, es = 178, lift = false } = {}) {
   const u = f => pathToFileURL(path.resolve(f)).href, T = text.split('|').map(s => s.trim()).filter(Boolean).slice(0, 3), C = COLOURS[n % COLOURS.length];
   out = path.resolve(out);
   const html = `<!doctype html><meta charset="utf-8"><style>
@@ -25,10 +25,11 @@ export function makeBigThumb(subject, hero, out, text, n = 0, { sx = .47, top = 
 *{margin:0}html,body{width:1280px;height:720px;overflow:hidden;background:linear-gradient(${C.sky[0]},${C.sky[1]} 52%)}
 .sub{position:absolute;left:${cx - width * sx}px;top:${top}px;width:${width}px;filter:saturate(1.3) contrast(1.06) brightness(1.24);-webkit-mask-image:linear-gradient(transparent 0%,#000 12%)}
 .mir{left:${cx - width * sx - width + 1}px;transform:scaleX(-1)}
+.flo{transform:scaleY(-1);transform-origin:50% 100%;-webkit-mask-image:none}.sky{position:absolute;left:0;right:0;top:0;height:74px;background:linear-gradient(${C.sky[0]},transparent);opacity:.85}
 .low{position:absolute;inset:0;background:linear-gradient(transparent 44%,rgba(8,10,22,.5) 78%)}
 .hero{position:absolute;left:${heroX}px;top:${heroY}px;height:${heroH}px;filter:saturate(1.2) contrast(1.06) brightness(1.14) drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 0 24px rgba(0,0,0,.5))}
 .em{position:absolute;left:${ex}px;top:${ey}px;width:${es}px;transform:rotate(8deg);filter:drop-shadow(0 8px 10px rgba(0,0,0,.6))}.em svg{position:static;display:block;width:100%}
-svg{position:absolute;left:0;top:0}</style><img class="sub mir" src="${u(subject)}"><img class="sub" src="${u(subject)}"><img class="hero" src="${u(hero)}">
+svg{position:absolute;left:0;top:0}</style><img class="sub mir" src="${u(subject)}"><img class="sub" src="${u(subject)}">${lift ? `<img class="sub flo" src="${u(subject)}"><div class="sky"></div>` : ''}<img class="hero" src="${u(hero)}">
 <div class="low"></div><svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="yw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.k[0]}"/><stop offset=".45" stop-color="${C.k[1]}"/><stop offset="1" stop-color="${C.k[2]}"/></linearGradient>
 <filter id="sh" x="-5%" y="-20%" width="110%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".55"/></filter></defs><g id="g" filter="url(#sh)"></g></svg>${emoji ? `<div class="em">${emojiSvg(emoji)}</div>` : ''}<script>
 const g=document.getElementById('g'),T=${JSON.stringify(T)},ctx=document.createElement('canvas').getContext('2d'),L=${L},R=${R},CX=(L+R)/2;

@@ -148,32 +148,27 @@ async function newSeries(old) {
 }
 
 // ---- title, description, tags, thumbnail words ----------------------------------------------------------------------------------
-// owner 2027-01-02: thumbnail words must hit; no question any more
-const THUMB_RULES = `THUMBNAIL WORDS: read in half a second on a phone, no question words (क्या, क्यों, कैसे, कौन), no "देखिए", everyday Hindi, only what really happens in this episode (its most shocking object, number or sentence is welcome, the big secret of the whole series is not). A stranger who knows nothing of the story must feel the shock at once. Choose the strongest kind:
-clock = a real number from the episode that presses; num + unit + text, text max 12 characters. Example 11 / मिनट में / पति चाहिए!
-talk = a sharp line the person "other" really says in this episode (may be shortened), text = "short line|hard line", each max 15 characters. Example रो मत दीदी!|दुल्हन बदल गई!
-twist = two facts that clash, text = "line|line", each max 16 characters, one or two easy English words welcome. Example मंगेतर OUT|डिलीवरी बॉय IN`;
+// owner 2027-01-02: white line + red question, like "उस लिफ़ाफ़े में / क्या था?"
+const THUMB_RULES = `THUMBNAIL WORDS: text = "line 1|line 2", read in half a second on a phone. Line 1 names the one concrete thing, person or number of this episode that makes one curious (max 14 characters); line 2 is the short, hard question with क्या / क्यों / कौन / कैसे / किसकी and a question mark (max 13 characters). Together one natural everyday Hindi sentence, true for this episode, no answer given. A stranger who knows nothing of the story must want the answer. Examples: उस लिफ़ाफ़े में|क्या था? · दुल्हन आख़िर|क्यों बदली? · 11 मिनट में|दूल्हा कौन?`;
 const long = t => [...new Intl.Segmenter('hi', { granularity: 'grapheme' }).segment(t || '')].length;
-export function thumbFault(w, text = '') {
-  if (!w || !['clock', 'talk', 'twist'].includes(w.kind) || !w.text) return 'kind or text missing';
-  if (/(^|[ |])(क्या|क्यों|कैसे|कौन|देखिए)([ |?!]|$)/.test(w.text)) return 'no question words';
-  if (w.kind === 'clock') return !/^[0-9]{1,3}$/.test(w.num || '') ? 'num must be 1-3 digits' : !w.unit || long(w.unit) > 9 ? 'unit too long' : w.text.includes('|') || long(w.text) > 12 ? 'text must be one line, max 12 characters' : '';
-  const l = w.text.split('|').map(x => x.trim()); return l.length !== 2 || l.some(x => !x || long(x) > 16) ? 'two lines, each max 16 characters' : '';
+export function thumbFault(t) {
+  const l = String(t || '').split('|').map(x => x.trim());
+  return l.length !== 2 || l.some(x => !x) ? 'two lines needed' : long(l[0]) > 14 || long(l[1]) > 13 ? 'line too long' : !/[?]$/.test(l[1]) || !/(क्या|क्यों|कौन|कैसे|किस|कहाँ|कब)/.test(l[1]) ? 'line 2 must be the question' : '';
 }
 export async function pack(s, e) {
   const text = e.scenes.flatMap(x => x.items).map(x => x.say ? `${s.cast[x.who]?.name || 'सूत्रधार'}: ${x.say}` : `(${x.act})`).join('\n');
-  const { data } = await aiJson(`Episode ${e.n} "${e.title}" of the Hindi micro drama "${s.title}":\n${text}\n${rulesFor('title')}\n${THUMB_RULES}${s.lastThumb ? ` The last episode used kind "${s.lastThumb}": take another one.` : ''}\nReturn JSON {"hook":"Hindi title, max 55 characters, the strongest true moment as an open question or shock; no episode number, no series name, max 1 emoji at the end",` +
+  const { data } = await aiJson(`Episode ${e.n} "${e.title}" of the Hindi micro drama "${s.title}":\n${text}\n${rulesFor('title')}\n${THUMB_RULES}\nReturn JSON {"hook":"Hindi title, max 55 characters, the strongest true moment as an open question or shock; no episode number, no series name, max 1 emoji at the end",` +
     `"desc":"3 short Hindi sentences that make one want to watch, without giving the end away","tags":["12 English/Hindi search words people type for such dramas"],` +
-    `"thumb":{"words":{"kind":"clock | talk | twist","num":"clock only: a number from the episode, 1-3 digits","unit":"clock only: the word after the number, max 9 characters, like मिनट में / दिन का","text":"see THUMBNAIL WORDS"},"hero":"cast key of the person who suffers or hides something","feeling":"English: face and eyes of the hero at that moment","other":"cast key of the opponent or the partner","other_pic":"English: what the other person does, face clearly seen"}}`,
-  { strong: true, temperature: 0.8, check: d => { if (!d.hook || !s.cast[d.thumb?.hero] || !s.cast[d.thumb?.other] || d.thumb.hero === d.thumb.other) throw new Error('no usable pack'); const bad = thumbFault(d.thumb.words, text); if (bad) throw new Error('thumbnail words: ' + bad); return d; } });
+    `"thumb":{"text":"see THUMBNAIL WORDS","hero":"cast key of the person who suffers or hides something","feeling":"English: face and eyes of the hero at that moment","other":"cast key of the opponent or the partner","other_pic":"English: what the other person does, face clearly seen"}}`,
+  { strong: true, temperature: 0.8, check: d => { if (!d.hook || !s.cast[d.thumb?.hero] || !s.cast[d.thumb?.other] || d.thumb.hero === d.thumb.other) throw new Error('no usable pack'); const bad = thumbFault(d.thumb.text); if (bad) throw new Error('thumbnail words: ' + bad); return d; } });
   const tail = ` | ${s.title} एपिसोड ${e.n}`; let hook = String(data.hook).trim();
   while ([...(hook + tail)].length > 100) hook = hook.split(' ').slice(0, -1).join(' ');
   // eight more ideas, then a strict judge who has not written them: one weak idea must never become the thumbnail
-  try { const { data: c } = await aiJson(`Episode "${e.title}" of the Hindi micro drama "${s.title}":\n${text}\n${THUMB_RULES}\nWrite 8 very different ideas, at least 2 of every kind. Return JSON {"ideas":[{"kind":"","num":"","unit":"","text":""}]}`,
+  try { const { data: c } = await aiJson(`Episode "${e.title}" of the Hindi micro drama "${s.title}":\n${text}\n${THUMB_RULES}\nWrite 8 very different ideas. Return JSON {"ideas":["line 1|line 2"]}`,
       { temperature: 1, check: d => { d.ideas = (d.ideas || []).filter(w => !thumbFault(w)); if (d.ideas.length < 3) throw new Error('too few usable ideas'); return d; } });
-    const all = [data.thumb.words, ...c.ideas].filter(w => w.kind !== s.lastThumb || c.ideas.every(x => x.kind === s.lastThumb)), show = w => w.kind === 'clock' ? `${w.num} ${w.unit} ${w.text}` : w.text.replace('|', ' / ');
-    const { data: j } = await aiJson(`You are a strict thumbnail editor for a Hindi drama channel. The episode:\n${text}\n\nWORDS:\n${all.map((w, i) => `${i}: (${w.kind}) ${show(w)}`).join('\n')}\n\nA stranger scrolls past on a phone and sees only the words and two faces. Which words stop the thumb? Throw out everything that is untrue for this episode, unclear without the story, flat, or not natural Hindi; "talk" must be a line really said by ${s.cast[data.thumb.other].name}. Return JSON {"best":number,"why":"short"}`,
+    const all = [data.thumb.text, ...c.ideas], show = w => w.replace('|', ' ');
+    const { data: j } = await aiJson(`You are a strict thumbnail editor for a Hindi drama channel. The episode:\n${text}\n\nWORDS:\n${all.map((w, i) => `${i}: ${show(w)}`).join('\n')}\n\nA stranger scrolls past on a phone and sees only the words and two faces. Which question makes them stop and click? Throw out everything that is untrue for this episode, unclear without the story, flat, or not natural Hindi. Return JSON {"best":number,"why":"short"}`,
       { strong: true, temperature: 0.2, check: d => { if (!all[d.best]) throw new Error('no choice'); return d; } });
-    data.thumb.words = all[j.best]; log('thumbnail ideas:', all.map(show).join(' • '), '→', show(all[j.best])); } catch (x) { log('thumbnail ideas skipped:', x.message.slice(0, 100)); }
+    data.thumb.text = all[j.best]; log('thumbnail ideas:', all.map(show).join(' • '), '→', show(all[j.best])); } catch (x) { log('thumbnail ideas skipped:', x.message.slice(0, 100)); }
   return { ...data, title: hook + tail, hook };
 }
