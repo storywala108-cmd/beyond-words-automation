@@ -71,7 +71,9 @@
  "places": {
   "hall": "a luxurious wedding hall in Seoul at night: crystal chandeliers, rows of white roses, cream marble floor, tall closed windows with the night city outside",
   "room": "Jun's tiny warm rooftop room in Seoul at night: one bare bulb, a low wooden table, a thin mattress with a quilt, a window with the glittering city",
-  "alley": "a narrow wet alley below the rooftop house at night: old plain brick walls and closed shutters washed in soft pink and blue light from lamps out of sight, puddles, fine rain"
+  "alley": "a narrow wet alley below the rooftop house at night: old plain brick walls and closed shutters washed in soft pink and blue light from lamps out of sight, puddles, fine rain",
+  "alley_morning": "A narrow wet Seoul alley below a rooftop house in bright morning sunlight, weathered plain brick walls, exterior metal stairs, a parked delivery scooter, pale blue sky, no writing.",
+  "room_morning": "Jun's tiny rooftop room in Seoul in crisp morning sunlight, a bright window showing distant city rooftops, a low wooden table, a neatly folded quilt on a thin mattress, a small worn wooden drawer cabinet, no writing."
  },
  "plan": [
   {

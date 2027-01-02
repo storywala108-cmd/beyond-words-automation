@@ -1,0 +1,257 @@
+{
+ "n": 2,
+ "title": "दराज़ में करोड़ों की घड़ी",
+ "scenes": [
+  {
+   "place": "alley",
+   "mood": "tense",
+   "items": [
+    {
+     "act": "जून झट से जली हुई पुरानी फ़ोटो जेब में छिपाता है और ऊपर खिड़की की तरफ़ देखता है",
+     "sfx": "impact"
+    },
+    {
+     "who": "jun",
+     "tone": "urgent, low command",
+     "say": "बत्ती जल गई। गाड़ियाँ हटाओ... अभी!"
+    },
+    {
+     "who": "choi",
+     "tone": "alarmed, glancing up",
+     "say": "छोटे मालिक, उन्होंने देख लिया तो?"
+    },
+    {
+     "who": "jun",
+     "tone": "cold, sharp whisper",
+     "say": "बारिश में आवाज़ नहीं गई। बस चेहरे मत दिखाओ। निकलो!"
+    },
+    {
+     "act": "काली गाड़ियाँ झटके से गली से निकल जाती हैं और पानी के छींटे उड़ते हैं; जून तेज़ी से सीढ़ियों की ओर लपकता है",
+     "sfx": "whoosh"
+    }
+   ],
+   "wear": {
+    "jun": "a plain white T-shirt and black trousers, damp from the rain",
+    "hana": "a modest elegant white satin wedding gown with long lace sleeves and a high lace collar"
+   }
+  },
+  {
+   "place": "room",
+   "mood": "tense",
+   "items": [
+    {
+     "act": "दरवाज़ा खुलता है, जून हाथ में पानी की बोतल लिए अंदर आता है; खिड़की पर खड़ी हाना पलटकर उसे घूरती है",
+     "sfx": "door"
+    },
+    {
+     "who": "hana",
+     "tone": "sharp, suspicious",
+     "say": "नीचे इतनी काली गाड़ियाँ किसकी थीं?"
+    },
+    {
+     "who": "jun",
+     "tone": "calm, casual",
+     "say": "गाड़ियाँ? मैं तो नुक्कड़ से पानी लेने गया था।"
+    },
+    {
+     "who": "hana",
+     "tone": "firm, stepping closer",
+     "say": "झूठ मत बोलो। काले सूट वाले तुम्हारे आगे झुक रहे थे।"
+    },
+    {
+     "who": "jun",
+     "tone": "smooth, disarming smile",
+     "say": "बड़े साहब का काफ़िला था। मेरे स्कूटर से टकराने वाला था... माफ़ी माँग रहे थे।"
+    },
+    {
+     "who": "hana",
+     "tone": "quiet, still doubting",
+     "say": "इतनी रात को? वो भी एक डिलीवरी बॉय से?"
+    },
+    {
+     "who": "jun",
+     "tone": "steady, lightly wry",
+     "say": "मैं तो टूटा स्कूटर चलाता हूँ, हाना। वो गाड़ियाँ मेरी थोड़ी हैं।"
+    },
+    {
+     "who": "narrator",
+     "tone": "deep, suspenseful",
+     "say": "हाना इस झूठ पर चुप तो हो गई... पर उसे नहीं पता था, ये शादी प्यार नहीं, बदले का फंदा है।"
+    }
+   ],
+   "wear": {
+    "jun": "a plain white T-shirt and black trousers, damp from the rain",
+    "hana": "a modest elegant white satin wedding gown with long lace sleeves and a high lace collar"
+   }
+  },
+  {
+   "place": "room",
+   "mood": "love",
+   "items": [
+    {
+     "act": "ठंडी हवा से हाना काँपती है; जून खिड़की बंद कर उसके कंधों पर गर्म रज़ाई डाल देता है",
+     "sfx": "heart"
+    },
+    {
+     "who": "jun",
+     "tone": "soft, caring",
+     "say": "हाथ बर्फ़ हो रहे हैं। सो जाओ, सुबह बड़ी लड़ाई है।"
+    },
+    {
+     "who": "hana",
+     "tone": "hurt, vulnerable",
+     "say": "अपनों ने ही छोड़ दिया। तुम्हें डर नहीं लगा?"
+    },
+    {
+     "who": "jun",
+     "tone": "warm, gentle",
+     "say": "तुम अकेली नहीं हो। सौ दिन का वादा है मेरा।"
+    },
+    {
+     "act": "हाना हल्का मुस्कुराकर गद्दे पर आँखें मूँद लेती है; पीछे खड़े जून के चेहरे की नरमी तुरंत ग़ायब हो जाती है"
+    },
+    {
+     "who": "jun",
+     "tone": "cold, painful whisper",
+     "say": "काश... तुम उस आदमी की बेटी न होतीं।"
+    }
+   ],
+   "wear": {
+    "jun": "a plain white T-shirt and black trousers, damp from the rain",
+    "hana": "a modest elegant white satin wedding gown with long lace sleeves and a high lace collar"
+   }
+  },
+  {
+   "place": "alley_morning",
+   "mood": "tense",
+   "items": [
+    {
+     "act": "सुबह गली में चमकती सफ़ेद गाड़ी रुकती है; सोरा और मिन्हो घमंड से बाहर निकलकर हाना और जून के सामने रुकते हैं",
+     "sfx": "door"
+    },
+    {
+     "who": "sora",
+     "tone": "loud, mocking",
+     "say": "दीदी! तुम्हारा नया महल देखने आए हैं।"
+    },
+    {
+     "who": "minho",
+     "tone": "cold, sneering",
+     "say": "डिलीवरी बॉय, आज ऑर्डर नहीं मिला? ससुराल के भरोसे बैठे हो?"
+    },
+    {
+     "who": "sora",
+     "tone": "sweet, cruel",
+     "say": "ये लो दीदी, चाय-नाश्ते के पैसे। इस छत पर बहुत तंगी होगी।"
+    },
+    {
+     "act": "हाना लिफ़ाफ़ा थामती है और शांत चेहरे से वापस सोरा के पर्स में खोंस देती है",
+     "sfx": "impact"
+    },
+    {
+     "who": "hana",
+     "tone": "calm, razor-sharp",
+     "say": "रख लो, सोरा। कंपनी अब भी मेरे नाम है। तुम्हारे टुकड़ों की ज़रूरत नहीं।"
+    },
+    {
+     "who": "jun",
+     "tone": "polite, icy",
+     "say": "मंगेतर को मंडप में छोड़कर छोटी बहन का हाथ थामने वाले... इज़्ज़त की बात न करें।"
+    },
+    {
+     "act": "मिन्हो ग़ुस्से में हाथ उठाता है, पर जून की ठंडी पकड़ हवा में ही उसकी कलाई रोक देती है; मिन्हो हाथ छुड़ा नहीं पाता",
+     "sfx": "impact"
+    },
+    {
+     "who": "sora",
+     "tone": "furious, glaring",
+     "say": "आज ऑफिस आओ! कुर्सी ख़ाली करवाकर दिखाऊँगी!"
+    }
+   ]
+  },
+  {
+   "place": "room_morning",
+   "mood": "tense",
+   "items": [
+    {
+     "act": "जून का फ़ोन बजता है; वो खिड़की के पास जाकर चुपचाप सुनता है और उसका चेहरा सख़्त हो जाता है",
+     "sfx": "phone"
+    },
+    {
+     "who": "jun",
+     "tone": "hurried, guarded",
+     "say": "ज़रूरी डिलीवरी आ गई। मुझे अभी निकलना होगा।"
+    },
+    {
+     "who": "hana",
+     "tone": "worried, determined",
+     "say": "मैं कंपनी जा रही हूँ। कुर्सी किसी हाल में नहीं जाने दूँगी।"
+    },
+    {
+     "who": "jun",
+     "tone": "quiet, unusually firm",
+     "say": "आज ऑफिस में किसी काग़ज़ पर साइन मत करना, हाना।"
+    },
+    {
+     "who": "hana",
+     "tone": "surprised, sharp",
+     "say": "क्यों? तुम्हें कुछ पता है क्या?"
+    },
+    {
+     "who": "jun",
+     "tone": "soft, evasive",
+     "say": "बड़े लोगों के चक्कर हैं। बिना पढ़े कुछ मत करना। शाम को मिलूँगा।"
+    },
+    {
+     "act": "जून तेज़ी से बाहर निकलता है; हाना शादी के काग़ज़ संभालकर रखने के लिए लकड़ी की दराज़ खोलती है",
+     "sfx": "door"
+    }
+   ]
+  },
+  {
+   "place": "room_morning",
+   "mood": "reveal",
+   "items": [
+    {
+     "act": "पुराने कपड़ों को हटाते ही हाना के हाथ से एक चमकता काला मखमली डिब्बा टकराता है",
+     "sfx": "tick"
+    },
+    {
+     "act": "वो डिब्बा खोलती है; सुबह की धूप में हीरों से जड़ी एक बेहद महँगी घड़ी चमक उठती है"
+    },
+    {
+     "who": "hana",
+     "tone": "stunned, breathless",
+     "say": "पापा जैसे बड़े आदमी के पास भी नहीं थी ये घड़ी..."
+    },
+    {
+     "who": "hana",
+     "tone": "shocked, whispering",
+     "say": "एक डिलीवरी बॉय की दराज़ में... करोड़ों की घड़ी?"
+    },
+    {
+     "act": "घड़ी की चमक हाना के चेहरे पर पड़ती है; उसके हाथ काँप जाते हैं और वो चौंककर दरवाज़े की ओर देखती है",
+     "sfx": "impact"
+    }
+   ]
+  }
+ ],
+ "wear": {
+  "jun": "dark navy windbreaker jacket over a plain grey t-shirt, dark jeans, worn black sneakers",
+  "hana": "modest cream knit cardigan over a pale blue blouse, dark ankle-length trousers, flat shoes",
+  "choi": "tailored charcoal black wool suit, crisp white shirt, dark silk tie, black leather shoes",
+  "minho": "camel beige wool trench coat over a black turtleneck sweater, dark tailored trousers, brown loafers",
+  "sora": "pastel pink tweed blazer over a white high-neck blouse, cream pleated midi skirt, heeled pumps, small white handbag"
+ },
+ "new_cast": {},
+ "new_places": {
+  "alley_morning": "A narrow wet Seoul alley below a rooftop house in bright morning sunlight, weathered plain brick walls, exterior metal stairs, a parked delivery scooter, pale blue sky, no writing.",
+  "room_morning": "Jun's tiny rooftop room in Seoul in crisp morning sunlight, a bright window showing distant city rooftops, a low wooden table, a neatly folded quilt on a thin mattress, a small worn wooden drawer cabinet, no writing."
+ },
+ "question": "एक डिलीवरी बॉय की दराज़ में करोड़ों की घड़ी कहाँ से आई?",
+ "recap": "हाना ने खिड़की से काली गाड़ियाँ और झुकते लोग तो देख लिए, पर जून की बात नहीं सुनी। जून ने स्कूटर से टकराने का झूठा बहाना बनाकर उसे चुप करा दिया। सुबह गली में सोरा और मिन्हो हाना को नीचा दिखाने आए, पर हाना और जून ने उन्हें क़रारा जवाब दिया। बाद में एक ज़रूरी फ़ोन के बाद जून हाना को किसी काग़ज़ पर साइन न करने की चेतावनी देकर निकल गया, और शादी के काग़ज़ रखते हुए हाना को उसकी दराज़ से करोड़ों की हीरों वाली घड़ी मिल गई।",
+ "next": {
+  "tone": "deep, suspenseful, inviting",
+  "say": "एक डिलीवरी बॉय की दराज़ में करोड़ों की घड़ी कहाँ से आई? एपिसोड तीन में देखिए। अगला हिस्सा छूटे नहीं, इसलिए सब्सक्राइब और फ़ॉलो कर लीजिए।"
+ }
+}

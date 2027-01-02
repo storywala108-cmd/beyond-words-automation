@@ -36,7 +36,7 @@ RULES
 7. Clean family content: adults only, no vulgar scene, no bedroom scene, nothing worse than a kiss on the forehead, no blood, no cruelty shown, no real people, companies or brands.
 8. The narrator speaks at most once in an episode (one sentence that raises the danger), never to tell what is seen.`;
 
-const SHAPE = `JSON {"title":"max 5 words, Devanagari","scenes":[{"place":"place key","mood":"tense|sad|love|reveal","items":[
+const SHAPE = `JSON {"title":"max 5 words, Devanagari","scenes":[{"place":"place key","mood":"tense|sad|love|reveal","wear":{"cast key":"only when the clothes of this scene differ from \"wear\" below: English, complete clothes"},"items":[
  {"act":"what is SEEN without words, one sentence in Hindi","sfx":"optional: ${SFX.join('|')}"} or {"who":"cast key or narrator","tone":"2-5 English words for the voice actor","say":"the line"}]}],
  "wear":{"cast key":"English: complete clothes in this episode, modest, with colours"},
  "new_cast":{"key":{"name":"Devanagari","role":"Hindi, max 4 words","tag":"Hindi, max 4 words for the screen, never gives a secret away","sex":"man|woman","age":number,"face":"English: a NN-year-old Korean man/woman, face shape, eyes, hair","dress":"English"}},
@@ -79,7 +79,7 @@ export async function writeEpisode(s, n) {
   const sample = rj(path.join(DATA, 'sau-din-ka-pati_E01.json'), null);
   const brief = `SERIES "${s.title}" (${s.total} episodes), ${s.world}. ${s.logline}\nTHE TRUTH only we know (reveal it step by step, only when the plan says so): ${s.secret}\n` +
     `CAST: ${Object.entries(s.cast).map(([k, c]) => `${k} = ${c.name}, ${c.age}, ${c.role}`).join('; ')}\nPLACES: ${Object.entries(s.places).map(([k, p]) => `${k} = ${p}`).join(' | ')}\n` +
-    `STORY SO FAR:\n${s.done.map(d => `${d.n}. ${d.recap}`).join('\n')}\n` + (prev ? `LAST SCENE OF THE PREVIOUS EPISODE:\n${JSON.stringify(prev.scenes.at(-1))}\n` : '') +
+    `STORY SO FAR:\n${s.done.map(d => `${d.n}. ${d.recap}`).join('\n')}\n` + (prev ? `LAST SCENE OF THE PREVIOUS EPISODE:\n${JSON.stringify(prev.scenes.at(-1))}\nThey wore: ${JSON.stringify({ ...prev.wear, ...prev.scenes.at(-1).wear })}. A scene that goes straight on from there keeps exactly these clothes (scene "wear"); a new day means fresh, different everyday clothes.\n` : '') +
     `NOW WRITE EPISODE ${n}: "${plan.title}". It must end exactly here: ${plan.cliff}\nAFTER IT COMES: ${s.plan.filter(p => p.n > n).slice(0, 2).map(p => `${p.n}: ${p.cliff}`).join(' | ') || 'the end of the series'}\n` + (n === s.total ? 'This is the LAST episode: everything is solved, the guilty are punished, love wins; end on a happy picture with a last small surprise.\n' : '');
   const sys = `You are the head writer of the most watched short drama app. ${RULES}`;
   let best = null;
